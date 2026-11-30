@@ -139,7 +139,8 @@
 //
 // The whole site has one stage, 0 to 6. It is saved in the browser along with the reader's other facts (the score,
 // which sections have been read, how long each picture has been on screen, the pages opened, when they first arrived),
-// and it only goes up. Reading earns points: a section whose middle passes the middle of the screen, a picture that has
+// for one visit, and it only goes up. A visit is one browser tab: going from page to page keeps it, and a refresh, a new
+// tab, or closing the tab and coming back later starts the story over (see "the save"). Reading earns points: a section whose middle passes the middle of the screen, a picture that has
 // been on screen for twelve seconds, up to seven from any one page (see RULES). Points make the next stage due, and a
 // due stage fires at the next marker the reader reaches, one stage per marker. Pictures run one stage behind the words
 // and catch up at their own marker, so that most pictures change while somebody is looking at them. When a picture's
@@ -218,7 +219,7 @@
   // from what the save knows then, and the answer stays with the line for as long as it shows that stage's words, so a
   // line never changes in front of the reader except with a stage. Seconds are clock seconds, as everywhere here.
   var SAID = {
-    // the lake at the top of the home page has been on screen for RULES.stare seconds in all, over every visit
+    // the lake at the top of the home page has been on screen for RULES.stare seconds in all, this visit
     lake: function () { return (S.seen.hero || 0) >= RULES.stare; },
     // every picture the reader has reached has been on screen long enough to earn its point, and they have reached one
     every: function () { var k, n = 0; for (k in S.seen) if (S.seen[k] > 0) { if (S.seen[k] < RULES.dwell) return false; n++; } return n > 0; },
@@ -242,9 +243,27 @@
   var NOSAVE = FORCED !== null || arg('nosave') !== null;
   var FAST = Math.max(1, +arg('fast') || 1);
   var STILL = arg('wear') === '0';
-  if (arg('reset') !== null) try { localStorage.removeItem(KEY); } catch (e) {}
 
   // ---------- the save ----------
+  // It lives in the tab's sessionStorage, so it lasts for one visit: it carries across pages, including those followed
+  // the ordinary way, and the browser drops it when the tab is closed. A new tab starts with none. A refresh drops it
+  // too, so that the story starts over, except when this script reloads the page itself (reload() below): that is
+  // Back or Forward falling back to the ordinary way, and the reader is still on the visit they were on.
+  // Saves from before this were kept in localStorage across visits; the one left behind there is cleared.
+  var KEEP = KEY + ':keep';
+  function refreshed() {
+    try {
+      var nav = performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+      return nav ? nav.type === 'reload' : !!(performance.navigation && performance.navigation.type === 1);
+    } catch (e) { return false; }
+  }
+  (function () {
+    var ours = false;
+    try { ours = sessionStorage.getItem(KEEP) !== null; sessionStorage.removeItem(KEEP); } catch (e) {}
+    if (arg('reset') !== null || (!NOSAVE && !ours && refreshed())) try { sessionStorage.removeItem(KEY); } catch (e) {}
+    try { localStorage.removeItem(KEY); } catch (e) {}
+  })();
+  function reload() { try { sessionStorage.setItem(KEEP, '1'); } catch (e) {} location.reload(); }
   // v: the rules' version. stage. read: the sections read, as 'page path#section'. seen: seconds each picture has been
   // on screen, by picture. looks: the points earned by looking, by the name each picture scores under (several small
   // cards seen together share one: see plate() in html.mjs), as 'page path#name' like the sections, so that the score
@@ -252,40 +271,15 @@
   // first: the time of first arrival. last: when the last stage fired, so that the next keeps its distance.
   function blank() { return { v: RULES.version, stage: 0, read: {}, seen: {}, looks: {}, pages: [], first: Date.now(), last: 0 }; }
   function stored() {
-    try { var s = JSON.parse(localStorage.getItem(KEY)); return s && s.v === RULES.version && s.read && s.seen && s.looks && s.pages ? s : null; } catch (e) { return null; }
+    try { var s = JSON.parse(sessionStorage.getItem(KEY)); return s && s.v === RULES.version && s.read && s.seen && s.looks && s.pages ? s : null; } catch (e) { return null; }
   }
   var S = (!NOSAVE && stored()) || blank();
   if (FORCED !== null) S.stage = FORCED;
-  // Another tab on the site keeps its own copy of the save. Whatever either has learnt is kept: the earlier first
-  // arrival, every section read in either, the longer look at each picture, both lists of pages. (The stage is not
-  // taken here: a higher one has to be shown as well as stored, and the callers do that.)
-  function learn(o) {
-    var k, seen = {}, all;
-    if (o.first < S.first) S.first = o.first;
-    if (o.last > S.last) S.last = o.last;
-    for (k in o.read) S.read[k] = 1;
-    for (k in o.looks) S.looks[k] = 1;
-    for (k in o.seen) if (!(S.seen[k] >= o.seen[k])) S.seen[k] = o.seen[k];
-    all = S.pages.concat(o.pages).filter(function (p) { var id = p[0] + ' ' + p[1]; if (seen[id]) return false; seen[id] = 1; return true; });
-    S.pages = all.sort(function (a, b) { return a[1] - b[1]; }).slice(-100);
-  }
+  // Each tab is its own visit, so there is no other copy of the save to reconcile with.
   function save() {
     if (NOSAVE) return;
-    try {
-      var o = stored(), out = {}, k;
-      if (o) learn(o);
-      for (k in S) out[k] = S[k];
-      if (o && o.stage > out.stage) out.stage = o.stage;   // never written back lower than another tab left it
-      localStorage.setItem(KEY, JSON.stringify(out));
-    } catch (e) {}
+    try { sessionStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {}
   }
-  window.addEventListener('storage', function (e) {
-    if (NOSAVE || e.key !== KEY) return;
-    var o = stored(); if (!o) return;
-    learn(o);
-    // the reader moved the story on in another tab: this one catches up the way a page opened at that stage would
-    if (o.stage > S.stage) setStage(o.stage, { quiet: true, why: 'another tab' });
-  });
 
   // ---------- the score ----------
   // A section read and a picture looked at are a point each, and each page adds at most RULES.cap of them (see RULES).
@@ -898,7 +892,7 @@
     var ctl = window.AbortController ? new AbortController() : null, me = going = {}, timer = 0;
     me.stop = function () { clearTimeout(timer); if (going === me) { going = null; doc.classList.remove('going'); } if (ctl) ctl.abort(); };
     // the ordinary way: load the link; or, when Back or Forward has moved the address already, load that
-    var plain = function () { if (going !== me) return; me.stop(); if (how.pop) location.reload(); else location.assign(url); };
+    var plain = function () { if (going !== me) return; me.stop(); if (how.pop) reload(); else location.assign(url); };
     timer = setTimeout(plain, WAIT);
     doc.classList.add('going');
     fetch(url, { credentials: 'same-origin', signal: ctl ? ctl.signal : undefined, headers: { Accept: 'text/html' } }).then(function (r) {
@@ -909,7 +903,7 @@
       if (going !== me) return;
       if (!g) return plain();
       me.stop();
-      try { arrive(g, url, how); } catch (e) { if (window.console) console.error(e); if (how.pop) location.reload(); else location.assign(url); }
+      try { arrive(g, url, how); } catch (e) { if (window.console) console.error(e); if (how.pop) reload(); else location.assign(url); }
     }).catch(plain);
   }
   // The fetched document, if it is one of this site's pages: it runs this same script (so it is this build, at this
