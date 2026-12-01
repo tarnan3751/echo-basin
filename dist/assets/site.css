@@ -659,6 +659,23 @@ main + .foot{--ink2:rgba(245,241,227,.7);--line:rgba(245,241,227,.22);--ink:#F5F
   .plate__frame::before,.plate__frame::after,.btn{transition:none}
 }
 
+/* The About the Authority page (src/pages/about.mjs). The organization chart at no more than the width it is lettered
+   for, and in its phone layout below 960 pixels; the next board meeting set apart; the site index in columns. */
+.about-chart{max-width:900px;margin:0 auto}
+.about-next{font-weight:600;margin-top:18px}
+.about .info__body>.lede+.info__list{margin-top:16px}
+.about-index{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px clamp(24px,4vw,48px)}
+.about-index .info__h{margin-top:12px}
+.about-index .info__list li{padding:7px 0}
+@media (max-width:960px){
+  .about-chart{max-width:440px}
+  .plate--authority .plate__img{aspect-ratio:var(--arm)}
+}
+@media (max-width:700px){
+  .about .tbl--info td,.about .tbl--info th{white-space:normal}
+  .about-index{grid-template-columns:minmax(0,1fr)}
+}
+
 /* the Conditions page's plain sections (src/pages/conditions.mjs): trail reports, roads, what's open, how we post */
 .sec.conditions-more{padding-top:0}
 .conditions-reports{min-width:600px}

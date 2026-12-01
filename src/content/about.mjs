@@ -133,7 +133,7 @@ export const aboutPage = {
       ['Basin Lodge, cabins, Cedar Flats and the store', '$3.1 million'],
       ['State operating grant', '$2.4 million'],
     ],
-    budgetNote: 'About 60 cents of every dollar goes on staff. Most of the rest goes on roads, trails and buildings.',
+    budgetNote: 'About 60 cents of every dollar goes to staff. Most of the rest goes to roads, trails and buildings.',
     commentH: 'Commenting on a plan',
     comment: 'When a plan is open for comment, a notice goes up at the ranger station and under Notices on this page. Send comments in writing, or speak at a board meeting.',
   },
