@@ -1,6 +1,7 @@
 // The Programs page: the heading and intro, the table of programs, June's stopwatch sheet, and the dark sky section
 // with the night picture. Four scored blocks (programs, table, sheet, night). Markers: the table, the sheet, and the
-// night picture's own (bible 12).
+// night picture's own (bible 12). Under the sheet and after the dark band are five plain sections that do not score
+// (This season, Junior Rangers, School and group visits, Volunteering, Good to know); This season has one more marker.
 // The night picture's marker is placed like the elk picture's on the Wildlife page, and for the same reason: the
 // picture comes first in its section and the change is in its lower part. It is reached when the top three tenths of
 // the picture (all sky) have gone under the page header, so the hut is still in full view when its roof changes.
@@ -10,6 +11,8 @@ import { C } from '../content.mjs';
 import { programs } from '../content/programs.mjs';
 import { esc, el, t, w, plate, during } from '../html.mjs';
 import { tally } from '../docs.mjs';
+import { programsMore as M } from '../content/programs-more.mjs';
+import { info, lede, para, paras, sub, defs, list, dated, to } from '../blocks.mjs';
 
 const { table, sheet } = programs;
 
@@ -50,6 +53,41 @@ const stopwatch = () => `<figure class="docfig sheetfig" data-read="sheet" data-
   ${el('figcaption', '', sheet.cap)}
 </figure>`;
 
+// The plain sections (src/blocks.mjs, copy in src/content/programs-more.mjs). None scores. This season, the one whose
+// entries change most, carries the page's one new marker. This season, Junior Rangers and School and group visits sit
+// under June's sheet, before the dark band. Volunteering and Good to know follow the dark band, in a light section of
+// their own. A subheading that goes with its paragraphs at some stage is put on the page with them (during()).
+const subUntil = (h, until) => el('h3', 'info__h', h, during({ until }));
+const junior = () => { const J = M.junior; return info('junior', J.h2, [
+  lede(J.lede), para(J.body),
+  sub(J.subActs), list(J.acts),
+  sub(J.subBadge), para(J.badge),
+].join('\n')); };
+const groups = () => { const G = M.groups; return info('groups', G.h2, [
+  lede(G.lede), defs(G.rows),
+  subUntil(G.subVisit, G.visitUntil), paras(G.visit.map(text => ({ text, until: G.visitUntil }))),
+  sub(G.subBus), para(G.bus),
+].join('\n')); };
+const calendar = () => { const K = M.calendar; return info('calendar', K.h2, [lede(K.lede), dated(K.entries)].join('\n'), { mark: true }); };
+const volunteer = ctx => { const V = M.volunteer; return info('volunteer', V.h2, [
+  lede(V.lede),
+  subUntil(V.subTrail, V.trailUntil), para({ text: V.trail, until: V.trailUntil }),
+  sub(V.subScience), paras(V.science),
+  sub(V.subHost), para(V.host),
+  defs(V.rows),
+  `<p class="info__p">${esc(V.more)} ${to(ctx, 'about/#jobs', V.moreLink)}.</p>`,
+].join('\n')); };
+const know = ctx => { const N = M.know; return info('know', N.h2, [
+  lede(N.lede), list(N.items),
+  sub(N.subAccess), defs(N.access),
+  `<p class="note">${esc(N.more)} ${to(ctx, 'plan/#access', N.moreLink)}.</p>`,
+].join('\n')); };
+const more = ctx => `<section class="sec programs-more" id="more">
+<div class="wrap">
+${[volunteer(ctx), know(ctx)].join('\n')}
+</div>
+</section>`;
+
 const programsSec = () => `<section class="sec programs" id="programs">
 <div class="wrap">
   <div class="split" data-read="programs">
@@ -59,6 +97,9 @@ const programsSec = () => `<section class="sec programs" id="programs">
   ${progTable()}
   ${el('p', 'note', table.note)}
   ${stopwatch()}
+  <div class="more">
+${[calendar(), junior(), groups()].join('\n')}
+  </div>
 </div>
 </section>`;
 
@@ -76,5 +117,5 @@ export default {
   path: 'programs/index.html',
   titles: programs.titles,
   description: 'Ranger programs and dark sky programs at Echo Basin National Park. A work of fiction.',
-  main: () => [programsSec(), night()].join('\n'),
+  main: ctx => [programsSec(), night(), more(ctx)].join('\n'),
 };

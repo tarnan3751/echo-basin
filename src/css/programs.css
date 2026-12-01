@@ -1,0 +1,4 @@
+/* Programs page: the plain sections under June's sheet and after the dark band (src/pages/programs.mjs) */
+.programs-more{padding-top:clamp(36px,4vw,60px)}
+.programs .more .info__body>.lede+.info__list,.programs-more .info__body>.lede+.info__list{margin-top:16px}
+.programs .more .info__body>.lede+.log__list{margin-top:18px}
