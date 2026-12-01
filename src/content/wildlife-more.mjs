@@ -32,7 +32,7 @@ export const wildlifeMore = {
     },
     feed: {
       h: "Don't feed anything",
-      body: "Don't feed any animal, from a bear down to the chipmunks at the Echo Point rail, and don't leave food out for them.",
+      body: "Don't feed any animal, chipmunks at the Echo Point rail included, and don't leave food out for them.",
       reasons: [
         "Fed animals get bold. A deer that's been handed chips walks up to the next car, and sooner or later it kicks somebody.",
         "They hang around the road waiting for handouts, and that's where they get hit.",
@@ -59,9 +59,9 @@ export const wildlifeMore = {
     },
     rut: {
       h: 'Elk in September',
-      body: ['September is the rut. Bulls will charge a person or a car that gets between them and the cows, so give them a lot more than 25 yards this month. You can hear them bugle from the lodge porch.', {
+      body: ['September is the rut. Bulls will charge a person or a car that gets between them and the cows, so give them a lot more than 25 yards this month.', {
         2: "September is usually the rut, but this year the bulls haven't bugled. Give them a lot more than 25 yards anyway.",
-        3: "There's been no rut this year. The herd stands for hours facing the east treeline. Keep your distance, and be off the meadow by dusk.",
+        3: 'No rut this year. Be off the meadow by dusk.',
         4: 'No rut this year.',
       }],
     },
@@ -70,11 +70,11 @@ export const wildlifeMore = {
   food: {
     h2: 'Food storage',
     lede: ["Black bears can smell a granola bar in a closed glove box, and they'll pull a car door open by the window frame to get it.", {
-      3: 'The bears left in the last week of August. Until the Authority changes the rules, food storage works the same as before.',
+      3: "Food storage rules haven't changed. Keep using the lockers.",
     }],
     what: {
       h: 'What counts as food',
-      body: "Anything with a scent, sealed or not. That's a longer list than most people expect.",
+      body: 'Anything with a scent, sealed or not.',
       items: [
         'All food, canned and sealed food included',
         'Drinks in cans or bottles, the ones in the cup holders too',
@@ -88,7 +88,7 @@ export const wildlifeMore = {
       ],
     },
     places: [
-      { h: 'In your car', body: 'In daylight, out of sight with the windows all the way up. Never in a pickup bed. After dark it goes in a bear locker. There are lockers at both trailheads and at the boat launch.' },
+      { h: 'In your car', body: 'In daylight, out of sight with the windows all the way up. Never in a pickup bed. After dark it goes in a bear locker. There are lockers at the Basin Lodge trailhead and at the boat launch.' },
       { h: 'At a campsite', body: ["Every site at Cedar Flats has a bear locker. Keep it latched even while you're sitting next to it. Food, coolers and toiletries never go in your tent.", {
         2: "Every site at Cedar Flats has a bear locker. There's been no fresh bear sign since late August, but please keep using it.",
         3: "Get your cooking and dishes done before dusk. After dark, leave the locker shut. You'd need a light to use it.",
@@ -135,8 +135,6 @@ export const wildlifeMore = {
     elk: {
       h: 'An elk',
       body: ['Elk hurt more people in parks than bears do. If one walks toward you, back away. Ears pinned back or a lowered head means get a tree or a car between you.', {
-        2: "If one walks toward you, back away. The bulls have been quiet this month, but don't count on it.",
-        3: "The herd stands still for hours this month, all facing east. They aren't watching you. Don't try to see what they're watching.",
         4: 'None counted since the 14th.',
       }],
     },
@@ -146,15 +144,15 @@ export const wildlifeMore = {
     },
     report: {
       h: 'Report it',
-      body: ['Tell us about any animal that comes up to people, looks hurt or has been hit on the road, and anybody feeding wildlife. A ranger will want to know these things.', {
-        2: "Tell us about any animal acting out of the ordinary, and any call you couldn't place. A ranger will want to know these things.",
+      body: ['Tell us about any animal that comes up to people, looks hurt or has been hit on the road, and anybody feeding wildlife.', {
+        2: "Tell us about any animal acting out of the ordinary, and any call you couldn't place.",
       }],
       items: [
         'The date and time.',
         'Where. A mile post or a campsite number is plenty.',
         ['What it was, if you know, and how many.', { 3: 'Which way the animals were facing.' }],
         ['What it was doing, and whether it saw you.', { 4: 'Whether it saw you.' }],
-        ['Which way it went.', { 4: 'Which way it was heading. It walks in a straight line, so one direction is enough.' }],
+        ['Which way it went.', { 4: 'Which way it was heading.' }],
         { from: 2, text: ['If you only heard it, where the sound came from.', {
           3: "If you heard a call, where it came from. Don't answer it to find out.",
         }] },
@@ -170,8 +168,8 @@ export const wildlifeMore = {
 
   species: {
     h2: ['What lives here', { 5: 'What lived here' }],
-    lede: ['The spring survey counted 214 species: 141 birds, 48 mammals, 12 fish, eight amphibians and five reptiles. These are the ones visitors ask about. A printed bird checklist is free at the ranger station.', {
-      4: 'These lists are from the spring survey. The fall count on September 14 found eleven species.',
+    lede: ['The spring survey counted 214 species: 141 birds, 48 mammals, 12 fish, 8 amphibians and 5 reptiles. These are the ones visitors ask about. A printed bird checklist is free at the ranger station.', {
+      4: 'These lists are from the spring survey.',
       5: 'Spring lists. Not current.',
     }],
     birds: {
@@ -211,9 +209,9 @@ export const wildlifeMore = {
         ['Beargrass', 'Echo Point trail', 'Late June to July, some years'],
         ['Glacier lily', 'Halloran Meadows, by the snow', 'Late June to early July'],
         ['Avalanche lily', 'Halloran Meadows', 'First two weeks of July'],
-        ['Subalpine lupine', 'Halloran Meadows', 'July to mid August'],
-        ['Magenta paintbrush', 'Halloran Meadows and above', 'July to mid August'],
-        ['Pink mountain heather', 'Echo Pass trail', 'Mid July to August'],
+        ['Subalpine lupine', 'Halloran Meadows', 'July to mid-August'],
+        ['Magenta paintbrush', 'Halloran Meadows and above', 'July to mid-August'],
+        ['Pink mountain heather', 'Echo Pass trail', 'Mid-July to August'],
         ['Fireweed', 'Lakeshore Rd', 'July to early September'],
       ],
       note: 'No picking, roadsides included.',
@@ -238,7 +236,6 @@ export const wildlifeMore = {
     herps: {
       h: 'Amphibians and reptiles',
       body: ["Frogs, toads, newts and salamanders, three kinds of garter snake, a lizard and the rubber boa. Nothing venomous. Please don't pick up the newts, because their skin is toxic.", {
-        2: 'Nothing venomous. The tree frogs, loud most summer nights, have been going quiet early this month.',
         4: 'None found on the 14th.',
       }],
     },

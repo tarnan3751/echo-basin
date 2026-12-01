@@ -43,21 +43,19 @@ export const aboutPage = {
     cap: ["The Authority's organization chart. Head counts are for summer.", {
       3: 'Organization chart, amended Sept. 13. Staff use post numbers on the radio, not names.',
       4: 'Organization chart, amended Sept. 16.',
-      5: 'Organization chart. No longer amended.',
-      6: 'Organization chart. Updated just now.',
     }],
     label: ['Organization chart of the Echo Basin Park Authority. The seven-member board is at the top and the director under it, a post that is vacant, with I. Okafor acting. Under the director are four divisions with their summer head counts: rangers 31, lodge and campground 38, maintenance 9 and the office 4. The rangers are split into front country, backcountry, interpretation and trail crew, with T. Reyes, J. Halvorsen and S. Whitlow named as leads.', {
       3: 'Organization chart of the Echo Basin Park Authority, amended Sept. 13. The names of staff have been covered over and post numbers typed in their place.',
       4: 'Organization chart of the Echo Basin Park Authority, amended Sept. 16. Three ranger posts are marked in pen as out of contact since Sept. 14, 15 and 16, and the ranger head count is changed from 31 to 1.',
-      5: 'Organization chart of the Echo Basin Park Authority. Every box is struck through except the chief ranger, post 1.',
-      6: 'Organization chart of the Echo Basin Park Authority. Every box is struck through except the chief ranger, post 1. A new box at the foot reads visitor no. 412,001.',
+      5: "Organization chart of the Echo Basin Park Authority. Every staff box is struck through except the director's and the chief ranger's, both post 1.",
+      6: "Organization chart of the Echo Basin Park Authority. Every staff box is struck through except the director's and the chief ranger's, both post 1. A new box at the foot reads visitor no. 412,001.",
     }],
   },
   chart: {
     title: 'Echo Basin Park Authority',
     sub: 'Organization chart',
     rev: 'Revised June 28',
-    board: { name: 'Board of Directors', line: 'Seven members. Meets 2nd Tuesday, 6 pm', pen: ['', { 4: 'Oct. 8 cancelled' }] },
+    board: { name: 'Board', line: 'Seven members. Meets 2nd Tuesday, 6 pm', pen: ['', { 4: 'Oct. 8 cancelled' }] },
     director: { name: 'Director', line: 'Vacant', who: ['I. Okafor, acting', { 3: '' }], post: 'Post 1, acting' },
     divisions: [
       { name: 'Rangers', line: 'Chief Ranger', who: ['I. Okafor', { 3: '' }], post: 'Post 1', count: '31', amended: '1', units: [
@@ -106,16 +104,16 @@ export const aboutPage = {
       "To speak, sign the sheet by the door before the meeting starts. Each speaker gets three minutes. If you can't come, send your comment in writing and the clerk will read it out.",
     ],
     next: ['Next meeting: Tuesday, Oct. 8, 6 pm, at the ranger station.', {
-      3: 'Next meeting: Tuesday, Oct. 8, at 12 noon, at the ranger station. Moved from 6 pm so that it ends in daylight.',
-      4: 'The October meeting is cancelled. The board has been informed.',
+      3: 'Next meeting: Tuesday, Oct. 8, at 12 noon, at the ranger station.',
+      4: 'The October meeting is cancelled.',
       5: 'No meetings scheduled.',
     }],
     recentH: 'Recent meetings',
     recent: [
       { date: 'Sept. 10', text: 'Approved winter staffing: twelve rangers, the same as last winter. Heard a report on the Lakeshore Rd paving, which is on schedule.' },
       { date: 'Aug. 13', text: 'Kept all fees the same for next year. Accepted the Cathedral Stand boardwalk as finished.' },
-      { date: 'July 9', text: 'Awarded the Lakeshore Rd paving contract, mile 3 to mile 5, to Harlan Brothers Paving of Tolliver, the lowest of three bids.' },
-      { date: 'June 11', text: "Accepted the director's retirement, effective June 28, and named Ines Okafor acting director." },
+      { date: 'July 9', text: 'Awarded the Lakeshore Rd paving contract, mile 3.5 to mile 4.5, to Harlan Brothers Paving of Tolliver, the lowest of three bids.' },
+      { date: 'June 11', text: "Accepted the director's retirement, effective June 28, and named Ines Okafor acting director. Amended the park rules." },
     ],
   },
 
@@ -166,7 +164,7 @@ export const aboutPage = {
     stopped: { from: 5, text: 'No longer updated.' },
     link: ['conditions/', 'Conditions'],
     entries: [
-      { date: 'Sept. 16', from: 4, text: 'Basin Lodge is not taking new bookings. Guests with bookings after Sept. 16 will be refunded in full by mail.' },
+      { date: 'Sept. 16', from: 4, text: 'Basin Lodge is not taking new bookings. Guests with bookings after Sept. 16 will be refunded in full.' },
       { date: 'Sept. 16', from: 4, text: 'The park map has been reprinted. Older copies can be swapped at either entrance station.' },
       { date: 'Sept. 13', from: 3, text: 'The ranger line is staffed in daylight only, until further notice.' },
       { date: 'Sept. 13', from: 3, text: 'The October board meeting moves to 12 noon. It will be held at the ranger station as usual.' },
@@ -194,7 +192,7 @@ export const aboutPage = {
     yearH: 'Year-round posts',
     year: ["Year-round jobs are posted at the ranger station and the Tolliver post office when they come open. The director's post has been vacant since June and will be advertised this fall.", {
       4: "The director's post is vacant. Applications are not being taken.",
-      5: "One ranger. Please don't ask her about the others.",
+      5: 'Not being filled.',
     }],
     volunteerH: 'Volunteering',
     volunteer: [
@@ -232,7 +230,7 @@ export const aboutPage = {
     complaints: [
       'Write to us at the address above. Tell us what happened, when and where, and how we can reach you.',
       ["We answer every letter within 20 working days. If you aren't happy with the answer, ask for your letter to go to the board.", {
-        4: 'We answer every letter within 20 working days. Letters received since Sept. 16 have not been opened.',
+        5: 'Letters received since September 16 have not been opened.',
       }],
     ],
     pressH: 'Press',
@@ -254,9 +252,9 @@ export const aboutPage = {
       'You can use the whole site with a keyboard. The first link on each page, Skip to content, jumps past the menu.',
       'It works with screen readers. Headings are in order and tables have row and column headings.',
       "Text can be made bigger with your browser's zoom. The page rearranges into one column as it grows.",
-      'The pictures are drawings. Each has a written description for screen readers.',
+      'Each picture has a written description for screen readers.',
       'If your device is set to reduce motion, the alerts along the top stop scrolling.',
-      ['The site has background sound. It is off unless you press the Sound off button at the top of the page.', {
+      ['The site has background sound. It stays off unless you turn it on with the Sound button at the top of the page.', {
         3: 'The site has background sound. Until further notice, please leave it off.',
       }],
     ],
@@ -266,7 +264,7 @@ export const aboutPage = {
 
   privacy: {
     h2: 'Privacy',
-    intro: ["This website doesn't use cookies. It has no analytics or tracking, and it doesn't send anything about you to us or to anyone else.", {
+    intro: ["This website doesn't use cookies. It has no analytics, and it doesn't send anything about you to us or to anyone else.", {
       5: 'This site has kept a record since you arrived.',
       6: 'You got here {m} ago.',
     }],
@@ -280,7 +278,7 @@ export const aboutPage = {
       { until: 5, text: ["Which sections of each page you've scrolled past.", { 5: 'The sections you read.' }] },
       { until: 5, text: ['How long each picture has been on your screen.', { 5: 'How long you looked at each picture.' }] },
       { until: 5, text: ['The time you first arrived.', { 5: 'When you arrived.' }] },
-      { until: 5, text: ['One number, for how far through the site you are.', { 4: 'One number. It has gone up since you arrived.', 5: 'How far you got.' }] },
+      { until: 5, text: ['One number, for how far through the site you are, and when that last changed.', { 4: 'One number. It has gone up since you arrived.', 5: 'How far you got.' }] },
     ],
     kept: ["The record stays in your browser. It isn't sent to us and we can't see it. It's deleted when you close the tab or refresh the page.", {
       5: "It's deleted when you close the tab.",

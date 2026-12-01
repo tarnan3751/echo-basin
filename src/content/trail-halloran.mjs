@@ -95,8 +95,8 @@ export const trailHalloran = {
         'Halloran Creek runs across the meadows all summer. Filter or boil it before you drink it, even where it looks clean. The elk drink from it too.',
       ] },
       { id: 'turn-around', h2: 'Turn-around time', body: [
-        ["Five hours is the usual round trip, and about two hours of that is the walk down from the meadows. Work back from sunset. In September the sun goes down at 7:42, and it's dark under the trees on the switchbacks a good half hour before that.", {
-          1: "Five hours is the usual round trip, and about two hours of that is the walk down from the meadows. Work back from dusk. In September the sun goes down at 7:42, and it's dark under the trees on the switchbacks a good half hour before that.",
+        ["Five hours is the usual round trip, and about two hours of that is the walk down from the meadows. Work back from sunset. This week the sun goes down at 7:42, and it's dark under the trees on the switchbacks a good half hour before that.", {
+          1: "Five hours is the usual round trip, and about two hours of that is the walk down from the meadows. Work back from dusk. This week the sun goes down at 7:42, and it's dark under the trees on the switchbacks a good half hour before that.",
           3: 'Leave the meadows by 3 pm at the latest.',
           4: 'This trail is closed.',
         }],
@@ -105,11 +105,9 @@ export const trailHalloran = {
         }],
       ] },
       { id: 'on-the-trail', h2: 'Staying on the trail', body: [
-        'The meadow soil is thin and stays wet into July. One person walking across it leaves a line in the grass that lasts all summer, and a few dozen people make a new path.',
+        'The meadow soil is thin and stays wet into July. A few dozen people walking across it make a path that lasts for years.',
         "Where the trail is muddy, walk through the middle. Stepping around the edges is how a trail gets wider every year. There are stepping stones where it crosses the wet ground by the creek.",
-        ['If you want a closer picture of the flowers, step off only onto rock, and come back the same way.', {
-          4: "The straight track through the flowers isn't a trail. Don't walk on it.",
-        }],
+        'If you want a closer picture of the flowers, step off only onto rock, and come back the same way.',
       ] },
       { id: 'elk', h2: 'Elk', mark: true, body: [
         'Stay at least 25 yards from elk. Give them more room in September, when the bulls are in rut and will charge people, and in June, when the cows have calves. If an elk walks toward you, back away. Never get between a bull and the herd.',
@@ -120,7 +118,7 @@ export const trailHalloran = {
         { see: ['wildlife/#distance', 'Wildlife'], pre: 'Distances for other animals are on the', post: ' page.' },
       ] },
       { id: 'snow', h2: 'Snow', body: [
-        'Snow hangs on in the switchbacks below the meadows into June, longest in the shaded turns. Before the end of June expect drifts across the trail, wet feet and slow going. The meadows usually melt out around the end of June, and the flowers come up right behind the snow. The first snow is usually back by late October.',
+        'Snow hangs on in the switchbacks below the meadows into June, longest in the shaded turns. Before the end of June expect drifts across the trail, wet feet and slow going. The meadows usually melt out around the end of June, and the flowers come up right behind the snow. The first snow usually comes in October.',
       ] },
     ],
   },

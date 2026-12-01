@@ -24,7 +24,7 @@ export const exploreMore = {
     lede: 'Echo Basin is a glacial trough, a valley dug out by a glacier and left behind when the ice melted.',
     paras: [
       'During the last ice age the ice reached from the pass to past the west end of the lake, and over the lodge it was more than 2,000 feet thick. It melted back about 15,000 years ago and left the valley with steep sides and a wide, flat floor. You can see the shape best from the end of the lodge dock, looking west down the lake.',
-      "Where the ice stopped, it dropped what it had been carrying, rock and gravel and boulders the size of a cabin. That ridge across the west end of the valley is a moraine, and it's the dam that holds Echo Lake in. Lakeshore Rd crosses it just inside the West Entrance.",
+      "Where the ice stopped, it dropped what it had been carrying, rock, gravel and boulders, some the size of a cabin. That ridge across the west end of the valley is a moraine, and it's the dam that holds Echo Lake in. Lakeshore Rd crosses it just inside the West Entrance.",
       "The glacier dug deepest in the middle of the valley, well below the top of the moraine, so the lake is deep. It's eleven miles long, 260 feet deep off the lodge dock and 418 feet at the deepest spot on our chart. That's too much water for one summer to warm up, and snowmelt comes down from the pass the whole time, so below about 60 feet it stays near 39°F all year.",
       ["The four cliffs you hear from Echo Point are rock steps. On the slope below Halloran Meadows the glacier plucked out the softer bands of rock and left the hard ones standing. That's why the cliffs face the point one behind the other, at 600, 1,300, 2,100 and 3,000 feet, and why you get four separate echoes instead of one long one.", {
         2: "The four cliffs you hear from Echo Point are rock steps. On the slope below Halloran Meadows the glacier plucked out the softer bands of rock and left the hard ones standing. That's why the cliffs face the point one behind the other, at 600, 1,300, 2,100 and 3,000 feet, with nothing past the last one but trees.",
@@ -39,12 +39,9 @@ export const exploreMore = {
     head: ['', 'July high', 'January low', 'Snowfall a year', 'Usually free of snow', 'What grows there'],
     rows: [
       ['Echo Lake, 3,540 ft', '77°F', '24°F', '9 ft', 'April to November', 'Western red cedar, Douglas fir and hemlock right down to the water. Alder and willow where the creeks come in.'],
-      ['Cathedral Stand, 4,270 ft', '74°F', '21°F', '14 ft', 'May to October', ['Old-growth cedar and Douglas fir, some over 600 years old. Sword fern and moss underneath.', {
-        2: 'Old-growth cedar and Douglas fir. Bark missing from some trunks about forty feet up.',
-        4: 'Old-growth cedar and Douglas fir. Every trunk is marked at forty feet.',
-      }]],
+      ['Cathedral Stand, 4,270 ft', '74°F', '21°F', '14 ft', 'May to October', 'Old-growth cedar and Douglas fir, some over 600 years old. Sword fern and moss underneath.'],
       ['Halloran Meadows, 6,230 ft', '64°F', '12°F', '32 ft', 'Late June to early October', 'Lupine, paintbrush and heather. Clumps of subalpine fir around the edges.'],
-      ['Echo Pass, 8,560 ft', '55°F', '3°F', '45 ft', 'None. Some snow lasts all summer.', 'Rock, lichen and low mats of heather. Nothing taller than your knee.'],
+      ['Echo Pass, 8,560 ft', '55°F', '3°F', '45 ft', 'None. Some snow lasts all summer.', 'Rock, lichen and low mats of heather. A few whitebark pine and subalpine fir, low and bent over.'],
     ],
     note: 'Snowfall is the total that falls in a year, not the depth on the ground.',
     paras: [
@@ -69,12 +66,10 @@ export const exploreMore = {
         3: 'Cold. Swim in daylight only, and stay close to shore.',
         4: 'Please stay out of the lake.',
       }]],
-      ['Why is it that color?', 'Snowmelt brings very fine rock dust down Halloran Creek. It hangs in the water and turns it green. By September most of it has settled, and off the dock you can see about 25 feet down.'],
+      ['Why is it that color?', "Mostly it's the depth. In early summer fine silt from Halloran Creek makes the east end greener. By September most of it has settled, and off the dock you can see about 25 feet down."],
       ['When is it like a mirror?', ['Most mornings before about 10, when the wind comes up the valley. Try the end of the dock or the bench on the Lakeshore Loop.', {
-        2: "Most mornings before about 10. A few guests say the reflection doesn't always match the shoreline. It's probably the light, but if you see it, note the time and where you were standing.",
-        3: "Please don't stare at the reflection.",
-        4: "It shows up in the reflection, standing in the trees. It isn't in the trees when you look at them.",
-        5: 'Look at the trail instead.',
+        4: 'Most mornings before about 10. The dock is closed.',
+        5: "Don't check.",
       }]],
       ['Does it freeze?', "The bays at the west end and around the boat launch freeze most winters. The middle of the lake hasn't frozen all the way across since 1985. Stay off the ice. It's thinnest where the creeks come in."],
       ['Are there fish?', ['Yes. Rainbow and cutthroat trout, kokanee and whitefish, and a few big bull trout in the deep water. Bull trout are protected and have to go back. You need a state fishing license. Boats have to be hand-launched or electric.', {
@@ -93,7 +88,7 @@ export const exploreMore = {
       ['Summer', 'Everything is open, and busy. Wildflowers peak in Halloran Meadows in July. Star talks outside the Pass Hut on Friday and Saturday nights. Snow on the pass trail above 7,500 ft even in August.'],
       ['Fall', ['The elk bulls bugle through September. The Pass Hut is staffed through Sept. 30, about when the first snow comes to the pass. Vine maple turns red along the lake in early October, and Cedar Flats closes at the end of the month.', {
         2: "The elk bulls usually bugle through September. This year they haven't. The Pass Hut is staffed through Sept. 30, about when the first snow comes to the pass. Vine maple turns red along the lake in early October, and Cedar Flats closes at the end of the month.",
-        3: 'Trails close at dusk, and dusk comes about two minutes earlier every day.',
+        3: 'Trails close at dusk. Be indoors by 7:42.',
         4: 'Lakeshore Loop is the only trail open. Cedar Flats closed on the 16th.',
       }]],
       ['Winter', ["The lodge stays open, and Lakeshore Rd is plowed from the West Entrance to the lodge. The south road is plowed as far as the ranger station, which is open weekdays only. Tomás patrols the pass on skis from November to May. Above Halloran Meadows you'll need skis or snowshoes.", {

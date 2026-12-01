@@ -23,14 +23,14 @@
 export const safetyMore = {
   water: {
     h2: 'Water',
-    lede: "Echo Lake is fed by snowmelt and stays cold all year. A few feet down it's in the 40s, even in August.",
+    lede: "Echo Lake is fed by snowmelt and stays cold all year. Even in August the surface only gets to the upper 50s, and below about 60 feet it's 39°F.",
     paras: [
       "Cold water makes you gasp when you go in. Keep your head up until your breathing settles. After about ten minutes your arms stop working well, so don't count on swimming to shore.",
       ['There are no lifeguards in the park. Swim close to shore, with somebody watching. Off the lodge dock the lake is 260 feet deep.', {
         4: 'Stay out of the lake. The line on the new map goes straight through it.',
       }],
       ['Wear a life jacket in any boat, and buckle it. Rentals come with them. Children wear one on the dock too.', {
-        2: 'Rental canoes and kayaks stay in sight of the dock for now. Life jackets on and buckled.',
+        2: 'Rental canoes and kayaks stay in sight of the dock. Life jackets on and buckled.',
         4: 'The dock is closed and the rental boats are out of the water.',
       }],
     ],
@@ -44,7 +44,7 @@ export const safetyMore = {
     h2: 'Weather',
     lede: ["It's usually about 20 degrees colder at the pass than at the lake. Most summer afternoons, thunderheads build over Corrie Peak after about 1 pm. If you're going high, start early.", {
       2: "It's usually about 20 degrees colder at the pass than at the lake. If you're going high, start early and be back before dusk. Trails are open dawn to dusk for now.",
-      3: 'Weather is posted every hour in daylight at the lodge front desk. Conditions are a separate report. Ask the ranger line for both.',
+      3: 'Weather is posted every hour in daylight at the lodge front desk. For conditions, call the ranger line.',
       4: 'The weather board at the front desk was last updated on the 16th. There is a conditions advisory for the whole basin.',
       5: 'Not being updated.',
     }],
@@ -76,7 +76,7 @@ export const safetyMore = {
     steps: [
       "Stop as soon as you aren't sure where you are.",
       "If you're on a trail, stay on it. Trails are where we look first.",
-      ["Blow three blasts on a whistle, wait a minute, and do it again. Three of anything is the call for help, but a whistle carries farther than your voice and doesn't get hoarse.", {
+      ["Blow three blasts on a whistle, wait a minute, and do it again. Three of anything is the call for help, but a whistle carries farther than your voice.", {
         3: "Don't whistle or shout, even for help. Stay put and stay quiet.",
       }],
       ['Make yourself easy to find. Sit in the open and spread out something bright so a ranger can see it. At night, switch your headlamp on every few minutes.', {
@@ -85,13 +85,13 @@ export const safetyMore = {
         4: "Don't make yourself easy to find.",
       }],
       ["When you hear your name, answer. Searchers call out the name of the person they're looking for.", {
-        3: "If you hear your name, don't answer. Staff don't know your name.",
+        3: "Searchers won't call your name.",
       }],
     ],
     reportH: 'Reporting someone missing',
     report: ["If someone in your group is missing, call the ranger line, 555-0142, or tell the lodge front desk right away. Don't go back out to look first. Have this ready.", {
-      3: "If someone in your group is missing, tell the front desk before dusk. Don't go out to look, and don't call their name.",
-      4: "If someone in your group is missing, call the ranger line in daylight. Don't go out to look for them.",
+      3: "If someone in your group is missing, tell the front desk before dusk. Don't go out to look, and don't call their name. Have this ready.",
+      4: "If someone in your group is missing, call the ranger line in daylight. Don't go out to look for them. Have this ready.",
     }],
     ask: [
       'Their name and age, and what they look like',
@@ -104,6 +104,7 @@ export const safetyMore = {
     searchH: 'How a search starts',
     register: ["Most searches start with the trail register. A ranger goes through the day's page at 8 pm. If someone signed in and not out, we look for their car and check their site or room, and then we start searching. If you forget to sign out, call the ranger line and save us the trip.", {
       3: 'Rangers check the register on the 6 pm sweep.',
+      4: 'The register is checked in daylight only.',
     }],
     time: ["On the Lakeshore Loop a ranger can usually reach you within an hour. Halloran Meadows takes two to three hours on foot, and the pass six or more. The helicopter is based in Tolliver and can't fly in cloud, so above the meadows carry enough to spend a night out.", {
       3: 'Searches stop at dusk and start again at first light.',
@@ -122,7 +123,7 @@ export const safetyMore = {
       }], until: 4 },
       'Carry tire chains from November 1 to April 1. In winter Lakeshore Rd is plowed as far as the lodge and the south road as far as the ranger station. The rest is closed.',
       ["There are no lights on park roads outside the lodge. Use your high beams when nobody's coming.", {
-        2: 'The Lakeshore Rd gate locks at dusk now, 7:42 this week.',
+        2: 'The Lakeshore Rd gate locks at dusk now, 7:42 tonight.',
         3: 'Be parked and inside by 7:42.',
         4: 'Lakeshore Rd is closed past the boat launch, staff vehicles only. Staff drive it with the headlights off.',
       }],
@@ -152,6 +153,6 @@ export const safetyMore = {
       'Echo Pass is at 8,560 feet. If you get a headache or feel sick up there, slow down and drink water. If it gets worse, go down.',
     ],
     // the note's words around its link to the Wildlife page
-    note: ['What to do if you meet a bear or an elk is on the Wildlife page, under ', 'Encounters', '.'],
+    note: ['What to do if you meet a bear or an elk is on the Wildlife page, under ', 'If you meet an animal', '.'],
   },
 };

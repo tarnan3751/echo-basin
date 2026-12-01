@@ -34,15 +34,15 @@ export const programsMore = {
       { date: 'Sept. 7, 14, 21 and 28', text: ['Elk bugling evenings on the lodge porch, 7 pm. A ranger brings a spotting scope.', {
         2: "Elk bugling evenings on the lodge porch, 7 pm. The bulls haven't bugled yet this year, but we're still holding these.",
         3: 'Elk evenings, now 6 to 7 pm, so everyone is inside by dusk.',
-        4: 'Cancelled.',
+        4: 'Cancelled from the 21st.',
       }], until: 4 },
       { date: 'Sept. 14', text: ['Fall wildlife count. Volunteers meet at the ranger station at 6 am.', {
         3: 'Fall wildlife count. Still on. Teams start at 8 am, work in pairs and stay on the trails.',
         4: 'Held. Eleven species counted.',
       }] },
       { date: 'Sept. 28', text: ["Volunteer trail day with Sam's crew on the Lakeshore Loop, 8 am to 2 pm.", { 4: 'Cancelled.' }], until: 4 },
-      { date: 'Sept. 28', text: ['Last star talk of the season.', { 4: 'Cancelled. The last star talk was held Sept. 13.' }], until: 4 },
-      { date: 'Sept. 30', text: ['Last day the Pass Hut is staffed.', { 3: 'Last day the Pass Hut is staffed. Not staffed after dark until then.', 4: 'The Pass Hut has not been staffed since the 15th.' }], until: 4 },
+      { date: 'Sept. 28', text: ['Last star talk of the season.', { 4: 'Cancelled.' }], until: 4 },
+      { date: 'Sept. 30', text: ['Last day the Pass Hut is staffed.', { 3: 'Last day the Pass Hut is staffed. Not staffed after dark.', 4: 'The Pass Hut has not been staffed since the 15th.' }], until: 4 },
       { date: 'Oct. 31', text: ['Cedar Flats closes for the season.', { 4: 'Cedar Flats closed Sept. 16.' }], until: 4 },
     ],
   },
@@ -57,7 +57,7 @@ export const programsMore = {
     subActs: 'Some of the activities',
     acts: [
       ['Give one good shout at Echo Point and count how many times it comes back.', {
-        3: "Skip the Echo Point page for now. Please don't shout up there. If you hear somebody call your name from the trees, don't answer, even if it sounds like someone you know. Hold your grown-up's hand and walk back to the lodge. A ranger will still sign the page.",
+        3: "Skip the Echo Point page for now. A ranger will still sign it. If you hear somebody call your name from the trees, don't answer. Hold your grown-up's hand.",
       }],
       ['Find three different animal tracks and draw them. Try the mud along the Lakeshore Loop, early in the morning.', {
         3: "Find three different animal tracks and draw them. If you find a track that isn't on the card at the back of your booklet, don't draw it and don't follow it. Walk back the way you came and tell a ranger where it was.",
@@ -81,7 +81,7 @@ export const programsMore = {
     }],
     rows: [
       ['When', 'Tuesday to Friday, May to mid-June and September to mid-October'],
-      ['Book', ['Three weeks ahead. Fall dates are usually gone by the end of August.', { 4: 'Not taking bookings' }]],
+      ['Book', ["Three weeks ahead. Fall dates are usually gone by the end of August. Booked visits don't need a special use permit.", { 4: 'Not taking bookings' }]],
       ['Group size', '10 to 35, with one adult for every eight students'],
       ['Cost', 'Free. Booked school groups pay no entrance fee.'],
     ],
@@ -93,7 +93,7 @@ export const programsMore = {
       }],
     ],
     subBus: 'Buses and lunch',
-    bus: "Buses park in the upper lot at the lodge trailhead, not the lodge circle. Bring lunches. There are picnic tables on the lawn below the lodge, and the dining room doesn't serve lunch.",
+    bus: "Buses park in the top row of the lodge trailhead lot, not at the lodge front door. Bring lunches. There are picnic tables on the lawn below the lodge, and the dining room doesn't serve lunch.",
   },
 
   volunteer: {
@@ -112,7 +112,7 @@ export const programsMore = {
       ['Loon watch, May to August. An hour at dawn on the lodge dock counting loons and chicks.', {
         2: 'Loon watch. Finished for the year. If you hear a third loon from the wrong side of the lake, write down the time and tell the front desk.',
       }],
-      ["Fall wildlife count, Sept. 14. Teams walk set routes and record every bird and mammal. You don't need to know your birds. Every team has somebody who does.", {
+      ["Fall wildlife count, Sept. 14. Teams walk set routes and record every animal they see or hear. Beginners are welcome. Each team has at least one experienced birder.", {
         4: 'Fall wildlife count. Held Sept. 14.',
       }],
     ],
@@ -145,7 +145,7 @@ export const programsMore = {
     access: [
       ['Canoe tour', 'The dock is level with the path from the lodge, and staff can help you in and out of a canoe.'],
       ['Echo Point talk', ['1.1 miles round trip on a dirt trail, 790 feet of climbing', { 4: 'Closed' }]],
-      ['Star talk', "About five miles up the Echo Pass trail. There's no road."],
+      ['Star talk', ["About five miles up the Echo Pass trail. There's no road.", { 4: 'Cancelled' }]],
       ['Old-growth walk', ['Flat boardwalk, wheelchair accessible', { 4: 'Closed' }]],
     ],
     more: 'For the rest of the park, see',

@@ -25,11 +25,9 @@ export const lodgingMore = {
       5: 'Closed.',
     }],
     rows: [
-      { cells: ['Rooms', ['24 rooms on two floors, each with a private bath. Half face the lake. There are no TVs, and the room phone only calls the front desk and the ranger line.', {
-        4: '24 rooms. One is occupied.',
-      }]], until: 4 },
+      { cells: ['Rooms', '24 rooms on two floors, each with a private bath. Half face the lake. There are no TVs, and the room phone only calls the front desk and the ranger line.'], until: 4 },
       ['Cabins', ['Six cabins on the shore east of the lodge, numbered 1 to 6. Each sleeps four and has a wood stove, a kitchenette and a porch over the water. We restock the firewood every morning.', {
-        4: 'Five are empty. Cabin 3 is out of service.',
+        4: 'The other five are empty.',
       }]],
       { cells: ['Dining room', ['Breakfast 7 to 10 am, dinner 5:30 to 8:30 pm. Dinner is first come, first served, so come early on summer weekends.', {
         3: 'Breakfast 7 to 10 am. Last seating for dinner is 7 pm, and the curtains are closed at 7.',
@@ -53,7 +51,7 @@ export const lodgingMore = {
       }]],
       ['Accessible rooms', 'Rooms 104 and 105, on the ground floor near the lobby. Both have a roll-in shower, grab bars, and lights that flash for the door and the smoke alarm. Ask for one when you book.'],
       ['Pets', 'Not in lodge rooms or cabins. Service animals are welcome.'],
-      ['Winter', 'Open all winter. Lakeshore Rd is plowed from the West Entrance to the lodge. Carry tire chains from November 1 to April 1.'],
+      ['Winter', ['Open all winter. Lakeshore Rd is plowed from the West Entrance to the lodge. Carry tire chains from November 1 to April 1.', { 4: "We don't know yet." }]],
     ],
     history: {
       text: 'The lodge was built of cedar and stone from the basin and opened in 1927. The cabins were added in 1951. Most of the lobby furniture is original.',
@@ -73,7 +71,7 @@ export const lodgingMore = {
       ['Loop C', '55 to 80', 'Tents only', 'Flush toilets, taps', 'None', ['First come, first served', { 4: 'Closed' }]],
       ['Group sites', 'G1 and G2, behind Loop C', 'Tents only, up to 20 people a site. $60 a night.', 'Loop C restrooms. A tap at each site.', 'None', ['Reservation required', { 4: 'Closed' }]],
     ],
-    note: 'Every site has a fire ring, a picnic table and a bear locker. No hookups. The camp host is at site 1.',
+    note: 'Every site has a fire ring, a picnic table and a bear locker. No hookups. The camp host is at site A1.',
     reserveH: 'Reserving a site',
     reserve: [
       ['Call the lodge front desk at 555-0169. We start taking reservations for the season on January 2, and summer weekends are usually gone by March.', {
@@ -154,19 +152,20 @@ export const lodgingMore = {
         2: 'At the Cedar Flats entrance, now 6 am to dusk to go with the new quiet hours.',
         4: 'Closed.',
       }]],
-      ['Lodge store', ['Off the lodge lobby, 7 am to 9 pm. Groceries, ice, firewood, fuel canisters, bug spray and batteries. Prices are about what you would pay in Tolliver, plus the drive.', {
-        3: 'Off the lodge lobby, 7 am to 7:30 pm. No firewood.',
+      ['Lodge store', ['Off the lodge lobby, 7 am to 9 pm. Groceries, ice, firewood, fuel canisters, bug spray and batteries. Prices are a little higher than in Tolliver.', {
+        3: 'Off the lodge lobby, 7 am to 7:30 pm.',
         4: 'Closed.',
       }]],
       ['Firewood and ice', ['Firewood is $8 a bundle at the lodge store and from the camp host. Ice is $3 a bag at the store.', {
-        3: 'No firewood sales until further notice.',
+        3: 'Ice is $3 a bag at the store. No firewood.',
       }]],
-      ['Camp host', ['Site 1, Loop A, May to October. Sells firewood and makes change for the showers. Knock on the trailer door any time before 9 pm.', {
-        3: 'Site 1, Loop A, daylight hours only. After dusk, stay at your own site.',
+      ['Camp host', ['Site A1, May to October. Sells firewood and makes change for the showers. Knock on the trailer door any time before 10 pm.', {
+        2: 'Site A1, May to October. Sells firewood and makes change for the showers. Knock before dusk.',
+        3: 'Site A1, daylight hours only. After dusk, stay at your own site.',
         4: 'Not on site.',
       }]],
       ['Drinking water', 'Treated water at the lodge, the ranger station and the Cedar Flats taps. Filter or boil water from the lake and creeks.'],
-      ['Phones', ['No cell coverage past the lodge. Pay phones are in the lodge lobby and on the front porch, at the ranger station and at the Cedar Flats shower building. Calls to the ranger line are free.', {
+      ['Phones', ['No cell coverage past the lodge. Pay phones are in the lodge lobby and on the front porch, at the ranger station, at both entrance stations and at the Cedar Flats shower building. Calls to the ranger line are free.', {
         4: 'Use the phone in the lodge lobby. The Cedar Flats phone is out of service.',
       }]],
       ['Gas', 'None in the park. The nearest is in Tolliver, sixty miles south on the highway. Fill up before you come in.'],
@@ -181,7 +180,7 @@ export const lodgingMore = {
     h2: 'Backcountry camping',
     body: ['Camping outside Cedar Flats is allowed only above Halloran Meadows, with a backcountry permit. Permits are $12 per group, picked up in person at the ranger station.', {
       3: 'Permits are issued for sites below 7,500 ft only, and not after 12 noon.',
-      4: 'No backcountry camping. No permits have been issued since the 14th.',
+      4: 'No backcountry camping. Permits are not being issued.',
     }],
     rule: 'There is no camping along Lakeshore Rd, at trailheads or in parking areas.',
     link: ['rules/#permits', 'See Park rules for how permits work.'],

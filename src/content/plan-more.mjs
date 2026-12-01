@@ -7,7 +7,7 @@
 // - All fees: the vehicle row with `glance` and the fee rows in plan.mjs ($30, "Waived" at 5, "No charge to leave." at
 //   4), the campsite ("Closed." at 4) and the permit ("Not issued after 12 noon." at 3, "Not being issued." at 4).
 //   From stage 5 the motorcycle, on-foot and annual pass rows are gone, as the entrance fee is waived.
-// - Driving times: the mile posts count from the West Entrance (Cathedral Stand trailhead mile 6.5, lodge 10.5,
+// - Driving times: the mile posts count from the West Entrance (Cathedral Stand trailhead mile 6.9, lodge 10.5,
 //   Cedar Flats 15). The lodge row is closed past the boat launch at 4, as the ticker and Getting here say. The gate
 //   at 2 locks at 7:42, as in Getting here.
 // - Services: hours from the brief's shared numbers (entrance stations 7 am to 7 pm, ranger station 8 am to 5 pm and
@@ -31,12 +31,13 @@ export const planMore = {
       ['Backcountry permit', '$12 per group', ['In person at the ranger station.', { 3: 'Not issued after 12 noon.', 4: 'Not being issued.' }]],
     ],
     paras: [
-      ["Kids under 16 get in free on foot or by bike, and one vehicle pass covers everybody in the car. Ranger programs are free.", {
+      ['Ranger programs are free.', {
         5: 'Entry is free. Nobody is checking.',
       }],
       ["Entrance stations take cards and cash, 7 am to 7 pm in summer. After hours, use the self-pay box beside the station. Put exact cash in an envelope and hang the stub from your mirror. We can't make change.", {
         3: "Entrance stations take cards and cash, 7 am to 7 pm. Please don't stop at the self-pay box after dusk. Pay on your way out.",
-        5: 'There is nobody at the stations to take it.',
+        4: "Entrance stations are open in daylight only. Don't stop at the self-pay box.",
+        5: '',
       }],
       { text: 'The annual pass is also sold at the lodge front desk.', until: 4 },
       ["Firewood isn't a park fee. It's $8 a bundle at the lodge store and from the camp host at A1.", {
@@ -54,22 +55,19 @@ export const planMore = {
       ['West Entrance', 'Basin Lodge', '10.5 mi', ['25 min', { 4: 'Closed past the boat launch' }]],
       ['South Entrance', 'Ranger station', '3.5 mi', '10 min'],
       ['South Entrance', 'Cedar Flats', '5 mi', '12 min'],
-      ['South Entrance', 'Basin Lodge', '9.5 mi', '25 min'],
-      ['West Entrance', 'South Entrance, through the park', '20 mi', '45 min'],
+      ['South Entrance', 'Basin Lodge', '9.5 mi', ['25 min', { 4: 'Staff vehicles only' }]],
+      ['West Entrance', 'South Entrance, through the park', '20 mi', ['45 min', { 4: 'Closed' }]],
       ['Tolliver', 'Basin Lodge', '60 mi', '1 hr 30 min'],
       ['The city', 'Basin Lodge', '136 mi', '2 hr 30 min'],
     ],
     paras: [
       ["GPS sends a lot of people to the West Entrance when they want the ranger station, and in winter it'll try to take you around the head of the lake on a road we don't plow. Follow the park signs once you leave the highway.", {
         3: "Follow the park signs, not your phone. If your directions show a road that isn't on our paper map, don't take it.",
-        4: "Lakeshore Rd is closed past the boat launch. Your GPS doesn't know that.",
       }],
-      ['Mile posts on Lakeshore Rd count from the West Entrance. If you call us from the road, tell us the nearest one. The speed limit is 35 mph, and 15 mph at the lodge and in the campground.', {
-        2: 'Mile posts on Lakeshore Rd count from the West Entrance. The gate on Lakeshore Rd locks at dusk now, 7:42 tonight, so leave yourself time.',
-      }],
+      'Mile posts on Lakeshore Rd count from the West Entrance. If you call us from the road, tell us the nearest one. The speed limit is 35 mph, and 15 mph at the lodge and in the campground.',
       'Carry tire chains from November 1 to April 1. Rangers do check. In winter we plow Lakeshore Rd from the West Entrance to the lodge, and the south road as far as the ranger station, and nothing else.',
       ["There's no gas in the park. The nearest is in Tolliver, sixty miles south.", {
-        4: "If you've already got as far as Tolliver, please stay there tonight.",
+        4: "If you're already in Tolliver, please stay there tonight.",
       }],
     ],
   },
@@ -80,28 +78,32 @@ export const planMore = {
     rows: [
       ['Entrance stations', ['Staffed 7 am to 7 pm, with a self-pay box after hours. Passes, paper maps and the Basin Bulletin.', {
         1: 'Occupied 7 am to 7 pm, with a self-pay box after hours. Passes, paper maps and the Basin Bulletin.',
-        4: 'South Entrance staffed in daylight. West Entrance not staffed.',
+        4: 'Staffed in daylight only.',
         5: 'Empty.',
       }]],
-      ['Ranger station', "8 am to 5 pm daily. November to April, weekdays only. Permits, first aid, lost and found, and the Authority's office."],
+      ['Ranger station', ["8 am to 5 pm daily. November to April, weekdays only. Permits, first aid, lost and found, and the Authority's office.", {
+        3: '8 am to 5 pm daily. Backcountry permits until 12 noon.',
+        4: '8 am to 5 pm. First aid. No permits.',
+        5: 'Closed to the public.',
+      }]],
       ['Lodge front desk', ['Staffed 24 hours.', { 4: 'Not answering the phone.' }]],
       ['Lodge store', ['7 am to 9 pm. Groceries, ice, firewood and fuel canisters.', {
         3: '7 am to 7:30 pm. No firewood.',
         4: 'Closed.',
       }]],
-      ['Dining room', ['Breakfast 7 to 10, dinner 5:30 to 8:30. If you aren\'t staying at the lodge, call the front desk by 4 for dinner.', {
+      ['Dining room', ['Breakfast 7 to 10, dinner 5:30 to 8:30. Open to everyone. Dinner is first come, first served.', {
         3: 'Breakfast 7 to 10. Last seating for dinner is 7 pm. The lake-side curtains stay closed.',
         4: 'Closed.',
       }]],
-      ['Showers and laundry', ['At the Cedar Flats entrance. Coin operated, 6 am to 10 pm. The camp host has quarters.', {
+      ['Showers and laundry', ['At the Cedar Flats entrance. Coin-operated, 6 am to 10 pm. The camp host has quarters.', {
         2: 'At the Cedar Flats entrance. Closes at dusk.',
         4: 'Closed.',
       }]],
-      ['Phones and wifi', ["Pay phones at the lodge, the ranger station and the Cedar Flats shower building. Free wifi in the lodge lobby only, and it's slow when the lodge is full. No cell coverage past the lodge.", {
+      ['Phones and wifi', ["Pay phones at the lodge, the ranger station, both entrance stations and the Cedar Flats shower building. Free wifi in the lodge lobby only, and it's slow when the lodge is full. No cell coverage past the lodge.", {
         4: "Use the pay phone in the lodge lobby. Don't call the ranger line after dark.",
       }]],
       ['Drinking water', 'Taps at the lodge, the lodge trailhead, the ranger station and Cedar Flats.'],
-      ['Trash', 'Bear-proof bins behind the lodge and at each Cedar Flats loop. None on the trails. Pack it out.'],
+      ['Trash', 'Bear-proof bins behind the lodge, at the lodge trailhead and at each Cedar Flats loop. None on the trails. Pack it out.'],
     ],
     link: ['lodging/#services', 'More about the lodge and campground'],
   },
@@ -114,7 +116,7 @@ export const planMore = {
     head: ['', 'Echo Lake', 'Echo Pass', 'What to expect'],
     rows: [
       ['Dec to Feb', '36° / 25°', '16° / 5°', 'Lodge open, road plowed. Cedar Flats closed. Skis or snowshoes above Halloran Meadows.'],
-      ['Mar to May', '52° / 32°', '32° / 12°', 'Snow off the Lakeshore Loop and Cathedral Stand by mid April, Echo Point by early May. Cedar Flats opens in May.'],
+      ['Mar to May', '52° / 32°', '32° / 12°', 'Snow off the Lakeshore Loop by mid-April, and off Cathedral Stand and Echo Point by early May. Cedar Flats opens in May.'],
       ['June to Aug', '75° / 47°', '55° / 27°', 'Halloran Meadows trail clear by early July. Pass Hut staffed daily. Smoke some years in August.'],
       ['September', '66° / 41°', '46° / 21°', ['Pass Hut staffed through Sept. 30. First snow at the pass by the end of the month, most years.', {
         4: 'Lakeshore Loop is the only trail open.',
@@ -131,7 +133,6 @@ export const planMore = {
   pets: {
     h2: 'Pets',
     intro: ['Keep pets on a leash no longer than 6 feet, and pick up after them.', {
-      2: 'Keep pets on a leash no longer than 6 feet. Quiet hours start at dusk now, and that includes barking.',
       3: "Keep pets indoors after 7:42. Please don't walk a dog after dusk, even round the campground loop.",
     }],
     can: {
@@ -151,7 +152,7 @@ export const planMore = {
       ],
     },
     paras: [
-      "Don't leave a pet in a parked car, even with the windows down. On a 70 degree day it gets hot enough in there to kill a dog.",
+      "Don't leave a pet in a parked car, even with the windows down. On a 70-degree day it gets hot enough in there to kill a dog.",
       'Service animals can go anywhere visitors go.',
     ],
     link: ['rules/#general', 'The full pet rule is in Park rules'],
@@ -160,7 +161,7 @@ export const planMore = {
   accessMore: {
     h2: 'Accessible facilities',
     items: [
-      'Accessible restrooms at both entrance stations, the ranger station, the lodge lobby, the Cathedral Stand trailhead and all three loops at Cedar Flats. The one on Loop B has a roll-in shower.',
+      'Accessible restrooms at both entrance stations, the ranger station, the lodge lobby, the Cathedral Stand trailhead and all three loops at Cedar Flats. The shower building at the Cedar Flats entrance has one roll-in shower.',
       ['Accessible parking at the lodge, by the front door, and at the Cathedral Stand trailhead and the ranger station.', {
         3: 'Accessible parking at the lodge and the ranger station. The Cathedral Stand trailhead lot is cleared at 5 pm.',
         4: 'Accessible parking at the lodge and the ranger station.',
@@ -193,9 +194,7 @@ export const planMore = {
         4: 'Ambulances from Tolliver are running in daylight only.',
       }]],
       ['Prescriptions', "Bring enough for the whole trip and a few days extra. The nearest pharmacy is in Tolliver."],
-      ['Altitude', ["Echo Pass is 8,560 ft. If you came up from near sea level, take it slow and drink more water than you think you need. If you get a bad headache, go down.", {
-        3: "All ground above 7,500 ft is closed, so altitude isn't a concern this week.",
-      }]],
+      ['Altitude', "Echo Pass is 8,560 ft. If you came up from near sea level, take it slow and drink more water than you think you need. If you get a bad headache, go down."],
       ['Smoke', 'Wildfire smoke from outside the park can sit in the basin for days in August. If you have asthma, keep your inhaler on you.'],
     ],
     link: ['safety/#emergencies', 'What to do in an emergency'],
@@ -206,7 +205,6 @@ export const planMore = {
     intro: ['The free park map is the one to carry. You can get it at both entrance stations, the lodge front desk and the ranger station.', {
       3: 'The free park map is the only one to carry. Check yours against the copy at the entrance station.',
       4: 'The straight line on the new map is not a trail.',
-      5: 'Out of date.',
     }],
     paras: [
       ['The Basin Bulletin is our free park newspaper, out in May and again in August. It has the program schedule, trail notes and a Junior Ranger page.', {
@@ -216,7 +214,7 @@ export const planMore = {
         4: 'The leaflet boxes at the closed trailheads have been emptied.',
       }],
       { text: 'The lodge store sells a waterproof topographic map for $12 and a trail guide for $14.95. The money goes to the Friends of Echo Basin.', until: 3 },
-      "There's nothing to download. Pick up paper copies when you get here.",
+      { text: "There's nothing to download. Pick up paper copies when you get here.", until: 4 },
     ],
   },
 };

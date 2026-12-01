@@ -129,9 +129,9 @@ export const trailEchoPass = {
   // the thermometer reading and the camping rules above the meadows are this page's own small facts.
   details: {
     sections: [
-      { id: 'start', h2: ['Start early, turn back on time', { 3: 'Seasonal closure', 4: 'Closure' }], body: [
-        ["Most people take about nine hours. Start by 7 am. The sun is up at 6:58 in September, so you can be on the trail at first light.", {
-          3: 'The trail is closed above 7,500 ft, below the Pass Hut. There is a sign where the closure starts.',
+      { id: 'start', h2: ['Start and turn-around times', { 3: 'Seasonal closure', 4: 'Closure' }], body: [
+        ["Start by 7 am. This week the sun is up at 6:58, so you can be on the trail at first light.", {
+          3: 'The trail is closed above 7,500 ft. There is a sign where the closure starts.',
           4: 'The closure sign is at the lodge trailhead now.',
         }],
         ["Pick a turn-around time before you leave and keep to it, whether or not you've made the pass. We suggest 1 pm for most people. Write it in the trail register next to your name, so we know when to start looking.", {
@@ -150,7 +150,7 @@ export const trailEchoPass = {
         'Above about 7,500 ft the trail is on snow most of the year. After a big winter there is still snow around the hut in August. Above the snowline the route is marked with orange-topped poles about every 100 ft.',
         'Besides poles, food and a warm layer, bring:',
         { list: [
-          'Three liters of water each. The last tap is at the lodge trailhead. Halloran Creek and snowmelt both have to be filtered or boiled.',
+          'Four liters of water each, or three and a filter. The last tap is at the lodge trailhead. Halloran Creek and snowmelt both have to be filtered or boiled.',
           'Boots with a stiff sole. Trail runners slide on the snow.',
           "Microspikes from October to June. Ask at the front desk if you aren't sure.",
           'Sunglasses and sunscreen. The glare off the snow burns faster than you would think, under your chin too.',
@@ -160,9 +160,9 @@ export const trailEchoPass = {
       ] },
       { id: 'altitude', h2: 'Altitude and weather', body: [
         { sub: 'Altitude' },
-        "The pass is at 8,560 ft, 5,000 ft above the lodge. That's high enough to give some people a headache, an upset stomach or shortness of breath, usually above the hut. If it gets worse as you climb, go down. It usually clears up within a thousand feet. If you can, spend a night at the lodge before you try it.",
+        "The pass is at 8,560 ft, 5,000 ft above the lodge. That's high enough to give some people a headache, an upset stomach or shortness of breath, usually above the hut. If it gets worse as you climb, go down. It usually clears up within a thousand feet.",
         { sub: 'Weather' },
-        "Weather at the pass changes fast. On summer afternoons thunderstorms build over Corrie Peak and Mt. Tolliver, and the pass is the highest open ground on the trail. If you hear thunder, get off the pass and down into the trees, and don't wait it out at the top.",
+        "Weather at the pass changes fast. On summer afternoons thunderstorms build over Corrie Peak and Mt. Tolliver, and there's no cover on the pass. If you hear thunder, get off the pass and down into the trees, and don't wait it out at the top.",
         ['The temperature for Echo Pass on the Conditions page is read off the thermometer at the Pass Hut every morning and radioed down.', {
           4: "There's been no reading from the hut since the 15th.",
         }],
@@ -173,6 +173,7 @@ export const trailEchoPass = {
       { id: 'hut', h2: 'The Pass Hut', mark: true, body: [
         'The hut is about a mile below the pass. A Civilian Conservation Corps crew built it in 1935. It has one room with a wood stove, benches, a first-aid kit and a radio to the ranger station.',
         ["It's staffed daily through Sept. 30, and a ranger stays overnight.", {
+          3: "It's staffed in daylight through Sept. 30.",
           4: '',
         }],
         ['Anyone can use the radio in an emergency. It goes straight to the ranger station.', {
@@ -194,7 +195,7 @@ export const trailEchoPass = {
         { see: ['safety/#emergencies', 'Safety'], pre: 'There is more on what to do on the', post: ' page.' },
       ] },
       { id: 'overnight', h2: 'Overnight trips', body: [
-        ['Camping above Halloran Meadows needs a backcountry permit, $12 per group, picked up in person at the ranger station. Camp only at the camps written on your permit, and cook on a stove. Campfires are not allowed above the meadows, and the hut is not for overnight stays.', {
+        ['Camping above Halloran Meadows needs a backcountry permit, $12 per group, picked up in person at the ranger station. Camp only at the camps written on your permit, and cook on a stove. Campfires are not allowed above the meadows.', {
           3: 'No camping above 7,500 ft.',
           4: 'No camping anywhere in the park.',
         }],

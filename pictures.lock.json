@@ -150,20 +150,20 @@
     "grains": 8
   },
   "history": {
-    "hash": "9b7814d94183ed9dacbb926aa0c0167af2fd6ef7099f61bde4da5ab590d8636a",
-    "bytes": 99554,
+    "hash": "571d9b01c22cc3e5db05274888bc8e11ac1be919d0200387fc54edfcbbaf5c09",
+    "bytes": 99556,
     "ids": 9,
     "grains": 0
   },
   "rules": {
-    "hash": "69f6fec61b5931cf6b5d89dcaa1827ac03a1cf2626e90f4285ac02e0647d3193",
-    "bytes": 96146,
+    "hash": "c82f929c489847a38b1cb245e2ab7099ff1e4ecdff8322388699a3b1d83be69c",
+    "bytes": 96144,
     "ids": 0,
     "grains": 2
   },
   "authority": {
-    "hash": "8440dba6b468317a9c1f6b7847af0c24dbb795c055d6fe22ef3d6250c76717f7",
-    "bytes": 35213,
+    "hash": "119d79bd6caa99c7dc1bb3360139fca7d31989bba83d4e102c1ab09797c6a4e0",
+    "bytes": 34948,
     "ids": 0,
     "grains": 0
   }

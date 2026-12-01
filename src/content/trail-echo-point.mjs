@@ -48,7 +48,7 @@ export const trailEchoPoint = {
         'From the fork the trail goes straight into the trees and switchbacks the rest of the way, 790 feet in about half a mile. The tread is packed dirt, with log steps on the steepest turns. Take it slowly. Everybody stops for breath on this one.',
         { sub: 'The bench', until: 4 },
         { text: "About halfway up there's a bench on a turn where the trees open out, and you can see the lodge roof and the dock below. It's the usual place to stop.", until: 4 },
-        { text: 'Count your group at the bench before you go on, by touch.', from: 3, until: 3 },
+        { text: 'Count your group by touch at the bench before you go on.', from: 3, until: 3 },
         { sub: 'The top' },
         'The trail comes out of the trees onto the bluff at 4,330 feet. The rail runs along the edge, and the sign that names the four cliffs is at the middle of it. The Halloran Meadows trail carries on uphill from the north end of the rail.',
       ] },
@@ -73,7 +73,7 @@ export const trailEchoPoint = {
       ] },
       { id: 'history', h2: 'History', body: [
         'Amos Halloran led a government survey party through the basin in 1887. His notebook has the first written account of the echo, which he said gave "four distinct returns." The meadows, the creek and the farthest of the four cliffs are named after him.',
-        'The trail came later. A Civilian Conservation Corps crew cut it in 1935, the same year they built the Pass Hut, and set the iron rail at the top. It is still the one they set. The posts were reset in 1989.',
+        'The trail came later. A Civilian Conservation Corps crew cut it in 1935, the same year they built the Pass Hut, and set the iron rail at the top. It is the original rail. The posts were reset in 1989.',
         { see: ['history/#timeline', 'park timeline'], pre: 'See the', post: ' for the rest.' },
       ] },
     ],

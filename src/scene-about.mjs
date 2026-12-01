@@ -81,7 +81,6 @@ function draw(c, seed){
     o.push(T(dx, d.y + 21, D.director.name, { size: 15.5, weight: 700, anchor: 'middle', cls: false }) + T(dx, d.y + 38, D.director.line, { size: 12.5, weight: 600, fill: INK2, anchor: 'middle', cls: false }));
     const who = word(D.director.who); o.push(say(dx, d.y + 54, D.director.who, { size: 12.5, weight: 600, anchor: 'middle' }));
     tape(dx - who.length * 12.5 * 0.55 / 2 - 2, d.y + 54, who.length, 12.5, D.director.post);
-    strikeBox(d.x, d.y, d.w, d.h);
     // the rule down from the director to the divisions
     o.push(line(c.trunk(dx, d.y + d.h))); }
 

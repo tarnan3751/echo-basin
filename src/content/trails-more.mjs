@@ -24,11 +24,11 @@ export const trailsMore = {
       ['Lakeshore Loop', 'Flat along the north shore, then back on a shelf above the water. Good with kids, and the one trail where dogs are allowed.', 'Easy', ['All year. Muddy in spring.', { 4: 'Open until dusk. Stay on it.', 5: 'Closed' }]],
       ['Cathedral Stand', 'A level boardwalk through cedar and fir more than 600 years old, then a dirt loop up across Cathedral Creek. The boardwalk is wheelchair accessible.', ['Easy on the boardwalk, Moderate for the full loop', { 2: 'Easy (boardwalk only for now)' }], ['All year. Cool and damp under the trees, even in August.', { 3: 'Out by 5 pm', 4: 'Closed' }]],
       ['Echo Point', ['Switchbacks up through the forest to a bluff with a rail. Give it a shout from the rail and count the echoes.', { 1: 'Switchbacks up through the forest to a bluff with a rail. Call from the rail and count the answers.', 3: 'Switchbacks up through the forest to a bluff with a rail. No shouting at the rail.' }], 'Moderate', ["All year. Time it for June's talk at 10 or 2.", { 3: 'All year. The talks are off.', 4: 'Closed' }]],
-      ['Halloran Meadows', 'A long, steady climb through forest to open meadows at 6,230 ft. The only place you can see the lake and the pass at once.', 'Strenuous', ['July to October. Flowers peak in July, and the elk come out toward evening.', { 3: 'Start by 1 pm to be down by 6.', 4: 'Closed' }]],
+      ['Halloran Meadows', 'A long, steady climb through forest to open meadows at 6,230 ft. The only place you can see the lake and the pass at once.', 'Strenuous', ['July to October. Flowers peak in July, and the elk come out toward evening.', { 3: 'Start in the morning. Off the meadows by 3.', 4: 'Closed' }]],
       ['Echo Pass', 'Past the Pass Hut and up onto snow and rock to 8,560 ft. Boots, an early start and some experience on snow.', 'Strenuous', ['Late July to September. Snow above 7,500 ft most of the year.', { 3: 'Closed for the season' }]],
     ],
-    rating: "We rate a trail by how much it climbs and what the footing is like, not by how long it is. Easy means less than about 300 ft of climbing on a good surface. Moderate is up to about 1,000 ft, or less if it's steep or rough. Anything more than that is Strenuous.",
-    times: ['The times in the table are round trip at a steady pace with a few short stops. Most people take longer than that. With small kids, add half again. The 9 hours for Echo Pass assumes you leave the trailhead by 7 am.', {
+    rating: "We rate a trail by how much it climbs and what the footing is like, not by how long it is. Easy means less than about 300 ft of climbing on a good surface. Moderate is up to about 1,000 ft. Anything more than that is Strenuous.",
+    times: ['The times in the table are round trip at a steady pace with a few short stops. Most people take longer than that. With small kids, add half again. For Echo Pass, leave the trailhead by 7 am.', {
       2: "The times in the table are round trip at a steady pace with a few short stops. Most people take longer than that. With small kids, add half again. For Echo Pass, leave the trailhead by 7 am so you're down well before dusk.",
       3: 'The times in the table are round trip with short stops. Work back from 6 pm, not from dusk.',
       4: '',
@@ -48,6 +48,7 @@ export const trailsMore = {
         ['Parking', 'About 60 spaces, two of them accessible. Overnight parking is the top row only, with your permit on the dashboard.'],
         ['Restrooms', 'Flush toilets next to the map board, open all year.'],
         ['Water', "A drinking water tap by the restrooms, May to October. There's no other tap on trails 3, 4 and 5."],
+        ['Bear lockers', "Next to the map board, for food you can't leave in the car overnight."],
         ['Trail register', ['In the box by the map board. Sign in here for any of the five trails, Cathedral Stand included.', {
           3: 'Rangers check the register at 6 pm and go looking for anyone who hasn\'t signed out.',
           4: 'Sign out when you get back. Staff read the page every hour until dusk.',
@@ -58,10 +59,7 @@ export const trailsMore = {
     stand: {
       h3: ['Cathedral Stand trailhead (trail 2)', { 4: 'Cathedral Stand trailhead (closed)' }],
       rows: [
-        ['Where', ['Lakeshore Rd, 6.9 miles from the West Entrance, 3.6 west of the lodge. The turn comes right after a bend, so slow down at the sign.', {
-          4: 'Closed since the 14th. The ranger hats found on the boards here on the 16th have been handed in to lost and found.',
-          5: 'Closed.',
-        }]],
+        ['Where', 'Lakeshore Rd, 6.9 miles from the West Entrance, 3.6 west of the lodge. The turn comes right after a bend, so slow down at the sign.'],
         ['Parking', ['About 25 spaces, with four accessible spaces next to the boardwalk ramp. Long RVs and trailers can\'t turn around in this lot.', { 3: 'About 25 spaces. Be back at your car well before 5 pm.', 4: 'Closed with the trail.' }]],
         ['Toilet', 'One accessible vault toilet. No trash cans.'],
         ['Water', 'None. Fill up at the lodge.'],
@@ -70,7 +68,7 @@ export const trailsMore = {
     },
     overflow: {
       h3: 'When the lots are full',
-      text: ["Use the overflow lot on Lakeshore Rd, about a quarter mile west of the lodge. Please don't park along the road or in the lodge guest lot. Rangers do ticket, and they do tow.", {
+      text: ["Use the overflow lot on Lakeshore Rd, about a quarter mile west of the lodge. Please don't park along the road or in the lodge guest lot. Cars parked on the road will be ticketed and can be towed.", {
         2: "Use the overflow lot on Lakeshore Rd, about a quarter mile west of the lodge. The Lakeshore Rd gate locks at 7:42, so a car left in overflow after that is there until morning.",
         4: 'Not needed.',
       }],
@@ -108,12 +106,12 @@ export const trailsMore = {
 
   etiquette: {
     h2: 'On the trail',
-    intro: ["On a Saturday in August the Lakeshore Loop alone gets a few hundred people. These rules are how it stays a trail and doesn't turn into a road.", {
+    intro: ["On a Saturday in August the Lakeshore Loop alone gets a few hundred people. They apply on every trail in the park.", {
       4: 'These still apply on the Lakeshore Loop.',
       5: 'The park is closed to the public.',
     }],
     items: [
-      ["Stay on the trail, even where it's muddy. Walk through the puddle, not around it, because that's how a trail gets wide. A shortcut across Halloran Meadows this summer will still be there in twenty years.", {
+      ["Stay on the trail, even where it's muddy. Walk through puddles. Stepping around them is how a trail gets wider.", {
         4: "Stay on the trail. The beaches and the bench edge count as off it.",
       }],
       ["Don't cut the switchbacks on the Echo Point trail. Every shortcut turns into a gully the first time it rains.", {
@@ -129,7 +127,7 @@ export const trailsMore = {
         3: 'Dogs on the Lakeshore Loop only, on a short leash, and indoors by dusk.',
       }],
       'No bikes on any trail, the Lakeshore Loop included. You can ride the park roads.',
-      { text: ['Groups of more than 12 need to split up and start at least 15 minutes apart. Big groups trample the trail edges and scare off the elk.', {
+      { text: ['Groups of more than 12 need to split up and start at least 15 minutes apart. Big groups trample the trail edges and scare off the elk. Ranger-led school groups are the exception.', {
         3: 'Count your group by touch at the trailhead and again before you head back.',
       }], until: 4 },
       ["Sign the trail register with your trail and the number in your group, and sign out when you're back. If you don't sign out, we come looking.", {

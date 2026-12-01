@@ -18,11 +18,11 @@ export const lostFoundMore = {
       4: 'Everything handed in since Sept. 11 is being kept until further notice. Nothing is going to Tolliver.',
       5: 'Indefinitely.',
     }]] },
-    { cells: ['Wallets, keys and phones', "These are logged the day they come in and locked in the safe at the ranger station. If there's a name or a number to go on, we'll try to reach you. To pick one up you'll need to describe it, and for a wallet, show ID."], until: 4 },
+    { cells: ['Wallets, keys and phones', "These are logged the day they come in and locked in the safe behind the lodge front desk. If there's a name or a number to go on, we'll try to reach you. To pick one up you'll need to describe it, and for a wallet, show ID."], until: 4 },
     { cells: ['Claiming by phone or mail', ["If you've already gone home, call the ranger line and tell us what you lost, where, and on what day. If we have it, we'll mail it to you with a bill for the postage. You can also write to Echo Basin Park Authority, P.O. Box 40, Tolliver. Put a phone number in the letter.", {
       4: 'Nothing is being mailed out until further notice.',
     }]], until: 4 },
-    { cells: ['Lost on a trail or in the lake', ["Most things dropped on a trail get handed in within a day or two, so give it a few days before you give up. Anything that goes over the rail at Echo Point is gone. Please don't climb down after it. The lake is 260 feet deep off the dock, and we don't send divers after sunglasses.", {
+    { cells: ['Lost on a trail or in the lake', ["Most things dropped on a trail get handed in within a day or two, so give it a few days before you give up. Anything that goes over the rail at Echo Point is gone. Please don't climb down after it. The lake is 260 feet deep off the dock, so anything dropped there is gone too.", {
       3: 'Tell the front desk which trail. The 6 pm sweep will look for it.',
       4: "We aren't going out to look for anything.",
     }]], until: 4 },

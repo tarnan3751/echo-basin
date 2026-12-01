@@ -69,7 +69,7 @@ export const rulesPage = {
     }],
     label: ['The notice board at the Basin Lodge trailhead: eight plaques with the standing rules (dogs on a leash, fires in rings only, pack it out, stay on the trail, no drones, quiet hours 10 pm to 6 am, use the bear lockers, speed limit 35), and two orders pinned beside them, Order 11 on the Lakeshore Rd paving and Order 12, campfires in fire rings only.', {
       2: 'The notice board at the Basin Lodge trailhead. A slip reading "Dusk to 6 am" is pasted over the quiet hours on its plaque, and Order 13, Lakeshore Rd gate locks at dusk, is pinned up beside Orders 11 and 12.',
-      3: 'The notice board at the Basin Lodge trailhead. Orders 16, 17 and 18 are pinned over the plaques: all persons indoors by 7:42 pm, no shouting, singing or whistling, and no campfires and no lights outside after dusk. Order 12 has been taken down.',
+      3: 'The notice board at the Basin Lodge trailhead. Orders 16 to 19 are pinned over the plaques: all persons indoors by 7:42 pm, no shouting, singing or whistling, no campfires and no lights outside after dusk, and all ground above 7,500 ft closed. Order 12 has been taken down.',
       4: 'The notice board at the Basin Lodge trailhead, almost covered. Orders 22 to 26 are pinned over the plaques: Echo Point closed, all ground north of the lake above 3,760 ft closed, Cedar Flats closed, Lakeshore Rd closed past the boat launch, and a conditions advisory for the whole basin.',
       5: 'The notice board at the Basin Lodge trailhead. The orders have been taken down, leaving the pins and torn corners. One sheet is left up, Order 27, closing the park.',
       6: 'The notice board at the Basin Lodge trailhead. Every sheet has been taken down. Only pins and torn corners are left.',
@@ -78,7 +78,7 @@ export const rulesPage = {
 
   orders: {
     h2: 'Orders in force',
-    intro: ['Temporary orders issued by the Chief Ranger. An order stays in force until the date it gives, or until it is rescinded. Orders are also posted at the trailheads. Newest first.', {
+    intro: ['Temporary orders issued by the Chief Ranger or the acting director. An order stays in force until the date it gives, or until it is rescinded. Orders are also posted at the trailheads. Newest first.', {
       5: 'No orders have been issued since Sept. 16.',
       6: 'None of these apply where you are.',
     }],
@@ -104,10 +104,10 @@ export const rulesPage = {
         }] },
       { no: 19, date: 'Sept. 13', from: 3, kind: 'AREA CLOSURE', subject: 'All ground above 7,500 ft', by: ORD,
         text: 'All ground in the park above 7,500 ft is closed to the public until further notice.' },
-      { no: 18, date: 'Sept. 13', from: 3, kind: 'FIRE AND LIGHT RESTRICTION', subject: 'No campfires. No lights outside after dusk.', by: ORD,
+      { no: 18, date: 'Sept. 13', from: 3, kind: 'FIRE AND LIGHT RESTRICTION', subject: 'No campfires, no lights outside after dusk', by: ORD,
         text: 'Campfires are prohibited everywhere in the park, including in fire rings. Lanterns, headlamps, flashlights and other lights may not be used outside after dusk. For the purposes of this order, "light" includes the screen of a telephone. This order replaces Order 12.' },
       { no: 17, date: 'Sept. 13', from: 3, kind: 'RESTRICTED ACTIVITY', subject: 'No shouting, singing or whistling', by: ORD,
-        text: 'Shouting, singing, whistling and calling out are prohibited everywhere in the park at all hours, including at Echo Point. Answering a call from off the trail or from outside a tent is prohibited, whoever the caller sounds like.' },
+        text: 'Shouting, singing, whistling and calling out are prohibited everywhere in the park at all hours, including at Echo Point. Answering a voice calling from off the trail or from outside a tent is prohibited, including a voice that uses your name or sounds like someone you know.' },
       { no: 16, date: 'Sept. 13', from: 3, kind: 'RESTRICTED ACTIVITY', subject: 'All persons indoors by 7:42 pm', by: ORD,
         text: 'All persons in the park must be indoors from 7:42 pm until 7 am. All trails close at dusk, and rangers sweep the trails from 6 pm. For the purposes of this order, "indoors" means inside a building, a closed vehicle or a closed tent.' },
       { no: 15, date: 'Sept. 12', from: 2, until: 4, kind: 'AREA CLOSURE', subject: 'Cathedral Stand, boardwalk only', by: ORD,
@@ -116,21 +116,21 @@ export const rulesPage = {
           4: 'Superseded by Order 23, Sept. 14.',
         }] },
       { no: 14, date: 'Sept. 12', from: 2, kind: 'RESTRICTED ACTIVITY', subject: 'Quiet hours from dusk to 6 am', by: ORD,
-        text: 'At Cedar Flats Campground and Basin Lodge, quiet hours begin at dusk instead of 10 pm and end at 6 am. Generators may not be run after dusk.' },
+        text: 'At Cedar Flats Campground and Basin Lodge, quiet hours begin at dusk instead of 10 pm and end at 6 am.' },
       { no: 13, date: 'Sept. 12', from: 2, until: 4, kind: 'RESTRICTED ACTIVITY', subject: 'Lakeshore Rd gate locks at dusk', by: ORD,
         text: ['The Lakeshore Rd gate is locked at dusk, 7:42 pm, and unlocked at 7 am. Vehicles inside the gate when it is locked stay inside until it is unlocked.', {
           4: 'Superseded by Order 25, Sept. 16.',
         }] },
       { no: 12, date: 'Aug. 28', until: 4, kind: 'FIRE RESTRICTION', subject: 'Campfires in fire rings only', by: ORD,
         text: ['Fire danger is moderate. Campfires are permitted only in the metal fire rings at Cedar Flats Campground, including the group sites. Fires on beaches, at trailheads, at picnic areas and in backcountry camps are prohibited.', {
-          3: 'Rescinded Sept. 13. See Order 18.',
+          3: 'Superseded by Order 18, Sept. 13.',
         }] },
       { no: 11, date: 'Aug. 26', until: 4, kind: 'ROAD WORK', subject: 'Lakeshore Rd near mile 4', by: ORD,
         text: 'Lakeshore Rd is down to one lane between mile 3.5 and mile 4.5 for paving, 7 am to 5 pm on weekdays. Flaggers control traffic. Expect delays of up to 15 minutes. Stopping in the work zone is prohibited.' },
       { no: 10, date: 'July 30', until: 4, kind: 'RESTRICTED ACTIVITY', subject: 'Catch and release only, Cathedral Creek', by: ORD,
-        text: 'Because of low summer flows, every fish caught in Cathedral Creek must be released at once. Bait is prohibited. Use artificial flies or lures with a single barbless hook. In force until October 31.' },
-      { no: 9, date: 'Apr. 26', until: 4, kind: 'SEASONAL CLOSURE', subject: 'Loon nesting coves, Echo Lake', by: ORD,
-        text: 'The two coves east of Cedar Flats marked with white buoys are closed to boats and swimmers from May 1 to September 30 while the loons nest. Stay outside the buoys.' },
+        text: 'Because of low summer flows, every fish caught in Cathedral Creek must be released at once. Bait is prohibited. Only artificial flies and lures with a single barbless hook may be used. In force until October 31.' },
+      { no: 9, date: 'April 26', until: 4, kind: 'SEASONAL CLOSURE', subject: 'Loon nesting coves, Echo Lake', by: ORD,
+        text: 'The two coves east of Cedar Flats marked with white buoys are closed to boats and swimmers from May 1 to September 30 while the loons nest. Entering the buoyed area is prohibited.' },
     ],
   },
 
@@ -140,7 +140,7 @@ export const rulesPage = {
     // Sections 1 to 9 and 10 to 18 are read as two halves.
     sections: [
       { h: '1. Hours and closures', items: [
-        sup('The park is open 24 hours a day, all year, except where closed by order.', 3, 16),
+        ['The park is open 24 hours a day, all year, except where closed by order.', { 3: 'The park is open 24 hours a day, all year, except where closed by order. [Superseded by Order 16.]', 5: 'The park is open 24 hours a day, all year, except where closed by order. [Superseded by Order 27.]' }],
         'The Chief Ranger may close any area, trail, road or building for public safety or to protect park resources. Closures are posted at the site.',
         'Entering a closed area is prohibited.',
       ] },
@@ -287,7 +287,7 @@ export const rulesPage = {
         5: 'These rules and the orders in force are enforced by the Chief Ranger.',
       }],
       'Fines are due within 30 days of the citation, at the ranger station or by check to Echo Basin Park Authority, P.O. Box 40, Tolliver.',
-      'To contest a citation, write to the board within 30 days, giving the citation number and your reasons. You don\'t have to pay until the board has decided. It hears contested citations at its next regular meeting, and you may attend and speak.',
+      'To contest a citation, write to the board within 30 days, giving the citation number and your reasons. Payment is not due until the board has decided. It hears contested citations at its next regular meeting, and you may attend and speak.',
     ],
     see: ['about/#board', 'The board and its meetings'],
   },

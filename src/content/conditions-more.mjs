@@ -29,7 +29,7 @@ export const conditionsMore = {
       4: 'Reports as of Sept. 16.',
       5: 'No reports since Sept. 16.',
     }],
-    caveat: "If there's no recent report, go by the General line, which is what the trail is usually like. Echo Basin is a natural area and things change quickly. A tree down or a high creek can change a hike overnight, so treat any report more than a few days old as a rough guide.",
+    caveat: "If there's no recent report, go by the General line, which is what the trail is usually like. A tree down or a high creek can change a hike overnight, so treat any report more than a few days old as a rough guide.",
     head: ['Trail', 'Elevation', 'Reported'],
     general: 'General:',
     rows: [
@@ -54,14 +54,14 @@ export const conditionsMore = {
           { date: '9/8', text: 'Boardwalk in good condition. New bench at post 3. Upper loop dry.' },
         ],
         general: ['Boardwalk is flat and wheelchair accessible. Past it the upper loop is dirt, with roots and a few steps. No pets.', {
-          5: "It's taller than forty feet.",
+          5: 'No longer maintained.',
         }],
       },
       {
         n: '3', trail: 'Echo Point', elev: '3,540 ft to 4,330 ft',
         reports: [
           { from: 4, date: '9/14', text: 'Closed.' },
-          { from: 3, date: '9/13', text: 'Open, no shouting. Echo talks cancelled until further notice.' },
+          { from: 3, date: '9/13', text: 'Open, no shouting. Echo talks suspended until further notice.' },
           { date: '9/10', text: 'Good condition. Some loose rock on the last switchback. Take it slow coming down.' },
         ],
         general: 'Short and steep, 790 ft in a little over half a mile. Stay behind the rail at the top. No pets.',
@@ -114,7 +114,7 @@ export const conditionsMore = {
 
   open: {
     h2: "What's open",
-    intro: ['Status as of 6 am today. Hours are summer hours, through September 30.', {
+    intro: ['Status as of 6 am today. Usual hours are summer hours.', {
       4: 'Status as of Sept. 16.',
     }],
     head: ['Facility', 'Today', 'Usual hours'],
@@ -122,8 +122,8 @@ export const conditionsMore = {
       ['Basin Lodge', ['Open', { 3: 'Open. All guests inside by dusk.', 4: 'Open. One light on in the lobby.', 5: 'Closed' }], ['Front desk 24 hours. Check-in 4 pm, check-out 11 am.', {
         4: 'Front desk 24 hours. Not answering the phone.',
       }]],
-      ['Lodge dining room', ['Open', { 4: 'Closed' }], 'Breakfast 7 to 10 am, dinner 5:30 to 8:30 pm'],
-      ['Lodge store', ['Open', { 3: 'Open. No firewood sales.', 4: 'Closed' }], '7 am to 9 pm. Groceries, ice, firewood, fuel canisters.'],
+      ['Lodge dining room', ['Open', { 3: 'Open. Last dinner seating 7 pm.', 4: 'Closed' }], ['Breakfast 7 to 10 am, dinner 5:30 to 8:30 pm', { 3: 'Breakfast 7 to 10 am. Last seating for dinner 7 pm.' }]],
+      ['Lodge store', ['Open', { 3: 'Open until 7:30 pm. No firewood.', 4: 'Closed' }], ['7 am to 9 pm. Groceries, ice, firewood, fuel canisters.', { 3: '7 am to 7:30 pm. Groceries, ice, fuel canisters.' }]],
       ['Lodge dock', ['Open', { 2: 'Open. Stay in sight of the dock.', 4: 'Closed' }], 'Canoe and kayak rental by the hour, 8 am to 6 pm. Life jackets included.'],
       ['Cedar Flats Campground', ['Open. 82% full this weekend.', { 3: 'Open. Everyone in tents by 7:42 pm.', 4: 'Closed Sept. 16. Tents still standing.' }], ['Check-in 2 pm, check-out 12 noon. Quiet hours 10 pm to 6 am.', {
         2: 'Check-in 2 pm, check-out 12 noon. Quiet hours start at dusk.',
@@ -141,13 +141,12 @@ export const conditionsMore = {
     paras: [
       ['The lodge front desk updates this page every morning by 6 am. Rangers call in trail and road changes during the day, and the desk adds them as they come in.', {
         3: 'The lodge front desk updates this page every hour during daylight.',
-        4: 'Last updated Sept. 16 at the lodge front desk.',
-        5: 'No longer updated.',
+        4: 'Nothing has been posted since Sept. 16.',
       }],
       "The same notices go up on paper at both entrance stations, the lodge front desk and the board at each trailhead. If the paper and this page don't match, go by whichever has the later date.",
       ['Conditions on this page means trails, roads, closures, fire danger and the weather at the lake and the pass. For a forecast, call the ranger line at 555-0142, 6 am to 8 pm.', {
         3: "Since Sept. 13 a conditions report also gives a location. Ask the ranger line, 555-0142, or the front desk for a direction and a distance from where you are. If it's under half a mile, stay inside.",
-        4: "Ask in daylight. Please don't call the ranger line after dark.",
+        4: "Call the ranger line in daylight and ask where conditions were last reported. Please don't call after dark.",
       }],
     ],
   },

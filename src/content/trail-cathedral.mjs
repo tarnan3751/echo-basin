@@ -153,7 +153,7 @@ export const trailCathedral = {
         { text: "One car has been in the lot since the morning of the 14th. Please don't leave notes on it.", from: 4, until: 4 },
       ] },
       { id: 'access', h2: 'Accessibility', body: [
-        "The boardwalk loop is 0.7 mile around and level the whole way. It's 6 ft wide with a low curb on both edges, and there are no steps. Most of the numbered posts have a bench with room beside it for a wheelchair.",
+        "The boardwalk loop is 0.7 mile around and level the whole way. It's 6 feet wide with a low curb on both edges, and there are no steps. Most of the numbered posts have a bench with room beside it for a wheelchair.",
         ['Allow 30 to 45 minutes for the boardwalk at an easy pace.', {
           3: 'Allow 45 minutes for the boardwalk, and start by 4 pm.',
           4: '',
@@ -164,7 +164,7 @@ export const trailCathedral = {
       ] },
       { id: 'boardwalk', h2: 'Staying on the boardwalk', body: [
         'The big trees here have wide, shallow roots, most of them in the top two feet of soil. Every step off the boards packs the ground down over them. Before the first boardwalk was built, the ground around the biggest trees was trampled bare.',
-        "Please keep off the nurse log and stay out of the hollow cedar. Kids always want to. Both are older than the lodge by a few hundred years.",
+        "Please keep off the nurse log and stay out of the hollow cedar. Kids always want to. Both are several hundred years old.",
         ['If you drop something off the boardwalk, step down carefully, pick it up and get straight back on.', {
           3: 'If you drop something off the boardwalk, leave it there and tell the front desk at the lodge where it is.',
         }],

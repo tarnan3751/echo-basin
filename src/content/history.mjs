@@ -31,7 +31,7 @@ export const historyPage = {
   titles: [
     'History | Echo Basin National Park',
     'History | Echo Basin National Park',
-    'History: Four Echoes Since 1887 | Echo Basin National Park',
+    'History | Echo Basin National Park',
     "History: Please Don't Test the Echo | Echo Basin National Park",
     'History | Echo Basin',
     'History | Echo Basin',
@@ -39,15 +39,15 @@ export const historyPage = {
   ],
   h1: 'History',
   intro: ["This is a short history of Echo Basin, put together from the records kept at the ranger station. If you know something we've got wrong, tell us at the station.", {
-    5: 'This page is no longer being updated.',
+    5: 'Corrections are not being taken.',
     6: "You're already in the record.",
   }],
 
   first: {
     h2: 'The first people',
     paras: [
-      'People have lived in and traveled through the basin for at least 9,000 years. Stone tools and old hearths have been found along the north shore of the lake and in Cedar Gap, and there are camp sites near Halloran Meadows that were used over many summers.',
-      'The Authority consults the tribes whose homelands include the basin before any work that could disturb a site, and about the names we put on maps and signs.',
+      'People have lived in and traveled through the basin for at least 9,000 years. Stone tools and old hearths have been found along the north shore of the lake and in Cedar Gap, and there are campsites near Halloran Meadows that were used over many summers.',
+      'We consult the tribes whose homelands include the basin before any work that could disturb a site, and about the names on our maps and signs.',
       'Archaeological sites are protected by federal law. If you find something that looks old, leave it where it is and tell a ranger.',
     ],
   },
@@ -56,7 +56,7 @@ export const historyPage = {
     h2: 'The 1887 survey',
     paras: [
       "In August 1887 a government survey party of six under Amos Halloran spent nineteen days in the basin. They mapped the lake shore and crossed the pass on September 2. Lewis Dunning, the party's topographer, drew the first map of the basin from their notes.",
-      'On August 23 Halloran and Dunning climbed the bluff above their camp, which is now Echo Point. Dunning shouted and Halloran timed what came back with his watch. His notebook entry for that day is the first written account of the echo: "four distinct returns," from four walls of rock below the meadows. He sketched the slope, lettered the cliffs A to D and wrote down each time. His times match the park\'s echo chart to a tenth of a second.',
+      'On August 23 Halloran and Dunning climbed the bluff above their camp, which is now Echo Point. Dunning shouted and Halloran timed what came back with his watch. His notebook entry for that day is the first written account of the echo: "four distinct returns," from four walls of rock below the meadows. He sketched the slope, lettered the cliffs A to D and wrote down each time.',
       ["Halloran's granddaughter gave the notebook to the park in 1966. It's in a glass case in the lodge lobby, open to that page.", {
         4: 'The notebook was moved from the lodge lobby to the ranger station on the 16th.',
       }],
@@ -78,10 +78,10 @@ export const historyPage = {
   },
 
   cathedral: {
-    h2: 'The fight for Cathedral Stand',
+    h2: 'Logging and Cathedral Stand',
     paras: [
       'Logging reached the west end of the lake in 1908. The Tolliver Lumber Company cut the flats along the Echo River and floated the logs down to its mill. In 1912 it marked the old-growth stand on the north shore for cutting.',
-      'Edith Marsh, a schoolteacher from Tolliver, spent the summers of 1912 and 1913 photographing the stand on glass plates with a borrowed camera. She sent prints to newspapers in the city and to anyone in government who would look at them. The cutting was put off in 1913, and the company left the basin the next year.',
+      'Edith Marsh, a schoolteacher from Tolliver, photographed the stand on glass plates in the summers of 1912 and 1913 and sent prints to newspapers in the city and to government officials. The cutting was put off in 1913. The company left the basin in 1914.',
       'In 1916 the basin was made a forest reserve, with Cathedral Stand inside it. Forty of her plates survive, and prints of six hang in the lodge dining room.',
     ],
   },
@@ -106,7 +106,7 @@ export const historyPage = {
   },
 
   park: {
-    h2: 'A national park, and the Authority',
+    h2: 'The national park and the Authority',
     paras: [
       'Echo Basin National Park was established in 1938. It took in the old forest reserve and the high country up to the pass, 186,000 acres in all. In 1964 the Echo Basin Park Authority was created to run it, with a board of seven members.',
     ],
@@ -130,7 +130,7 @@ export const historyPage = {
       ['Corrie Peak', "For the corrie, or cirque, on its north side."],
       ['Mt. Tolliver', 'Named for the same man as the town, Jacob Tolliver, who ran freight wagons up the valley in the 1880s.'],
       ['Low Knob', "It's on the 1887 map. Nobody knows who named it."],
-      ['Cedar Flats', "The CCC camp was Camp Cedar Flat. The campground kept the name and picked up an s along the way. Nobody's sure when."],
+      ['Cedar Flats', 'The CCC camp was Camp Cedar Flat. The campground has been Cedar Flats since at least the 1950s.'],
     ],
   },
 
@@ -149,7 +149,7 @@ export const historyPage = {
       { date: '1951', text: 'Six cabins added at the lodge.' },
       { date: '1964', text: 'Echo Basin Park Authority created.' },
       { date: '1968', text: 'First Cathedral Stand boardwalk.' },
-      { date: 'Last fall', text: "Sam Whitlow's trail crew finishes its second summer rebuilding the Cathedral Stand boardwalk. One more to go." },
+      { date: 'This summer', text: ["Sam Whitlow's trail crew finishes rebuilding the Cathedral Stand boardwalk, after three summers.", { 5: 'The trail crew finishes rebuilding the Cathedral Stand boardwalk, after three summers.' }] },
       { date: 'Sept. 16', text: 'S. Whitlow (trail crew) signed in at Cathedral Stand, 7 am. Not signed out.', from: 4 },
     ],
   },
@@ -174,7 +174,7 @@ export const historyPage = {
     label: ["Two pages of a field notebook from 1887. The right-hand page has a pen sketch of a slope rising in four steps to a meadow, the cliffs lettered A to D with times of 1 1/10, 2 2/5, 3 4/5 and 5 1/2 seconds, and handwritten notes that say \"Four distinct returns.\" The left-hand page has columns of survey bearings. Beside it is the case's printed label.", {
       2: "Two pages of Amos Halloran's 1887 field notebook, with his sketch of the four cliffs and their times, 1 1/10 to 5 1/2 seconds, and the words \"Four distinct returns.\" A penciled slip beside the label, signed J.H., says \"His times match mine to a tenth. No fifth in 1887.\"",
       3: "Two pages of Amos Halloran's 1887 field notebook, with his sketch of the four cliffs and their times. A penciled slip by the label says \"His times match mine to a tenth. No fifth in 1887.\" A typed strip pasted over the label's line about Echo Point says \"Closed to shouting until further notice.\"",
-      4: "Two pages of Amos Halloran's 1887 field notebook, with his sketch of the four cliffs and their times. On the label, \"On display in the lodge lobby\" is crossed out in pen and \"Ranger station, 9/16\" written under it.",
+      4: "Two pages of Amos Halloran's 1887 field notebook, with his sketch of the four cliffs and their times. On the label, \"On display in the lodge lobby\" is crossed out in pen and \"Ranger station, 9/16\" written under it. June's slip and the typed strip are still on the label.",
     }],
     title: "Halloran's field notebook, 1887",
     sub: 'Basin Lodge, lobby case',
@@ -188,8 +188,8 @@ export const historyPage = {
       ['26', 'N 58° E', '7.10', 'creek 8 ft'],
       ['27', 'N 80° E', '3.35', ''],
       ['28', 'N 49° E', '5.90', 'camp'],
-      ['29', 'N 12° W', '2.40', 'up the bluff'],
-      ['30', 'N 30° W', '1.75', 'rock'],
+      ['29', 'N 12° W', '12.60', 'up the bluff'],
+      ['30', 'N 30° W', '9.85', 'rock'],
       ['31', '', '', 'top. See opp.'],
     ],
     note41: ['Aug. 22. Rain in the night.', 'Camp moved to the N. shore', 'near the head of the lake.'],
