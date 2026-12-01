@@ -26,6 +26,7 @@ That rebuilds `dist/`. There's nothing to install. It's been built with Node 22 
 - `src/pages/` has one file for each page, and `src/pages.mjs` lists them
 - `src/scene-*.mjs` draw the pictures. They're SVG made by code, so there are no image files
 - `src/site.css` and `src/runtime.js` handle the layout and what the pages do as you read
+- `src/blocks.mjs` lays out the plainer reading most pages carry under their main part (tables, lists of rules, dated notices), and `src/css/` has the styles for it, one file for each page
 - `echo-check.mjs` checks that the echo diagram still agrees with the park map, and `profile-check.mjs` does the same for the trail profile
 - `picture-check.mjs` checks that none of the pictures has changed since they were last recorded in `pictures.lock.json`
 - `shots.mjs` photographs every page at every stage into `shots/`, and `preview.mjs` does one picture by itself. They need Chrome on the machine and nothing else

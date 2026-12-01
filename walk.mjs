@@ -44,7 +44,9 @@
 //   --shots       also saves the screen at each stop, each stage and each picture catching up, in shots/walk/
 //                 (--shots=DIR for another folder)
 //
-//   The orders the pacing was tuned on (bible 10.2), on the finished site of seventeen pages. Each gives the same
+//   The orders the pacing was tuned on (bible 10.2), on the site of seventeen pages it had then. The three pages added
+//   since (History, Park rules, About the Authority) score as any page does, and the plainer sections added to the
+//   others score nothing, so these orders reach the same stages on the same pages as before. Each gives the same
 //   stages at the same markers with or without --load.
 //   the menu's order, then the Plan page
 //   node walk.mjs index.html explore/index.html trails/index.html wildlife/index.html safety/index.html \

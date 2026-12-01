@@ -38,7 +38,7 @@ export const aboutPage = {
 
   // The organization chart. Every word lettered on it is here. Names are replaced by post numbers at 3 (the memo's
   // "No names on the radio, post numbers only"), the three missing leads are marked by date at 4 and struck at 5,
-  // when every staff box but the chief ranger's is struck through. At 6 a box is added at the foot.
+  // when every staff box but the director's and the chief ranger's is struck through. At 6 a box is added at the foot.
   pic: {
     cap: ["The Authority's organization chart. Head counts are for summer.", {
       3: 'Organization chart, amended Sept. 13. Staff use post numbers on the radio, not names.',

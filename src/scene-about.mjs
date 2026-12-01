@@ -9,7 +9,7 @@
 //      covered with correction tape and a post number typed over it.
 //   4  the slip retyped with the new date. In pen: "no contact since" and the date beside each of the three units whose
 //      leads are missing, the rangers' 31 struck out and 1 written in, and the board's October meeting cancelled.
-//   5  every staff box struck through in pen but the chief ranger's, the three leads marked "Not on current staff list",
+//   5  every staff box struck through in pen but the director's and the chief ranger's (both post 1), the three leads marked "Not on current staff list",
 //      and the summer total struck out and 1 written in.
 //   6  one box added in pen at the foot of the chart: visitor no. 412,001.
 // Nothing else is ever drawn on it.
