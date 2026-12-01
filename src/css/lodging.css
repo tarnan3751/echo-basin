@@ -1,0 +1,4 @@
+/* the Lodging page: the plain reading under the dusk band (src/content/lodging-more.mjs), on the ordinary paper */
+.sec.lodging-more{padding-top:clamp(40px,4.5vw,64px)}
+.lodging-more .info__h+.info__list{margin-top:6px}
+.lodging-more .tbl--info tbody th{white-space:nowrap}
