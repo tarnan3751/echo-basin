@@ -128,7 +128,7 @@ export const conditionsMore = {
       ['Cedar Flats Campground', ['Open. 82% full this weekend.', { 3: 'Open. Everyone in tents by 7:42 pm.', 4: 'Closed Sept. 16. Tents still standing.' }], ['Check-in 2 pm, check-out 12 noon. Quiet hours 10 pm to 6 am.', {
         2: 'Check-in 2 pm, check-out 12 noon. Quiet hours start at dusk.',
       }]],
-      ['Showers and laundry, Cedar Flats', ['Open', { 4: 'Closed' }], ['Coin-operated, 6 am to 10 pm', { 3: 'Coin-operated, 6 am to 7:42 pm' }]],
+      ['Showers and laundry, Cedar Flats', ['Open', { 4: 'Closed' }], ['Coin-operated, 6 am to 10 pm', { 2: 'Coin-operated, 6 am to dusk', 3: 'Coin-operated, 6 am to 7:42 pm' }]],
       ['Entrance stations, West and South', ['Open', { 4: 'Open. No charge to leave.', 5: 'Empty' }], 'Staffed 7 am to 7 pm. Self-pay box after hours.'],
       ['Ranger station', ['Open', { 3: 'Open. Permits until 12 noon.', 4: 'Open. Not issuing permits.', 5: 'One ranger' }], '8 am to 5 pm daily. Backcountry permits, first aid.'],
       ['Pass Hut', ['Staffed', { 3: 'Not staffed after dark', 4: 'Door found open 9/15. Do not go in.' }], 'Warming hut. Staffed daily through Sept. 30.'],

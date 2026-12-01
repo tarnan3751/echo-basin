@@ -68,10 +68,10 @@ export const lodgingMore = {
     }],
     head: ['Loop', 'Sites', 'Tents and RVs', 'Restrooms and water', 'Accessible sites', 'Booking'],
     rows: [
-      ['Loop A', '1 to 28', 'Tents, RVs and trailers up to 27 ft', 'Flush toilets, taps', '4 and 6', 'Reservable'],
-      ['Loop B', '29 to 54', 'Tents, vans and pickup campers. No RVs or trailers.', 'Flush toilets, taps', '31', 'Reservable'],
+      ['Loop A', '1 to 28', 'Tents, RVs and trailers up to 27 ft', 'Flush toilets, taps', '4 and 6', ['Reservable', { 4: 'Closed' }]],
+      ['Loop B', '29 to 54', 'Tents, vans and pickup campers. No RVs or trailers.', 'Flush toilets, taps', '31', ['Reservable', { 4: 'Closed' }]],
       ['Loop C', '55 to 80', 'Tents only', 'Flush toilets, taps', 'None', ['First come, first served', { 4: 'Closed' }]],
-      ['Group sites', 'G1 and G2, behind Loop C', 'Tents only, up to 20 people a site. $60 a night.', 'Loop C restrooms. A tap at each site.', 'None', 'Reservation required'],
+      ['Group sites', 'G1 and G2, behind Loop C', 'Tents only, up to 20 people a site. $60 a night.', 'Loop C restrooms. A tap at each site.', 'None', ['Reservation required', { 4: 'Closed' }]],
     ],
     note: 'Every site has a fire ring, a picnic table and a bear locker. No hookups. The camp host is at site 1.',
     reserveH: 'Reserving a site',
@@ -109,10 +109,11 @@ export const lodgingMore = {
       { h: 'Quiet hours', items: [
         ['Quiet hours are 10 pm to 6 am.', { 2: 'Quiet hours are dusk to 6 am.', 3: 'No shouting, singing or whistling at any hour.' }],
         { text: 'From dusk until daylight, stay in your tent. Staff do not visit sites after dark.', from: 3, until: 3 },
+        { text: 'Keep RV blinds on the lake side closed after dusk.', from: 3, until: 3 },
       ] },
       { h: 'Generators', items: [
         'Generators may be run 8 to 10 am and 4 to 6 pm only.',
-        ['Generators are not permitted in Loop B, Loop C or the group sites.', { 3: 'Keep RV blinds on the lake side closed after dusk.' }],
+        'Generators are not permitted in Loop B, Loop C or the group sites.',
       ] },
       { h: ['Fires and firewood', { 3: 'Fires and lights' }], items: [
         ['Fires are permitted only in the fire ring at your site. Keep them small and do not leave them unattended.', { 3: 'Campfires are not permitted.' }],

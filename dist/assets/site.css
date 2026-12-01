@@ -703,6 +703,11 @@ main + .foot{--ink2:rgba(245,241,227,.7);--line:rgba(245,241,227,.22);--ink:#F5F
   .explore-climate .tbl td:last-child{grid-column:1/-1;min-width:0;padding:2px 0 14px;color:var(--ink2)}
 }
 
+/* the Lodging page: the plain reading under the dusk band (src/content/lodging-more.mjs), on the ordinary paper */
+.sec.lodging-more{padding-top:clamp(40px,4.5vw,64px)}
+.lodging-more .info__h+.info__list{margin-top:6px}
+.lodging-more .tbl--info tbody th{white-space:nowrap}
+
 /* Trails page, the reading under the map (src/pages/trails.mjs): a line with nothing to say at a stage is not shown */
 .trails .more :is(p,li).t:empty{display:none}
 .trails .more .lede+.info__list{margin-top:16px}

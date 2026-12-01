@@ -142,7 +142,7 @@ export const safetyMore = {
       ['Basin Lodge', ['Lobby and front porch, any hour', { 3: 'Lobby only after dusk', 5: 'Closed' }]],
       ['Ranger station', 'Outside the front door'],
       ['Entrance stations', ['Outside the booth, West and South', { 5: 'Nobody there' }]],
-      ['Cedar Flats', ['Camp host site, A1', { 4: 'Closed' }]],
+      ['Cedar Flats', ['Outside the shower building, by the entrance', { 4: 'Closed' }]],
       ['Pass Hut', ['Radio, daily through Sept. 30', { 3: 'Radio, daylight only', 4: 'No answer since Sept. 15' }]],
     ],
     paras: [
