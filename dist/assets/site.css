@@ -713,6 +713,11 @@ main + .foot{--ink2:rgba(245,241,227,.7);--line:rgba(245,241,227,.22);--ink:#F5F
 .programs .more .info__body>.lede+.info__list,.programs-more .info__body>.lede+.info__list{margin-top:16px}
 .programs .more .info__body>.lede+.log__list{margin-top:18px}
 
+/* the Rangers page's table of staffed places (src/pages/rangers.mjs): room for the place and the hours, so the long
+   names don't stack one word to a line and the notes take what is left */
+#stations .tbl--info tbody th{width:21%;min-width:8em}
+#stations .tbl--info td:nth-child(2){width:27%}
+
 /* Trails page, the reading under the map (src/pages/trails.mjs): a line with nothing to say at a stage is not shown */
 .trails .more :is(p,li).t:empty{display:none}
 .trails .more .lede+.info__list{margin-top:16px}
