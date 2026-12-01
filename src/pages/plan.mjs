@@ -5,6 +5,10 @@
 // The page heading is the page's name, the plan heading's stage 0 words. It does not change by stage, as the last
 // button's words do not: the heading that changes is the closing screen's, which keeps its words and is now an h2.
 //
+// Between those, the plainer planning sections (src/content/plan-more.mjs, laid out with src/blocks.mjs): all fees,
+// driving times, services, weather and seasons, pets, accessible facilities, a doctor, and maps. None of them scores.
+// Services and driving times carry a marker each, as the two whose words change most by stage 4.
+//
 // The pier picture is the ending (bible 10.5). It always shows the site's stage, and its marker is the ending's: at
 // stage 5 it fires stage 6 when four fifths of the picture has come up into the window, so the reader has seen the
 // people on the pier, and their own shadow in front of them, before the other shadow comes. Below stage 5 it is an
@@ -13,7 +17,9 @@
 // stage 5 the last button is an ordinary link to where the page's go.last says (the Trails page, here).
 import { C } from '../content.mjs';
 import { planPage as P } from '../content/plan.mjs';
+import { planMore as M } from '../content/plan-more.mjs';
 import { esc, t, el, w, plate } from '../html.mjs';
+import { info, lede, paras, note, sub, defs, list, table, to } from '../blocks.mjs';
 
 // the park's mark, as in the header, printed on the pass
 const MARK = '<svg class="pass__mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M4,20.6 L15.5,4.6 L21.5,13.2 L25.5,9.4 L36,20.6Z" fill="currentColor"/><path d="M8.2,25.4 H31.8 M12.8,30 H27.2 M17.4,34.6 H22.6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><circle cx="31.6" cy="6.4" r="3.3" fill="#F2B441"/></svg>';
@@ -76,10 +82,59 @@ const faq = () => `<section class="info" id="faq" data-read="faq">
   <div class="info__body faq">${P.faq.items.map(([q, a]) => `<div class="faq__item"><h3>${w(q)}</h3>${el('p', '', a)}</div>`).join('')}</div>
 </section>`;
 
-const visit = () => `<section class="sec visit" id="visit">
+// a "see also" line under a section: [address, words]
+const see = (ctx, [address, words]) => `<p class="note plan-see">${to(ctx, address, words)}</p>`;
+
+const feeTable = () => info('fee-table', M.feeTable.h2, [
+  table({ head: M.feeTable.head, rows: M.feeTable.rows }),
+  paras(M.feeTable.paras),
+].join('\n'));
+
+const drive = () => info('drive', M.drive.h2, [
+  lede(M.drive.intro),
+  table({ head: M.drive.head, rows: M.drive.rows }),
+  paras(M.drive.paras),
+].join('\n'), { mark: true });
+
+const services = ctx => info('services', M.services.h2, [
+  lede(M.services.intro),
+  defs(M.services.rows),
+  see(ctx, M.services.link),
+].join('\n'), { mark: true });
+
+const seasons = ctx => info('seasons', M.seasons.h2, [
+  lede(M.seasons.intro),
+  table({ head: M.seasons.head, rows: M.seasons.rows }),
+  note(M.seasons.note),
+  paras([M.seasons.pack]),
+  see(ctx, M.seasons.link),
+].join('\n'));
+
+const pets = ctx => info('pets', M.pets.h2, [
+  lede(M.pets.intro),
+  sub(M.pets.can.h3), list(M.pets.can.items),
+  sub(M.pets.cant.h3), list(M.pets.cant.items),
+  paras(M.pets.paras),
+  see(ctx, M.pets.link),
+].join('\n'));
+
+const accessMore = () => info('access-more', M.accessMore.h2, list(M.accessMore.items));
+
+const medical = ctx => info('medical', M.medical.h2, [
+  lede(M.medical.intro),
+  defs(M.medical.rows),
+  see(ctx, M.medical.link),
+].join('\n'));
+
+const maps = () => info('maps', M.maps.h2, [
+  lede(M.maps.intro),
+  paras(M.maps.paras),
+].join('\n'));
+
+const visit = ctx => `<section class="sec visit" id="visit">
 <div class="wrap">
   <h1 class="mis">${esc(C.plan.h2[0])}</h1>
-  ${[hours(), fees(), getting(), access(), faq()].join('\n')}
+  ${[hours(), fees(), feeTable(), getting(), drive(), services(ctx), seasons(ctx), pets(ctx), access(), accessMore(), medical(ctx), maps(), faq()].join('\n')}
 </div>
 </section>`;
 
@@ -105,5 +160,5 @@ export default {
   go: { last: 'trails/' },
   updated: 'Aug. 28',
   description: 'Hours, fees and directions for Echo Basin National Park. A work of fiction.',
-  main: ctx => [visit(), plan(ctx)].join('\n'),
+  main: ctx => [visit(ctx), plan(ctx)].join('\n'),
 };
