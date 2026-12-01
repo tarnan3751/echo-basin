@@ -17,7 +17,7 @@ const linked = (ctx, words, address, link) => `<p class="info__p">${w(words)} ${
 const more = ctx => {
   const { choosing: c, trailheads: h, bring: b, etiquette: e, overnight: o } = M;
   return `<div class="wrap more">
-${info('choosing', c.h2, [lede(c.intro), table({ head: c.head, rows: c.rows, min: 600 }), para(c.rating), para(c.times)].join('\n'))}
+${info('choosing', c.h2, [lede(c.intro), table({ head: c.head, rows: c.rows, min: 600, stack: true }), para(c.rating), para(c.times)].join('\n'))}
 ${info('trailheads', h.h2, [lede(h.intro), sub(h.lodge.h3), defs(h.lodge.rows), sub(h.stand.h3), defs(h.stand.rows), sub(h.overflow.h3), para(h.overflow.text)].join('\n'))}
 ${info('bring', b.h2, [lede(b.intro), list(b.items)].join('\n'), { mark: true })}
 ${info('etiquette', e.h2, [lede(e.intro), list(e.items), `<p class="note">${w(e.note)} ${to(ctx, 'rules/', e.link)}.</p>`].join('\n'), { mark: true })}

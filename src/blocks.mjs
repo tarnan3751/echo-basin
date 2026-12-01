@@ -41,9 +41,12 @@ export const steps = items => `<ol class="info__steps">${items.map(li).join('')}
 
 // A table. head: the column heads. rows: each an array of cells, the first of which is the row's own heading.
 // min: the narrowest the table is drawn, in pixels, before it scrolls sideways on a small screen (520 unless given).
-export const table = ({ head, rows, min }) => `<div class="tbl-wrap"><table class="tbl tbl--info"${min ? ` style="min-width:${+min}px"` : ''}>
+// stack: for a table with too many columns to read on a phone. Below 700 pixels each row is set as a block, the row's
+// heading first and each cell under it after its column's head, so nothing has to be scrolled sideways.
+const plain = x => Array.isArray(x) ? x[0] : x;
+export const table = ({ head, rows, min, stack }) => `<div class="tbl-wrap"><table class="tbl tbl--info${stack ? ' tbl--stack' : ''}"${min ? ` style="--min:${+min}px"` : ''}>
   <thead><tr>${head.map(h => `<th scope="col">${w(h)}</th>`).join('')}</tr></thead>
-  <tbody>${rows.map(r => { const cells = isEntry(r) ? r.cells : r; return `<tr${isEntry(r) ? when(r) : ''}>${cells.map((c, i) => i ? el('td', '', c) : `<th scope="row">${w(c)}</th>`).join('')}</tr>`; }).join('\n  ')}</tbody>
+  <tbody>${rows.map(r => { const cells = isEntry(r) ? r.cells : r; return `<tr${isEntry(r) ? when(r) : ''}>${cells.map((c, i) => i ? el('td', '', c, stack && plain(head[i]) ? ` data-th="${esc(plain(head[i]))}"` : '') : `<th scope="row">${w(c)}</th>`).join('')}</tr>`; }).join('\n  ')}</tbody>
 </table></div>`;
 
 // questions and answers: [[question, answer], ...]

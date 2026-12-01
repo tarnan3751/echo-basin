@@ -370,7 +370,7 @@ figcaption{font-size:15px;line-height:1.4;color:var(--ink2);margin-top:14px;max-
 .info__body>.info__p+.hours,.info__body>.info__p+.info__list,.info__body>.info__p+.info__steps{margin-top:16px}
 .info .tbl-wrap{margin-top:20px}
 .info__body>.tbl-wrap:first-child{margin-top:0}
-.tbl--info{font-size:16px;line-height:1.42;min-width:520px}
+.tbl--info{font-size:16px;line-height:1.42;min-width:var(--min,520px)}
 .tbl--info th,.tbl--info td{padding:11px 16px 11px 0}
 .tbl--info tbody th{font:600 16px/1.42 var(--sans);font-variation-settings:normal}
 .tbl--info td:last-child,.tbl--info th:last-child{padding-right:0}
@@ -624,6 +624,16 @@ main + .foot{--ink2:rgba(245,241,227,.7);--line:rgba(245,241,227,.22);--ink:#F5F
   .tbl td:not(.status){white-space:nowrap}
   /* the plainer tables are mostly words, and wrap */
   .tbl.tbl--info td:not(.status){white-space:normal}
+  /* a table with too many columns for a phone: each row a block, each cell after its column's head */
+  .tbl--stack,.tbl--stack tbody,.tbl--stack tr,.tbl--stack tbody th,.tbl--stack td{display:block}
+  .tbl--stack{min-width:0}
+  .tbl--stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .tbl--stack tr{padding:13px 0;border-bottom:1px solid var(--line)}
+  .tbl.tbl--stack tbody th,.tbl.tbl--stack td{border:0;padding:0;width:auto;min-width:0;white-space:normal}
+  .tbl.tbl--stack tbody th{font-size:17px;margin-bottom:5px}
+  .tbl.tbl--stack td{margin-top:3px}
+  .tbl--stack td[data-th]::before{content:attr(data-th) ": ";font-weight:600;color:var(--ink2)}
+  .tbl--stack td:empty{display:none}
   .tbl th:last-child,.tbl td:last-child{padding-right:0}
   .tbl thead th{font-size:13px}
   .tbl tbody th{font-size:16.5px}
@@ -772,8 +782,10 @@ main + .foot{--ink2:rgba(245,241,227,.7);--line:rgba(245,241,227,.22);--ink:#F5F
 
 /* the Rangers page's table of staffed places (src/pages/rangers.mjs): room for the place and the hours, so the long
    names don't stack one word to a line and the notes take what is left */
-#stations .tbl--info tbody th{width:21%;min-width:8em}
-#stations .tbl--info td:nth-child(2){width:27%}
+@media (min-width:701px){
+  #stations .tbl--info tbody th{width:21%;min-width:8em}
+  #stations .tbl--info td:nth-child(2){width:27%}
+}
 
 /* The trail pages' practical sections (src/trail.mjs, details): ordinary .info sections, with their two columns on
    the same line as the trail grid's above them, so the reading carries straight on down the right-hand column.

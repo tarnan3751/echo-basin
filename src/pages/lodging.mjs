@@ -35,7 +35,7 @@ const lodge = ctx => info('lodge', M.lodge.h2, [lede(M.lodge.lede), defs(M.lodge
 
 const campground = () => { const c = M.campground; return info('campground', c.h2, [
   lede(c.lede),
-  table({ head: c.head, rows: c.rows, min: 640 }),
+  table({ head: c.head, rows: c.rows, min: 640, stack: true }),
   note(c.note),
   sub(c.reserveH), ...c.reserve.map(para),
   sub(c.firstH), para(c.first), steps(c.steps),

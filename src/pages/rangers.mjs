@@ -8,7 +8,7 @@ import { rangersMore as M } from '../content/rangers-more.mjs';
 import { el, t, plate, esc, during } from '../html.mjs';
 import { info, lede, para, paras, note, sub, table, to } from '../blocks.mjs';
 
-const stations = () => info('stations', M.stations.h2, [lede(M.stations.lede), table({ head: M.stations.head, rows: M.stations.rows, min: 560 }), note(M.stations.note)].join('\n'));
+const stations = () => info('stations', M.stations.h2, [lede(M.stations.lede), table({ head: M.stations.head, rows: M.stations.rows, min: 560, stack: true }), note(M.stations.note)].join('\n'));
 const work = () => info('work', M.work.h2, [lede(M.work.lede), ...[...M.work.jobs, M.work.winter, M.work.uniform].map(([h, p]) => sub(h) + para(p))].join('\n'));
 const contact = ctx => { const [a, link, b] = M.contact.jobs; return info('contact', M.contact.h2, [paras(M.contact.paras), `<p class="info__p"${during({ until: 4 })}>${esc(a)}${to(ctx, 'about/#jobs', link)}${esc(b)}</p>`].join('\n'), { mark: true }); };
 const more = ctx => `<div class="wrap more">
