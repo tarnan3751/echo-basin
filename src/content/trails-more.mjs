@@ -113,7 +113,7 @@ export const trailsMore = {
       5: 'The park is closed to the public.',
     }],
     items: [
-      ["Stay on the trail, even where it's muddy. Walk through the puddle, not around it, because that's how a trail gets wide. A shortcut across Halloran Meadows this summer will still be there in ten years.", {
+      ["Stay on the trail, even where it's muddy. Walk through the puddle, not around it, because that's how a trail gets wide. A shortcut across Halloran Meadows this summer will still be there in twenty years.", {
         4: "Stay on the trail. The beaches and the bench edge count as off it.",
       }],
       ["Don't cut the switchbacks on the Echo Point trail. Every shortcut turns into a gully the first time it rains.", {

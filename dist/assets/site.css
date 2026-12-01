@@ -656,3 +656,25 @@ main + .foot{--ink2:rgba(245,241,227,.7);--line:rgba(245,241,227,.22);--ink:#F5F
   #main.slip,#flash.go,.night::before,.typed span::after,.ly.creep,.ly.creep [data-from]{animation:none}
   .plate__frame::before,.plate__frame::after,.btn{transition:none}
 }
+
+/* Explore page: the background reading under the four landscapes (src/pages/explore.mjs) */
+.explore-climate .tbl td{white-space:normal}
+.explore-climate .tbl td:last-child{min-width:200px}
+.explore-climate+.note{margin-top:12px}
+.explore-end{margin:0;padding:22px 0 0;border-top:1.5px solid var(--ink);font-size:17px;line-height:1.5}
+.explore-end a{text-underline-offset:.2em;text-decoration-thickness:1.5px}
+/* on a phone the climate table fits the screen as the programs table does: the figures on one line and what grows
+   there under them, across the whole width */
+@media (max-width:700px){
+  .explore-climate .tbl,.explore-climate thead,.explore-climate tbody{display:block}
+  .explore-climate tr{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,.8fr) minmax(0,.95fr) minmax(0,.95fr) minmax(0,1.25fr);column-gap:8px;border-bottom:1px solid var(--line)}
+  .explore-climate thead tr{border-bottom:1.5px solid var(--ink)}
+  .explore-climate .tbl th,.explore-climate .tbl td{border-bottom:0;padding:12px 0 4px;white-space:normal}
+  .explore-climate .tbl thead th{padding-bottom:8px}
+  .explore-climate thead th:last-child{display:none}
+  .explore-climate .tbl td:last-child{grid-column:1/-1;min-width:0;padding:2px 0 14px;color:var(--ink2)}
+}
+
+/* Trails page, the reading under the map (src/pages/trails.mjs): a line with nothing to say at a stage is not shown */
+.trails .more :is(p,li).t:empty{display:none}
+.trails .more .lede+.info__list{margin-top:16px}
