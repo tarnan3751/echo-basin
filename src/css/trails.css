@@ -1,0 +1,3 @@
+/* Trails page, the reading under the map (src/pages/trails.mjs): a line with nothing to say at a stage is not shown */
+.trails .more :is(p,li).t:empty{display:none}
+.trails .more .lede+.info__list{margin-top:16px}
