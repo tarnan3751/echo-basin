@@ -720,6 +720,15 @@ main + .foot{--ink2:rgba(245,241,227,.7);--line:rgba(245,241,227,.22);--ink:#F5F
   .explore-climate .tbl td:last-child{grid-column:1/-1;min-width:0;padding:2px 0 14px;color:var(--ink2)}
 }
 
+/* History page. Halloran's notebook is lettered to be read at the 900 pixels it was drawn at: it is shown at that
+   width under the intro, and below 1020 pixels in its phone layout, page 42 alone with the label under it, at about a
+   phone's width, as Sam's survey sheet is. */
+.history__pic .plate{max-width:900px;margin-inline:auto}
+@media (max-width:1020px){
+  .history__pic .plate--history{max-width:420px}
+  .plate--history .plate__img{aspect-ratio:var(--arm)}
+}
+
 /* the Lodging page: the plain reading under the dusk band (src/content/lodging-more.mjs), on the ordinary paper */
 .sec.lodging-more{padding-top:clamp(40px,4.5vw,64px)}
 .lodging-more .info__h+.info__list{margin-top:6px}

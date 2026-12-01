@@ -171,7 +171,7 @@ export const trailCathedral = {
         'We close the stand in high wind, because the old trees drop branches.',
       ] },
       { id: 'history', h2: 'History', body: [
-        'The loggers reached the west end of the lake in 1908, and Cathedral Stand was marked for cutting in 1912. Edith Marsh, a schoolteacher from Tolliver, photographed the stand and led the campaign that saved it. A few of her photographs hang in the lodge lobby.',
+        'The loggers reached the west end of the lake in 1908, and Cathedral Stand was marked for cutting in 1912. Edith Marsh, a schoolteacher from Tolliver, photographed the stand and led the campaign that saved it. Six of her photographs hang in the lodge dining room.',
         ['The first boardwalk was built in 1968. Sam Whitlow and the trail crew rebuilt it over three summers, on the same line.', {
           5: 'The first boardwalk was built in 1968. The trail crew rebuilt it over three summers, on the same line.',
         }],

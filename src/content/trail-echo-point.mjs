@@ -73,7 +73,7 @@ export const trailEchoPoint = {
       ] },
       { id: 'history', h2: 'History', body: [
         'Amos Halloran led a government survey party through the basin in 1887. His notebook has the first written account of the echo, which he said gave "four distinct returns." The meadows, the creek and the farthest of the four cliffs are named after him.',
-        'The trail came later. A Civilian Conservation Corps crew cut it in 1935, the same year they built the Pass Hut, and set the rail posts into the rock. The posts are the originals. The rails have been replaced twice.',
+        'The trail came later. A Civilian Conservation Corps crew cut it in 1935, the same year they built the Pass Hut, and set the iron rail at the top. It is still the one they set. The posts were reset in 1989.',
         { see: ['history/#timeline', 'park timeline'], pre: 'See the', post: ' for the rest.' },
       ] },
     ],
