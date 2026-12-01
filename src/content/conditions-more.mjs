@@ -130,7 +130,7 @@ export const conditionsMore = {
       }]],
       ['Showers and laundry, Cedar Flats', ['Open', { 4: 'Closed' }], ['Coin-operated, 6 am to 10 pm', { 3: 'Coin-operated, 6 am to 7:42 pm' }]],
       ['Entrance stations, West and South', ['Open', { 4: 'Open. No charge to leave.', 5: 'Empty' }], 'Staffed 7 am to 7 pm. Self-pay box after hours.'],
-      ['Ranger station', ['Open', { 3: 'Open. Permits until 12 noon.', 4: 'Open. Not issuing permits.', 5: '1 staff' }], '8 am to 5 pm daily. Backcountry permits, first aid.'],
+      ['Ranger station', ['Open', { 3: 'Open. Permits until 12 noon.', 4: 'Open. Not issuing permits.', 5: 'One ranger' }], '8 am to 5 pm daily. Backcountry permits, first aid.'],
       ['Pass Hut', ['Staffed', { 3: 'Not staffed after dark', 4: 'Door found open 9/15. Do not go in.' }], 'Warming hut. Staffed daily through Sept. 30.'],
       ['Cathedral Stand boardwalk', ['Open', { 3: 'Closes at 5 pm', 4: 'Closed' }], ['Open all the time. Accessible parking at the trailhead.', { 2: 'Dawn to dusk' }]],
     ],
