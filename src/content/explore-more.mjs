@@ -77,7 +77,7 @@ export const exploreMore = {
         5: 'Look at the trail instead.',
       }]],
       ['Does it freeze?', "The bays at the west end and around the boat launch freeze most winters. The middle of the lake hasn't frozen all the way across since 1985. Stay off the ice. It's thinnest where the creeks come in."],
-      ['Are there fish?', ['Yes. Rainbow and cutthroat trout, kokanee, and a few big lake trout in the deep water. You need a state fishing license. Boats have to be hand-launched or electric.', {
+      ['Are there fish?', ['Yes. Rainbow and cutthroat trout, kokanee and whitefish, and a few big bull trout in the deep water. Bull trout are protected and have to go back. You need a state fishing license. Boats have to be hand-launched or electric.', {
         4: "The fall count on the 14th didn't find any.",
       }]],
       ['Can I drink it?', "Not without treating it. Filter or boil lake and creek water, even when it looks clean. There's tap water at the lodge, the ranger station and Cedar Flats."],

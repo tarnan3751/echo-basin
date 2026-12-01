@@ -622,6 +622,8 @@ main + .foot{--ink2:rgba(245,241,227,.7);--line:rgba(245,241,227,.22);--ink:#F5F
   .tbl{min-width:0;font-size:15px}
   .tbl th,.tbl td{padding:12px 10px 12px 0}
   .tbl td:not(.status){white-space:nowrap}
+  /* the plainer tables are mostly words, and wrap */
+  .tbl.tbl--info td:not(.status){white-space:normal}
   .tbl th:last-child,.tbl td:last-child{padding-right:0}
   .tbl thead th{font-size:13px}
   .tbl tbody th{font-size:16.5px}
@@ -678,3 +680,6 @@ main + .foot{--ink2:rgba(245,241,227,.7);--line:rgba(245,241,227,.22);--ink:#F5F
 /* Trails page, the reading under the map (src/pages/trails.mjs): a line with nothing to say at a stage is not shown */
 .trails .more :is(p,li).t:empty{display:none}
 .trails .more .lede+.info__list{margin-top:16px}
+
+/* Wildlife page, the checklists under the grid (src/pages/wildlife.mjs): on a phone the cells wrap, so the three columns fit without scrolling */
+@media (max-width:700px){.wildlife .more .tbl--info td{white-space:normal}}
