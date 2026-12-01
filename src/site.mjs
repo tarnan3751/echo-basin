@@ -14,10 +14,14 @@ const read = f => fs.readFileSync(join(ROOT, f), 'utf8');
 const FONTS = [['Fraunces', 'fraunces.woff2', 'font-weight:100 900;'], ['Source Sans 3', 'sourcesans3.woff2', 'font-weight:200 900;'], ['Special Elite', 'specialelite.woff2', 'font-weight:400;']];
 const font = (family, file, extra) => `@font-face{font-family:"${family}";src:url(fonts/${file}) format("woff2");font-display:swap;${extra}}`;
 
+// The stylesheets in src/css/, in name order, follow src/site.css in the one stylesheet the site is served: each holds
+// the styles of one page's plainer sections (src/blocks.mjs), so that they can be read and changed apart.
+const extraCss = () => { const dir = join(ROOT, 'src/css'); return fs.existsSync(dir) ? fs.readdirSync(dir).filter(f => f.endsWith('.css')).sort().map(f => '\n' + fs.readFileSync(join(dir, f), 'utf8')).join('') : ''; };
+
 // The files every page shares, as [path, contents]: the stylesheet with the fonts beside it, and one script made of
 // the grain, sound and stage engines, in that order.
 export const shared = () => [
-  ['assets/site.css', FONTS.map(f => font(...f)).join('\n') + '\n' + read('src/site.css')],
+  ['assets/site.css', FONTS.map(f => font(...f)).join('\n') + '\n' + read('src/site.css') + extraCss()],
   ['assets/site.js', ['src/grain.js', 'src/sound.js', 'src/runtime.js'].map(read).join('\n')],
   ...FONTS.map(([, file]) => ['assets/fonts/' + file, fs.readFileSync(join(ROOT, 'fonts', file))]),
 ];
