@@ -7,14 +7,14 @@
 // - All fees: the vehicle row with `glance` and the fee rows in plan.mjs ($30, "Waived" at 5, "No charge to leave." at
 //   4), the campsite ("Closed." at 4) and the permit ("Not issued after 12 noon." at 3, "Not being issued." at 4).
 //   From stage 5 the motorcycle, on-foot and annual pass rows are gone, as the entrance fee is waived.
-// - Driving times: the mile posts count from the West Entrance (Cathedral Stand trailhead mile 6.9, lodge 10.5,
+// - Driving times: the mile posts count from the West Entrance (Cathedral Stand trailhead mile 7.5, lodge 11.5; the bible's 10.5 and 3.6 are straight lines,
 //   Cedar Flats 15). The lodge row is closed past the boat launch at 4, as the ticker and Getting here say. The gate
 //   at 2 locks at 7:42, as in Getting here.
 // - Services: hours from the brief's shared numbers (entrance stations 7 am to 7 pm, ranger station 8 am to 5 pm and
 //   weekdays only November to April, store 7 am to 9 pm, dining room 7 to 10 and 5:30 to 8:30, showers and laundry
 //   6 am to 10 pm). Nobody at the entrance stations at 5, as the access list and the closing screen say.
 // - Seasons: the pass about 20 degrees colder than the lake (`field` in content.mjs). Cedar Flats May to October,
-//   Pass Hut staffed through Sept. 30, chains November 1 to April 1.
+//   Pass Hut staffed through Sept. 30, chains November to April.
 // - Maps: agree with the note under Getting here (straight line at 3, reprinted on the 16th at 4, out of date at 5).
 // `link` pairs are [address, words] for a "see also" line under a section; the page makes them links.
 export const planMore = {
@@ -51,12 +51,12 @@ export const planMore = {
     intro: 'One way, by road, in summer.',
     head: ['From', 'To', 'Distance', 'Time'],
     rows: [
-      ['West Entrance', 'Cathedral Stand trailhead', '6.9 mi', '15 min'],
-      ['West Entrance', 'Basin Lodge', '10.5 mi', ['25 min', { 4: 'Closed past the boat launch' }]],
+      ['West Entrance', 'Cathedral Stand trailhead', '7.5 mi', '15 min'],
+      ['West Entrance', 'Basin Lodge', '11.5 mi', ['25 min', { 4: 'Closed past the boat launch' }]],
       ['South Entrance', 'Ranger station', '3.5 mi', '10 min'],
       ['South Entrance', 'Cedar Flats', '5 mi', '12 min'],
       ['South Entrance', 'Basin Lodge', '9.5 mi', ['25 min', { 4: 'Staff vehicles only' }]],
-      ['West Entrance', 'South Entrance, through the park', '20 mi', ['45 min', { 4: 'Closed' }]],
+      ['West Entrance', 'South Entrance, through the park', '21 mi', ['45 min', { 4: 'Closed' }]],
       ['Tolliver', 'Basin Lodge', '60 mi', '1 hr 30 min'],
       ['The city', 'Basin Lodge', '136 mi', '2 hr 30 min'],
     ],
@@ -65,7 +65,7 @@ export const planMore = {
         3: "Follow the park signs, not your phone. If your directions show a road that isn't on our paper map, don't take it.",
       }],
       'Mile posts on Lakeshore Rd count from the West Entrance. If you call us from the road, tell us the nearest one. The speed limit is 35 mph, and 15 mph at the lodge and in the campground.',
-      'Carry tire chains from November 1 to April 1. Rangers do check. In winter we plow Lakeshore Rd from the West Entrance to the lodge, and the south road as far as the ranger station, and nothing else.',
+      'Carry tire chains from November to April. Rangers do check. In winter we plow Lakeshore Rd from the West Entrance to the lodge, and the south road as far as the ranger station, and nothing else.',
       ["There's no gas in the park. The nearest is in Tolliver, sixty miles south.", {
         4: "If you're already in Tolliver, please stay there tonight.",
       }],
@@ -119,9 +119,10 @@ export const planMore = {
       ['Mar to May', '52° / 32°', '32° / 12°', 'Snow off the Lakeshore Loop by mid-April, and off Cathedral Stand and Echo Point by early May. Cedar Flats opens in May.'],
       ['June to Aug', '75° / 47°', '55° / 27°', 'Halloran Meadows trail clear by early July. Pass Hut staffed daily. Smoke some years in August.'],
       ['September', '66° / 41°', '46° / 21°', ['Pass Hut staffed through Sept. 30. First snow at the pass by the end of the month, most years.', {
+        3: 'First snow at the pass by the end of the month, most years.',
         4: 'Lakeshore Loop is the only trail open.',
       }]],
-      ['Oct to Nov', '54° / 34°', '34° / 14°', 'Cedar Flats closes at the end of October. Chains from November 1.'],
+      ['Oct to Nov', '54° / 34°', '34° / 14°', 'Cedar Flats closes at the end of October. Chains from November.'],
     ],
     note: 'Typical highs and lows, °F. Echo Pass has snow above 7,500 ft most of the year.',
     pack: ['Pack for both. Even in August, bring a warm layer, a hat and gloves for anything above Halloran Meadows, and sunglasses for the snow. Bug spray helps at the lake in June and July.', {

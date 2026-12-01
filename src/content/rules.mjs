@@ -9,7 +9,7 @@
 //   Wildlife pages: pass $30 (motorcycle $25, on foot or bicycle $15, under 16 free, annual $55), campsite rules
 //   (six people, two tents, two vehicles, 14 nights in 30 days, generators 8 to 10 am and 4 to 6 pm, check-in 2 pm,
 //   check-out 12 noon), quiet hours 10 pm to 6 am, leash 6 ft, 25 yards from elk and deer and 100 from bears, speed
-//   limits 35 and 15 mph, chains November 1 to April 1, backcountry permit $12 a group.
+//   limits 35 and 15 mph, chains November to April, backcountry permit $12 a group.
 // - The orders are the site's dated record. Each one restates something the site already says on that date: the
 //   ticker, the Conditions log (src/content/conditions.mjs), `safety`, `stay` and `memo` in src/content.mjs, and
 //   src/content/plan.mjs. Their words are the site's: "Not issued after 12 noon.", "Not being issued.", 0.4 mi NE.
@@ -84,53 +84,53 @@ export const rulesPage = {
     }],
     // each: no, date, kind and subject (the title), text, by. board: stages its sheet is on the notice board.
     list: [
-      { no: 27, date: 'Sept. 16', from: 5, kind: 'AREA CLOSURE', subject: 'The park', text: 'Closed.',
+      { no: 27, date: 'Sept. 16', from: 5, kind: 'Area closure', subject: 'The park', text: 'Closed.',
         by: 'Issued by I. Okafor, Acting Director. Witnessed by I. Okafor, Chief Ranger.' },
-      { no: 26, date: 'Sept. 16', from: 4, kind: 'CONDITIONS ADVISORY', subject: 'Whole basin', by: DIR,
+      { no: 26, date: 'Sept. 16', from: 4, kind: 'Conditions advisory', subject: 'Whole basin', by: DIR,
         text: 'A conditions advisory is in effect for the whole basin from dusk on September 16. All persons are to remain indoors. Conditions were last reported 0.4 mi northeast of the lodge. For the purposes of this order, "indoors" does not include a tent.' },
-      { no: 25, date: 'Sept. 16', from: 4, kind: 'ROAD CLOSURE', subject: 'Lakeshore Rd past the boat launch', by: DIR,
+      { no: 25, date: 'Sept. 16', from: 4, kind: 'Road closure', subject: 'Lakeshore Rd past the boat launch', by: DIR,
         text: 'Lakeshore Rd is closed to all vehicles past the boat launch. Authority vehicles are exempt. This order replaces Order 13.' },
-      { no: 24, date: 'Sept. 16', from: 4, kind: 'CAMPGROUND CLOSURE', subject: 'Cedar Flats', by: DIR,
+      { no: 24, date: 'Sept. 16', from: 4, kind: 'Campground closure', subject: 'Cedar Flats', by: DIR,
         text: 'Cedar Flats Campground is closed, including group sites G1 and G2. Tents and other property at the sites are to be left where they are until further notice.' },
-      { no: 23, date: 'Sept. 14', from: 4, kind: 'AREA CLOSURE', subject: 'All ground north of the lake above 3,760 ft', by: ORD,
+      { no: 23, date: 'Sept. 14', from: 4, kind: 'Area closure', subject: 'All ground north of the lake above 3,760 ft', by: ORD,
         text: 'This order extends Order 19. All ground north of Echo Lake above 3,760 ft is closed, including the Cathedral Stand, Echo Point, Halloran Meadows and Echo Pass trails. The Lakeshore Loop remains open.' },
-      { no: 22, date: 'Sept. 14', from: 4, kind: 'AREA CLOSURE', subject: 'Echo Point', by: ORD,
+      { no: 22, date: 'Sept. 14', from: 4, kind: 'Area closure', subject: 'Echo Point', by: ORD,
         text: 'Echo Point, the rail and the Echo Point trail are closed to all persons, staff included.' },
-      { no: 21, date: 'Sept. 13', from: 3, kind: 'RESTRICTED ACTIVITY', subject: 'Paper maps with a straight line', by: ORD,
+      { no: 21, date: 'Sept. 13', from: 3, kind: 'Restricted activity', subject: 'Paper maps with a straight line', by: ORD,
         text: 'Any paper map of the park with a straight line on it that is not on the Authority\'s map must be handed in at an entrance station, the ranger station or the lodge front desk. Staff will give you another map.' },
-      { no: 20, date: 'Sept. 13', from: 3, until: 4, kind: 'RESTRICTED ACTIVITY', subject: 'Backcountry permits not issued after 12 noon', by: ORD,
+      { no: 20, date: 'Sept. 13', from: 3, until: 4, kind: 'Restricted activity', subject: 'Backcountry permits not issued after 12 noon', by: ORD,
         text: ['Backcountry permits are issued at the ranger station between 8 am and 12 noon only. A party must reach its first camp before dusk.', {
           4: 'Rescinded Sept. 16. Backcountry permits are not being issued.',
         }] },
-      { no: 19, date: 'Sept. 13', from: 3, kind: 'AREA CLOSURE', subject: 'All ground above 7,500 ft', by: ORD,
+      { no: 19, date: 'Sept. 13', from: 3, kind: 'Area closure', subject: 'All ground above 7,500 ft', by: ORD,
         text: 'All ground in the park above 7,500 ft is closed to the public until further notice.' },
-      { no: 18, date: 'Sept. 13', from: 3, kind: 'FIRE AND LIGHT RESTRICTION', subject: 'No campfires, no lights outside after dusk', by: ORD,
+      { no: 18, date: 'Sept. 13', from: 3, kind: 'Fire and light restriction', subject: 'No campfires, no lights outside after dusk', by: ORD,
         text: 'Campfires are prohibited everywhere in the park, including in fire rings. Lanterns, headlamps, flashlights and other lights may not be used outside after dusk. For the purposes of this order, "light" includes the screen of a telephone. This order replaces Order 12.' },
-      { no: 17, date: 'Sept. 13', from: 3, kind: 'RESTRICTED ACTIVITY', subject: 'No shouting, singing or whistling', by: ORD,
+      { no: 17, date: 'Sept. 13', from: 3, kind: 'Restricted activity', subject: 'No shouting, singing or whistling', by: ORD,
         text: 'Shouting, singing, whistling and calling out are prohibited everywhere in the park at all hours, including at Echo Point. Answering a voice calling from off the trail or from outside a tent is prohibited, including a voice that uses your name or sounds like someone you know.' },
-      { no: 16, date: 'Sept. 13', from: 3, kind: 'RESTRICTED ACTIVITY', subject: 'All persons indoors by 7:42 pm', by: ORD,
+      { no: 16, date: 'Sept. 13', from: 3, kind: 'Restricted activity', subject: 'All persons indoors by 7:42 pm', by: ORD,
         text: 'All persons in the park must be indoors from 7:42 pm until 7 am. All trails close at dusk, and rangers sweep the trails from 6 pm. For the purposes of this order, "indoors" means inside a building, a closed vehicle or a closed tent.' },
-      { no: 15, date: 'Sept. 12', from: 2, until: 4, kind: 'AREA CLOSURE', subject: 'Cathedral Stand, boardwalk only', by: ORD,
+      { no: 15, date: 'Sept. 12', from: 2, until: 4, kind: 'Area closure', subject: 'Cathedral Stand, boardwalk only', by: ORD,
         text: ['All ground in Cathedral Stand off the boardwalk loop is closed, including the dirt trail to the upper loop. The boardwalk remains open.', {
           3: 'All ground in Cathedral Stand off the boardwalk loop is closed. The boardwalk closes at 5 pm daily. Amended Sept. 13.',
           4: 'Superseded by Order 23, Sept. 14.',
         }] },
-      { no: 14, date: 'Sept. 12', from: 2, kind: 'RESTRICTED ACTIVITY', subject: 'Quiet hours from dusk to 6 am', by: ORD,
+      { no: 14, date: 'Sept. 12', from: 2, kind: 'Restricted activity', subject: 'Quiet hours from dusk to 6 am', by: ORD,
         text: 'At Cedar Flats Campground and Basin Lodge, quiet hours begin at dusk instead of 10 pm and end at 6 am.' },
-      { no: 13, date: 'Sept. 12', from: 2, until: 4, kind: 'RESTRICTED ACTIVITY', subject: 'Lakeshore Rd gate locks at dusk', by: ORD,
+      { no: 13, date: 'Sept. 12', from: 2, until: 4, kind: 'Restricted activity', subject: 'Lakeshore Rd gate locks at dusk', by: ORD,
         text: ['The Lakeshore Rd gate is locked at dusk, 7:42 pm, and unlocked at 7 am. Vehicles inside the gate when it is locked stay inside until it is unlocked.', {
           4: 'Superseded by Order 25, Sept. 16.',
         }] },
-      { no: 12, date: 'Aug. 28', until: 4, kind: 'FIRE RESTRICTION', subject: 'Campfires in fire rings only', by: ORD,
+      { no: 12, date: 'Aug. 28', until: 4, kind: 'Fire restriction', subject: 'Campfires in fire rings only', by: ORD,
         text: ['Fire danger is moderate. Campfires are permitted only in the metal fire rings at Cedar Flats Campground, including the group sites. Fires on beaches, at trailheads, at picnic areas and in backcountry camps are prohibited.', {
           3: 'Superseded by Order 18, Sept. 13.',
         }] },
-      { no: 11, date: 'Aug. 26', until: 4, kind: 'ROAD WORK', subject: 'Lakeshore Rd near mile 4', by: ORD,
+      { no: 11, date: 'Aug. 26', until: 4, kind: 'Road work', subject: 'Lakeshore Rd near mile 4', by: ORD,
         text: 'Lakeshore Rd is down to one lane between mile 3.5 and mile 4.5 for paving, 7 am to 5 pm on weekdays. Flaggers control traffic. Expect delays of up to 15 minutes. Stopping in the work zone is prohibited.' },
-      { no: 10, date: 'July 30', until: 4, kind: 'RESTRICTED ACTIVITY', subject: 'Catch and release only, Cathedral Creek', by: ORD,
-        text: 'Because of low summer flows, every fish caught in Cathedral Creek must be released at once. Bait is prohibited. Only artificial flies and lures with a single barbless hook may be used. In force until October 31.' },
-      { no: 9, date: 'April 26', until: 4, kind: 'SEASONAL CLOSURE', subject: 'Loon nesting coves, Echo Lake', by: ORD,
-        text: 'The two coves east of Cedar Flats marked with white buoys are closed to boats and swimmers from May 1 to September 30 while the loons nest. Entering the buoyed area is prohibited.' },
+      { no: 10, date: 'July 30', until: 4, kind: 'Restricted activity', subject: 'Catch and release only, Cathedral Creek', by: ORD,
+        text: 'Because of low summer flows, every fish caught in Cathedral Creek must be released at once. Bait is prohibited. Only artificial flies and lures with a single barbless hook may be used. In force through October.' },
+      { no: 9, date: 'April 26', until: 4, kind: 'Seasonal closure', subject: 'Loon nesting coves, Echo Lake', by: ORD,
+        text: 'The two coves east of Cedar Flats marked with white buoys are closed to boats and swimmers from May through September while the loons nest. Entering the buoyed area is prohibited.' },
     ],
   },
 
@@ -187,7 +187,7 @@ export const rulesPage = {
       ] },
       { h: '9. Vehicles, parking and bicycles', items: [
         'The speed limit is 35 mph on park roads and 15 mph at the lodge and in the campground.',
-        'Park in marked spaces only. Tire chains must be carried from November 1 to April 1.',
+        'Park in marked spaces only. Tire chains must be carried from November to April.',
         'Bicycles are permitted on roads only.',
       ] },
       { h: '10. Drones and aircraft', items: [

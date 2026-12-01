@@ -59,7 +59,7 @@ export const trailsMore = {
     stand: {
       h3: ['Cathedral Stand trailhead (trail 2)', { 4: 'Cathedral Stand trailhead (closed)' }],
       rows: [
-        ['Where', 'Lakeshore Rd, 6.9 miles from the West Entrance, 3.6 west of the lodge. The turn comes right after a bend, so slow down at the sign.'],
+        ['Where', 'Lakeshore Rd, 7.5 miles from the West Entrance and 4 miles before the lodge. The turn comes right after a bend, so slow down at the sign.'],
         ['Parking', ['About 25 spaces, with four accessible spaces next to the boardwalk ramp. Long RVs and trailers can\'t turn around in this lot.', { 3: 'About 25 spaces. Be back at your car well before 5 pm.', 4: 'Closed with the trail.' }]],
         ['Toilet', 'One accessible vault toilet. No trash cans.'],
         ['Water', 'None. Fill up at the lodge.'],
@@ -139,7 +139,7 @@ export const trailsMore = {
         5: 'Quiet.',
       }],
     ],
-    note: 'Most of this is the standard Leave No Trace advice, in our words. The official version is on the',
+    note: 'The official version of these rules is on the',
     link: 'Park rules page',
   },
 

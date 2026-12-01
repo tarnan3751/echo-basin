@@ -34,7 +34,7 @@ export const trailEchoPoint = {
   // row (no shouting at 3, closed at 4), with the Echo Point talk in src/content/programs.mjs (suspended at 3,
   // cancelled at 4), with the Lakeshore Loop walk (it goes down past the dock from the same trailhead) and with the
   // Halloran Meadows walk (it carries on uphill from the rail). History is the brief's: Halloran's 1887 note, the
-  // CCC in 1935. The fork, the bench, the 80 ft drop, the cliff sign and the replaced rails are this page's own.
+  // relief work crew in 1935. The fork, the bench, the 80 ft drop, the cliff sign and the replaced rails are this page's own.
   details: {
     end: true,
     sections: [
@@ -73,7 +73,7 @@ export const trailEchoPoint = {
       ] },
       { id: 'history', h2: 'History', body: [
         'Amos Halloran led a government survey party through the basin in 1887. His notebook has the first written account of the echo, which he said gave "four distinct returns." The meadows, the creek and the farthest of the four cliffs are named after him.',
-        'The trail came later. A Civilian Conservation Corps crew cut it in 1935, the same year they built the Pass Hut, and set the iron rail at the top. It is the original rail. The posts were reset in 1989.',
+        'The trail came later. A relief work crew cut it in 1935, the same year they built the Pass Hut, and set the iron rail at the top. It is the original rail. The posts were reset in 1989.',
         { see: ['history/#timeline', 'park timeline'], pre: 'See the', post: ' for the rest.' },
       ] },
     ],

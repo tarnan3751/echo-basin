@@ -5,7 +5,7 @@
 // What must agree with what:
 // - The outline of the history is fixed in the brief: 1887 survey (Amos Halloran, "four distinct returns"), silver
 //   1891 to 1899, logging 1908 to 1914, Cathedral Stand marked 1912 and saved by Edith Marsh, forest reserve 1916,
-//   lodge built 1925 to 1927 and opened 1927, cabins 1951, CCC 1935 (Pass Hut, Echo Point trail and rail), national
+//   lodge built 1925 to 1927 and opened 1927, cabins 1951, relief work camp 1935 (Pass Hut, Echo Point trail and rail), national
 //   park 1938, Authority 1964, first boardwalk 1968. Sam's crew rebuilt the boardwalk over three summers (content.mjs,
 //   rangers), finishing this summer. The page was last updated on March 4 (src/pages/history.mjs), so its timeline
 //   ends with the second of those summers, last fall, and the third is not on it. At stage 4 it gains one line in the
@@ -48,7 +48,7 @@ export const historyPage = {
     paras: [
       'People have lived in and traveled through the basin for at least 9,000 years. Stone tools and old hearths have been found along the north shore of the lake and in Cedar Gap, and there are campsites near Halloran Meadows that were used over many summers.',
       'We consult the tribes whose homelands include the basin before any work that could disturb a site, and about the names on our maps and signs.',
-      'Archaeological sites are protected by federal law. If you find something that looks old, leave it where it is and tell a ranger.',
+      'Archaeological sites are protected by law. If you find something that looks old, leave it where it is and tell a ranger.',
     ],
   },
 
@@ -72,7 +72,7 @@ export const historyPage = {
   silver: {
     h2: 'Silver, 1891 to 1899',
     paras: [
-      'Prospectors found silver below Echo Pass in 1890 and filed the first claims the next spring. In 1892, the busiest year, about forty men were working a dozen small claims above Halloran Creek. Most were given up after silver prices fell in 1893, and the last one, the Blue Jay, was abandoned in 1899.',
+      'Prospectors found silver below Echo Pass in 1890 and filed the first claims the next spring. In 1892, the busiest year, about thirty men were working a dozen small claims above Halloran Creek. Most were given up after silver prices fell in 1893, and the last one, the Blue Jay, was abandoned in 1899.',
       "What's left is about a mile above Halloran Meadows on the Echo Pass trail: two caved-in tunnels, a tailings pile and the stone footing of a cabin. The tunnels are gated. Please stay off the tailings and leave anything you find where it is.",
     ],
   },
@@ -82,7 +82,7 @@ export const historyPage = {
     paras: [
       'Logging reached the west end of the lake in 1908. The Tolliver Lumber Company cut the flats along the Echo River and floated the logs down to its mill. In 1912 it marked the old-growth stand on the north shore for cutting.',
       'Edith Marsh, a schoolteacher from Tolliver, photographed the stand on glass plates in the summers of 1912 and 1913 and sent prints to newspapers in the city and to government officials. The cutting was put off in 1913. The company left the basin in 1914.',
-      'In 1916 the basin was made a forest reserve, with Cathedral Stand inside it. Forty of her plates survive, and prints of six hang in the lodge dining room.',
+      'In 1916 the basin was made a forest reserve, with Cathedral Stand inside it. Thirty-one of her plates survive, and prints of six hang in the lodge dining room.',
     ],
   },
 
@@ -98,9 +98,9 @@ export const historyPage = {
   },
 
   ccc: {
-    h2: 'The CCC years',
+    h2: 'The work camp, 1935',
     paras: [
-      'In 1935 the Civilian Conservation Corps set up a camp of about 180 men at Cedar Flats, where Loop B of the campground is now. They built the Pass Hut of stone and logs, cut the Echo Point trail with its nine switchbacks and set the iron rail at the top in concrete.',
+      'In 1935 a relief work camp of about 180 men was set up at Cedar Flats, where Loop B of the campground is now. They built the Pass Hut of stone and logs, cut the Echo Point trail with its nine switchbacks and set the iron rail at the top in concrete.',
       'The rail at Echo Point is still the one they set. The posts were reset in 1989.',
     ],
   },
@@ -120,9 +120,9 @@ export const historyPage = {
     h2: 'Place names',
     intro: 'Where the names on the park map come from, as far as we know.',
     rows: [
-      ['Echo Lake, Echo Point, Echo River', "Halloran's party named the lake in 1887, for the echo, and the river took its name from the lake. The bluff became Echo Point when the CCC built the trail."],
+      ['Echo Lake, Echo Point, Echo River', "Halloran's party named the lake in 1887, for the echo, and the river took its name from the lake. The bluff became Echo Point when the work camp built the trail."],
       ['Halloran Meadows, Halloran Creek', "Dunning put Halloran's name on the meadows on the 1887 map. Halloran crossed it out on his own copy and wrote \"Upper Meadows,\" but the printed map kept it."],
-      ['The Step', 'Cliff A in the notebook. The CCC crew named it, because from the rail it looks like one stair.'],
+      ['The Step', 'Cliff A in the notebook. The work camp crew named it, because from the rail it looks like one stair.'],
       ['Organ Wall', 'Cliff B. The rock breaks into tall columns, like organ pipes.'],
       ['Gray Wall', "Cliff C. For the color of the rock. We don't know who first called it that."],
       ['Halloran Face', "Cliff D, the farthest. It was given Halloran's name in 1938, on the park's first map."],
@@ -130,7 +130,7 @@ export const historyPage = {
       ['Corrie Peak', "For the corrie, or cirque, on its north side."],
       ['Mt. Tolliver', 'Named for the same man as the town, Jacob Tolliver, who ran freight wagons up the valley in the 1880s.'],
       ['Low Knob', "It's on the 1887 map. Nobody knows who named it."],
-      ['Cedar Flats', 'The CCC camp was Camp Cedar Flat. The campground has been Cedar Flats since at least the 1950s.'],
+      ['Cedar Flats', 'The work camp was Camp Cedar Flat. The campground has been Cedar Flats since at least the 1950s.'],
     ],
   },
 
@@ -144,7 +144,7 @@ export const historyPage = {
       { date: '1912', text: 'Cathedral Stand marked for cutting. Edith Marsh starts photographing it.' },
       { date: '1916', text: 'The basin becomes a forest reserve.' },
       { date: '1927', text: 'Basin Lodge opens, June 18.' },
-      { date: '1935', text: 'CCC crew builds the Pass Hut and cuts the Echo Point trail.' },
+      { date: '1935', text: 'Relief work crew builds the Pass Hut and cuts the Echo Point trail.' },
       { date: '1938', text: 'Echo Basin National Park established.' },
       { date: '1951', text: 'Six cabins added at the lodge.' },
       { date: '1964', text: 'Echo Basin Park Authority created.' },
@@ -157,7 +157,7 @@ export const historyPage = {
   sources: {
     h2: 'Sources',
     paras: [
-      "Everything on this page comes from records kept at the ranger station, including a typed copy of Halloran's notebook, Dunning's map, Edith Marsh's plates, the lodge plans and the CCC camp files.",
+      "Everything on this page comes from records kept at the ranger station, including a typed copy of Halloran's notebook, Dunning's map, Edith Marsh's plates, the lodge plans and the work camp files.",
       ["You can see them by appointment on weekdays. Call the ranger line, 555-0142, a week ahead and tell us what you're looking for.", {
         4: 'Not at present.',
       }],

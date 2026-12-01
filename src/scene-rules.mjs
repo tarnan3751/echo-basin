@@ -132,7 +132,7 @@ function draw(c){
     g.push(T(mx, 22, B.sheetHead, { size: c.tiny, weight: 700, anchor: 'middle', fill: INK2, ls: 0.4, cls: false }));
     g.push(`<path d="M12,28 H${sw - 12}" stroke="${INK}" stroke-width="0.8"/>`);
     g.push(`<text x="${mx}" y="50" text-anchor="middle" ${TYPED} font-size="${c.big}" fill="${INK}">ORDER ${u.no}</text>`);
-    g.push(T(mx, 65, od.kind, { size: c.tiny + 0.4, weight: 700, anchor: 'middle', fill: INK, cls: false }));
+    g.push(T(mx, 65, od.kind.toUpperCase(), { size: c.tiny + 0.4, weight: 700, anchor: 'middle', fill: INK, cls: false }));
     lines.forEach((l, i) => g.push(`<text x="${mx}" y="${f(86 + i * c.lh)}" text-anchor="middle" ${TYPED} font-size="${c.typed}" fill="${INK}">${esc(l)}</text>`));
     // the provision, too small to read: grey lines of type
     const t0 = 86 + lines.length * c.lh + 4, n = Math.max(2, Math.min(6, Math.floor((sh - 40 - t0) / 7)));

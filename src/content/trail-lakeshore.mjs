@@ -137,7 +137,7 @@ export const trailLakeshore = {
   details: {
     sections: [
       { id: 'trailhead', h2: 'Getting to the trailhead', mark: true, body: [
-        ["The loop starts at the Basin Lodge trailhead, beside the lodge parking lot. It's 10.5 miles from the West Entrance and 9.5 miles from the South Entrance.", {
+        ["The loop starts at the Basin Lodge trailhead, beside the lodge parking lot. It's 11.5 miles by road from the West Entrance and 9.5 miles from the South Entrance.", {
           4: 'Lakeshore Rd is closed past the boat launch, staff vehicles only. The loop is open to lodge guests.',
           5: 'The park is closed to the public.',
         }],

@@ -14,8 +14,8 @@
 //            eleven species. Sam has not signed out since the 16th. Cedar Flats closed on the 16th. The Pass Hut has
 //            not been staffed since the 15th.
 //   stage 5  "Programs are no longer listed." Future calendar entries are gone.
-// Dates: Sept. 11 is a Wednesday, so the Saturdays are Sept. 7, 14, 21 and 28 and Sept. 30 is a Monday. Star talks are
-// Fridays and Saturdays only, so the season's last one is Sat Sept. 28 and the hut's last staffed day is the 30th.
+// Dates: Sept. 11 is a Wednesday. No date after Sept. 16 is printed (bible 2), except the Pass Hut's Sept. 30,
+// which is gone from stage 3: later events are given by the month.
 // Only the Junior Ranger activities turn at stage 3, once, and they stay written for children.
 export const programsMore = {
   calendar: {
@@ -31,19 +31,19 @@ export const programsMore = {
       { date: 'July 13 and 14', text: "Wildflower weekend at Halloran Meadows. June leads a walk from the lodge trailhead at 8 am both days. It's a full day, so bring lunch." },
       { date: 'Aug. 10', text: 'Star party at the Pass Hut for the meteor shower, 9 pm to 1 am.' },
       { date: 'Aug. 31', text: 'Volunteer trail day, Cathedral Stand boardwalk.' },
-      { date: 'Sept. 7, 14, 21 and 28', text: ['Elk bugling evenings on the lodge porch, 7 pm. A ranger brings a spotting scope.', {
+      { date: 'Saturdays in September', text: ['Elk bugling evenings on the lodge porch, 7 pm. A ranger brings a spotting scope.', {
         2: "Elk bugling evenings on the lodge porch, 7 pm. The bulls haven't bugled yet this year, but we're still holding these.",
         3: 'Elk evenings, now 6 to 7 pm, so everyone is inside by dusk.',
-        4: 'Cancelled from the 21st.',
+        4: 'Cancelled.',
       }], until: 4 },
       { date: 'Sept. 14', text: ['Fall wildlife count. Volunteers meet at the ranger station at 6 am.', {
         3: 'Fall wildlife count. Still on. Teams start at 8 am, work in pairs and stay on the trails.',
         4: 'Held. Eleven species counted.',
       }] },
-      { date: 'Sept. 28', text: ["Volunteer trail day with Sam's crew on the Lakeshore Loop, 8 am to 2 pm.", { 4: 'Cancelled.' }], until: 4 },
-      { date: 'Sept. 28', text: ['Last star talk of the season.', { 4: 'Cancelled.' }], until: 4 },
-      { date: 'Sept. 30', text: ['Last day the Pass Hut is staffed.', { 3: 'Last day the Pass Hut is staffed. Not staffed after dark.', 4: 'The Pass Hut has not been staffed since the 15th.' }], until: 4 },
-      { date: 'Oct. 31', text: ['Cedar Flats closes for the season.', { 4: 'Cedar Flats closed Sept. 16.' }], until: 4 },
+      { date: 'Late September', text: ["Volunteer trail day with Sam's crew on the Lakeshore Loop, 8 am to 2 pm.", { 4: 'Cancelled.' }], until: 4 },
+      { date: 'Late September', text: ['Last star talk of the season.', { 4: 'Cancelled.' }], until: 4 },
+      { date: 'Sept. 30', text: 'Last day the Pass Hut is staffed.', until: 2 },
+      { date: 'End of October', text: ['Cedar Flats closes for the season.', { 4: 'Cedar Flats closed Sept. 16.' }], until: 4 },
     ],
   },
 
@@ -117,7 +117,7 @@ export const programsMore = {
       }],
     ],
     subHost: 'Campground hosts',
-    host: ['A host lives at site A1 at Cedar Flats for a month or more, May to October, in their own RV. The site is free. Apply by March 1.', {
+    host: ['A host lives at site A1 at Cedar Flats for a month or more, May to October, in their own RV. The site is free. Apply over the winter.', {
       4: 'Cedar Flats is closed.',
     }],
     rows: [

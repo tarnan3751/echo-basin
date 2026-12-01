@@ -21,7 +21,7 @@
 export const lodgingMore = {
   lodge: {
     h2: 'Basin Lodge',
-    lede: ['Basin Lodge is on the north shore near the head of the lake, 10.5 miles from the West Entrance. The Authority runs it, along with the dock and Cedar Flats.', {
+    lede: ['Basin Lodge is on the north shore near the head of the lake, 11.5 miles from the West Entrance by road. The Authority runs it, along with the dock and Cedar Flats.', {
       5: 'Closed.',
     }],
     rows: [
@@ -51,7 +51,7 @@ export const lodgingMore = {
       }]],
       ['Accessible rooms', 'Rooms 104 and 105, on the ground floor near the lobby. Both have a roll-in shower, grab bars, and lights that flash for the door and the smoke alarm. Ask for one when you book.'],
       ['Pets', 'Not in lodge rooms or cabins. Service animals are welcome.'],
-      ['Winter', ['Open all winter. Lakeshore Rd is plowed from the West Entrance to the lodge. Carry tire chains from November 1 to April 1.', { 4: "We don't know yet." }]],
+      ['Winter', ['Open all winter. Lakeshore Rd is plowed from the West Entrance to the lodge. Carry tire chains from November to April.', { 4: "We don't know yet." }]],
     ],
     history: {
       text: 'The lodge was built of cedar and stone from the basin and opened in 1927. The cabins were added in 1951. Most of the lobby furniture is original.',
@@ -61,7 +61,7 @@ export const lodgingMore = {
 
   campground: {
     h2: 'Cedar Flats Campground',
-    lede: ["Cedar Flats is on the south shore at mile 15 of Lakeshore Rd, 4.5 miles past the lodge. It's open May to October, and sites are $28 a night.", {
+    lede: ["Cedar Flats is on the south shore at mile 16 of Lakeshore Rd, 4.5 miles past the lodge. It's open May to October, and sites are $28 a night.", {
       4: 'Closed Sept. 16.',
     }],
     head: ['Loop', 'Sites', 'Tents and RVs', 'Restrooms and water', 'Accessible sites', 'Booking'],
@@ -74,7 +74,7 @@ export const lodgingMore = {
     note: 'Every site has a fire ring, a picnic table and a bear locker. No hookups. The camp host is at site A1.',
     reserveH: 'Reserving a site',
     reserve: [
-      ['Call the lodge front desk at 555-0169. We start taking reservations for the season on January 2, and summer weekends are usually gone by March.', {
+      ['Call the lodge front desk at 555-0169. We start taking reservations for the season in early January, and summer weekends are usually gone by March.', {
         4: "We aren't taking reservations.",
       }],
       { text: 'The first night is the deposit. Cancel at least three days ahead and we refund it, less $10.', until: 3 },

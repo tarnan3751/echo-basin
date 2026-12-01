@@ -5,7 +5,7 @@
 // The ids orders, general and permits are linked to from other pages (rules/#orders, rules/#general, rules/#permits).
 //
 // An order is a dated entry in the Conditions page's log style: the date and the order's number on the left, and on
-// the right its title (kind and subject, as the Banff bulletins set them), its provision and who issued it. The
+// the right its title (kind and subject), its provision and who issued it. The
 // general rules are numbered sections, each a heading and its provisions lettered (a), (b), (c) by the stylesheet
 // (src/css/rules.css).
 import { rulesPage as P } from '../content/rules.mjs';

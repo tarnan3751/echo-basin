@@ -27,7 +27,7 @@ export const safetyMore = {
     paras: [
       "Cold water makes you gasp when you go in. Keep your head up until your breathing settles. After about ten minutes your arms stop working well, so don't count on swimming to shore.",
       ['There are no lifeguards in the park. Swim close to shore, with somebody watching. Off the lodge dock the lake is 260 feet deep.', {
-        4: 'Stay out of the lake. The line on the new map goes straight through it.',
+        4: 'Stay out of the lake.',
       }],
       ['Wear a life jacket in any boat, and buckle it. Rentals come with them. Children wear one on the dock too.', {
         2: 'Rental canoes and kayaks stay in sight of the dock. Life jackets on and buckled.',
@@ -108,7 +108,7 @@ export const safetyMore = {
     }],
     time: ["On the Lakeshore Loop a ranger can usually reach you within an hour. Halloran Meadows takes two to three hours on foot, and the pass six or more. The helicopter is based in Tolliver and can't fly in cloud, so above the meadows carry enough to spend a night out.", {
       3: 'Searches stop at dusk and start again at first light.',
-      4: "We are not sending teams out after dark. In daylight we're searching the Lakeshore Loop and nowhere else.",
+      4: 'We are not sending anyone out after dark.',
       5: 'Nobody is searching.',
     }],
   },
@@ -121,7 +121,7 @@ export const safetyMore = {
       { text: ["To look at something, use a pullout and get all the way off the pavement. No parking on the shoulder. It's soft, and in places it drops to the lake.", {
         3: "If you see something in the lake or the trees, don't pull over. Keep driving.",
       }], until: 4 },
-      'Carry tire chains from November 1 to April 1. In winter Lakeshore Rd is plowed as far as the lodge and the south road as far as the ranger station. The rest is closed.',
+      'Carry tire chains from November to April. In winter Lakeshore Rd is plowed as far as the lodge and the south road as far as the ranger station. The rest is closed.',
       ["There are no lights on park roads outside the lodge. Use your high beams when nobody's coming.", {
         2: 'The Lakeshore Rd gate locks at dusk now, 7:42 tonight.',
         3: 'Be parked and inside by 7:42.',

@@ -152,7 +152,7 @@ export const trailEchoPass = {
         { list: [
           'Four liters of water each, or three and a filter. The last tap is at the lodge trailhead. Halloran Creek and snowmelt both have to be filtered or boiled.',
           'Boots with a stiff sole. Trail runners slide on the snow.',
-          "Microspikes from October to June. Ask at the front desk if you aren't sure.",
+          "Traction spikes from October to June. Ask at the front desk if you aren't sure.",
           'Sunglasses and sunscreen. The glare off the snow burns faster than you would think, under your chin too.',
           { text: 'A headlamp with fresh batteries, even if you plan to be down by dark.', until: 2 },
           "A paper map. Your phone won't work past the lodge.",
@@ -171,9 +171,9 @@ export const trailEchoPass = {
         }],
       ] },
       { id: 'hut', h2: 'The Pass Hut', mark: true, body: [
-        'The hut is about a mile below the pass. A Civilian Conservation Corps crew built it in 1935. It has one room with a wood stove, benches, a first-aid kit and a radio to the ranger station.',
+        'The hut is about a mile below the pass. A relief work crew built it in 1935. It has one room with a wood stove, benches, a first-aid kit and a radio to the ranger station.',
         ["It's staffed daily through Sept. 30, and a ranger stays overnight.", {
-          3: "It's staffed in daylight through Sept. 30.",
+          3: "It isn't staffed after dark.",
           4: '',
         }],
         ['Anyone can use the radio in an emergency. It goes straight to the ranger station.', {

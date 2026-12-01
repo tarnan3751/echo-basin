@@ -84,7 +84,7 @@ export const exploreMore = {
     h2: 'Through the year',
     lede: ["Dates move a week or two either way with the snow. The Plan page has this year's hours.", { 5: 'Closed to the public.' }],
     rows: [
-      ['Spring', 'Snow is off the lake shore by mid-April but deep at Halloran Meadows until late June. The road around the head of the lake to Cedar Flats opens in late April, and the campground in May. Carry chains until April 1.'],
+      ['Spring', 'Snow is off the lake shore by mid-April but deep at Halloran Meadows until late June. The road around the head of the lake to Cedar Flats opens in late April, and the campground in May. Carry chains until April.'],
       ['Summer', 'Everything is open, and busy. Wildflowers peak in Halloran Meadows in July. Star talks outside the Pass Hut on Friday and Saturday nights. Snow on the pass trail above 7,500 ft even in August.'],
       ['Fall', ['The elk bulls bugle through September. The Pass Hut is staffed through Sept. 30, about when the first snow comes to the pass. Vine maple turns red along the lake in early October, and Cedar Flats closes at the end of the month.', {
         2: "The elk bulls usually bugle through September. This year they haven't. The Pass Hut is staffed through Sept. 30, about when the first snow comes to the pass. Vine maple turns red along the lake in early October, and Cedar Flats closes at the end of the month.",

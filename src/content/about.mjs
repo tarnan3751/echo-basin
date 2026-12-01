@@ -11,12 +11,12 @@
 //     page's "Rangers on duty" row (src/content/plan.mjs) at 4 and 5, species follow the fall count (eleven, Sept. 14).
 //   - The staff facts at 4 and 5 are the Rangers page's (`rangers.intro` in src/content.mjs).
 //   - Board: second Tuesday of each month, 6 pm, ranger station. Sept. 11 is a Wednesday, so the meetings listed fall
-//     on June 11, July 9, Aug. 13 and Sept. 10, and the next is Oct. 8. Paving started Aug. 26 (Conditions log).
+//     on June 11, July 9, Aug. 13 and Sept. 10, and the next is in October (no date after Sept. 16 is printed: bible 2). Paving started Aug. 26 (Conditions log).
 //   - Summer head counts on the chart add up: rangers 31 (chief 1, front country 12, backcountry 4, interpretation 6,
 //     trail crew 8), lodge and campground 38 (30 + 8), maintenance 9 (5 + 4), office 4. All staff 82 in summer,
 //     "about 80" in the intro. Winter about 40, of whom about a dozen are rangers.
 //   - Maintained trail: the Echo Pass trail (5.9 mi one way) takes in the Echo Point and Halloran Meadows trails, plus
-//     the two loops, 4.2 and 2.8 mi: 12.9 mi. Roads: Lakeshore Rd 15 mi to Cedar Flats, south road 5 mi.
+//     the two loops, 4.2 and 2.8 mi: 12.9 mi. Roads: Lakeshore Rd 16 mi to Cedar Flats, south road 5 mi.
 //   - privacy describes the save in src/runtime.js exactly. Change one and change the other.
 //   - Words on the organization chart (chart, below) are lettered by src/scene-about.mjs and must match the page.
 import { site } from './site.mjs';
@@ -55,7 +55,7 @@ export const aboutPage = {
     title: 'Echo Basin Park Authority',
     sub: 'Organization chart',
     rev: 'Revised June 28',
-    board: { name: 'Board', line: 'Seven members. Meets 2nd Tuesday, 6 pm', pen: ['', { 4: 'Oct. 8 cancelled' }] },
+    board: { name: 'Board', line: 'Seven members. Meets 2nd Tuesday, 6 pm', pen: ['', { 4: 'Oct. meeting cancelled' }] },
     director: { name: 'Director', line: 'Vacant', who: ['I. Okafor, acting', { 3: '' }], post: 'Post 1, acting' },
     divisions: [
       { name: 'Rangers', line: 'Chief Ranger', who: ['I. Okafor', { 3: '' }], post: 'Post 1', count: '31', amended: '1', units: [
@@ -103,8 +103,8 @@ export const aboutPage = {
       'The board meets on the second Tuesday of each month at 6 pm at the ranger station. Meetings are open to the public, and the agenda is posted at the ranger station a week ahead.',
       "To speak, sign the sheet by the door before the meeting starts. Each speaker gets three minutes. If you can't come, send your comment in writing and the clerk will read it out.",
     ],
-    next: ['Next meeting: Tuesday, Oct. 8, 6 pm, at the ranger station.', {
-      3: 'Next meeting: Tuesday, Oct. 8, at 12 noon, at the ranger station.',
+    next: ['Next meeting: the second Tuesday of October, 6 pm, at the ranger station.', {
+      3: 'The October meeting will start at 12 noon, at the ranger station.',
       4: 'The October meeting is cancelled.',
       5: 'No meetings scheduled.',
     }],
@@ -147,7 +147,7 @@ export const aboutPage = {
       ['Highest point', 'Mt. Tolliver, 9,650 ft'],
       ['Lowest point', 'Echo River at the park boundary, 3,470 ft'],
       ['Maintained trail', '12.9 mi on five trails (the Echo Pass trail takes in trails 3 and 4)'],
-      ['Paved road', '20 mi: Lakeshore Rd 15 mi, south road 5 mi'],
+      ['Paved road', '21 mi: Lakeshore Rd 16 mi, south road 5 mi'],
       ['Campsites', '80 at Cedar Flats, plus two group sites'],
       ['Basin Lodge', '24 rooms and 6 cabins'],
       ['Rangers', ['31 in summer, about a dozen in winter', { 4: 'One who answers the radio', 5: 'One' }]],
@@ -167,7 +167,7 @@ export const aboutPage = {
       { date: 'Sept. 16', from: 4, text: 'Basin Lodge is not taking new bookings. Guests with bookings after Sept. 16 will be refunded in full.' },
       { date: 'Sept. 16', from: 4, text: 'The park map has been reprinted. Older copies can be swapped at either entrance station.' },
       { date: 'Sept. 13', from: 3, text: 'The ranger line is staffed in daylight only, until further notice.' },
-      { date: 'Sept. 13', from: 3, text: 'The October board meeting moves to 12 noon. It will be held at the ranger station as usual.' },
+      { date: 'Sept. 13', from: 3, text: 'The October board meeting will start at 12 noon. It will be held at the ranger station as usual.' },
       { date: 'Sept. 12', from: 2, text: 'The Lakeshore Rd gate is now locked at dusk. Lodge guests arriving in the evening, please plan to be through it by 7:42.' },
       { date: 'Aug. 14', text: 'Fees unchanged next year. The vehicle pass stays at $30 and the annual pass at $55.' },
       { date: 'Aug. 2', until: 4, text: 'The Cathedral Stand boardwalk rebuild is finished. The last section, between posts 4 and 5, opened Aug. 1.' },
@@ -183,7 +183,7 @@ export const aboutPage = {
     intro: 'Most of our jobs are seasonal.',
     seasonalH: 'Seasonal jobs',
     seasonal: [
-      ['Each summer we hire about 40 seasonal staff: entrance station attendants, lodge and campground staff, trail crew and seasonal rangers. Applications open January 15 and close March 15. Most jobs run mid-May to early October.', {
+      ['Each summer we hire about 40 seasonal staff: entrance station attendants, lodge and campground staff, trail crew and seasonal rangers. Applications open in January and close in March. Most jobs run mid-May to early October.', {
         4: 'We are not hiring at present.',
       }],
       { until: 3, text: 'Staff housing is limited: 22 beds in shared rooms behind the lodge, $70 a week. They go first to staff from more than an hour away.' },
@@ -278,7 +278,7 @@ export const aboutPage = {
       { until: 5, text: ["Which sections of each page you've scrolled past.", { 5: 'The sections you read.' }] },
       { until: 5, text: ['How long each picture has been on your screen.', { 5: 'How long you looked at each picture.' }] },
       { until: 5, text: ['The time you first arrived.', { 5: 'When you arrived.' }] },
-      { until: 5, text: ['One number, for how far through the site you are, and when that last changed.', { 4: 'One number. It has gone up since you arrived.', 5: 'How far you got.' }] },
+      { until: 5, text: ['One number, for how far through the site you are, and when that last changed.', { 5: 'How far you got.' }] },
     ],
     kept: ["The record stays in your browser. It isn't sent to us and we can't see it. It's deleted when you close the tab or refresh the page.", {
       5: "It's deleted when you close the tab.",

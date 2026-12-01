@@ -140,7 +140,7 @@ export const trailCathedral = {
   details: {
     sections: [
       { id: 'trailhead', h2: 'The trailhead', mark: true, body: [
-        "The trailhead is on the north side of Lakeshore Rd, 6.9 miles from the West Entrance. The paved lot holds about 25 cars, with four accessible spaces right at the start of the boardwalk.",
+        "The trailhead is on the north side of Lakeshore Rd, 7.5 miles from the West Entrance. The paved lot holds about 25 cars, with four accessible spaces right at the start of the boardwalk.",
         ["There's a vault toilet in the lot, wheelchair accessible. There are no trash cans here, so pack out everything you bring.", {
           3: 'The vault toilet is locked at 5 pm.',
           4: 'The vault toilet is locked.',

@@ -41,6 +41,6 @@ export default {
   path: 'history/index.html',
   titles: P.titles,
   updated: 'Aug. 5',
-  description: 'History of Echo Basin National Park: the 1887 survey, the silver claims, Cathedral Stand, Basin Lodge, the CCC and where the place names come from. A work of fiction.',
+  description: 'History of Echo Basin National Park: the 1887 survey, the silver claims, Cathedral Stand, Basin Lodge, the 1935 work camp and where the place names come from. A work of fiction.',
   main,
 };
