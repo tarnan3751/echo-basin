@@ -67,13 +67,16 @@ p{text-wrap:pretty}
 .nav__links a:hover{text-decoration:underline;text-underline-offset:.3em}
 /* the page you are on, and the menu entry a page sits under: a rule in the brand's sun under the link. It is drawn
    by the link, not its words, so it stays under whichever word the menu says at stage 6. */
+/* an entry with no word at a stage (History at stage 6, when the others spell a sentence) leaves the row */
+.nav__links a:has(> .t:empty){display:none}
 .nav__links a[aria-current]{opacity:1;text-decoration:underline;text-decoration-color:var(--sun);text-decoration-thickness:2px;text-underline-offset:.42em}
 /* the bar stays on one line: the button never wraps, and what will not fit is dropped in turn. Below 1180px the
    words "National Park" go. Below 1020px the menu moves to a row of its own under the brand and the button, the
    words come back, and the row scrolls sideways if the later stages' longer entries do not fit; phones are handled
    further down. */
 .nav .btn{white-space:nowrap}
-@media (min-width:1021px) and (max-width:1180px){.brand__sub{display:none}}
+/* six menu entries and the late stages' longer ones: closer and a little smaller where the row is tightest */
+@media (min-width:1021px) and (max-width:1240px){.brand__sub{display:none}.nav{gap:14px}.nav__links{gap:14px}.nav__links a{font-size:15px}}
 @media (max-width:1020px){
   .nav{flex-wrap:wrap;row-gap:0;padding-bottom:0}
   .nav__links{order:9;flex:1 0 100%;gap:22px;margin:8px calc(var(--pad) * -1) 0;padding:0 var(--pad);border-top:1px solid rgba(245,241,227,.12);overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
@@ -607,7 +610,8 @@ main + .foot{--ink2:rgba(245,241,227,.7);--line:rgba(245,241,227,.22);--ink:#F5F
   .plate.in .plate__frame::before{transform:translate(calc(var(--slip)*.5),calc(var(--slip)*.4))}
   .plate__frame::after{transform:translate(calc(var(--slip)*-.3),calc(var(--slip)*-.24))}
   .nav{gap:10px;padding:8px 14px 0}
-  .nav__links{margin-inline:-14px;padding-inline:14px;gap:18px}
+  .nav__links{margin-inline:-14px;padding-inline:14px;gap:14px}
+  .nav__links a{font-size:14.5px}
   .brand{gap:9px}
   .brand svg{width:30px;height:30px}
   .brand__name{font-size:21px}

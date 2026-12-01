@@ -19,6 +19,9 @@ export const C = {
     ['explore/', ['Explore', { 6: 'It' }]],
     ['trails/', ['Trails', { 3: 'Trails (day use)', 6: 'is' }]],
     ['wildlife/', ['Wildlife', { 4: 'Wildlife (none)', 6: 'behind' }]],
+    // History is the sixth entry. It has no word in the stage 6 sentence, which is five words long (It is behind you
+    // now), so at stage 6 it is empty and the stylesheet takes it out of the row.
+    ['history/', ['History', { 6: '' }]],
     ['safety/', ['Safety', { 3: 'Alerts', 6: 'you' }]],
     ['lodging/', ['Lodging', { 5: 'Lodging (closed)', 6: 'now' }]],
   ],

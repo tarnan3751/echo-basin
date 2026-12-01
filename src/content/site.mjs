@@ -1,5 +1,6 @@
-// Words the footer gained with the park's plainer pages: where to write, the links to the three pages the menu does
-// not carry and to the small print on the About page, and the line that says when a page was last changed.
+// Words the footer gained with the park's plainer pages: where to write, the links to the two newer pages the menu
+// does not carry (History is in the menu) and to the small print on the About page, and the line that says when a
+// page was last changed.
 // `more` and `legal` are plain links and do not change by stage, as the footer's second row never has.
 // `updated` is the date line: each page gives the date it carries at stage 0 (`updated` in its module, src/pages.mjs),
 // and from stage 2 every page carries the date of that stage's changes, as the Conditions page's own notes do.
@@ -7,7 +8,7 @@
 // keeps it at stage 6 as well: the pages that say "Updated just now" there say it in their own notes.
 export const site = {
   address: 'Echo Basin Park Authority, P.O. Box 40, Tolliver',
-  more: [['history/', 'History'], ['rules/', 'Park rules'], ['about/', 'About the Authority']],
+  more: [['rules/', 'Park rules'], ['about/', 'About the Authority']],
   legal: [
     ['about/#accessibility', 'Accessibility statement'],
     ['about/#privacy', 'Privacy'],
