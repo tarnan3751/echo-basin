@@ -194,7 +194,7 @@ export const trailEchoPass = {
         { see: ['safety/#emergencies', 'Safety'], pre: 'There is more on what to do on the', post: ' page.' },
       ] },
       { id: 'overnight', h2: 'Overnight trips', body: [
-        ['Camping above Halloran Meadows needs a backcountry permit, $12 per group, picked up in person at the ranger station. Camp only at the camps written on your permit, and cook on a stove. Campfires are not allowed above the meadows, and visitors don't sleep in the hut.', {
+        ['Camping above Halloran Meadows needs a backcountry permit, $12 per group, picked up in person at the ranger station. Camp only at the camps written on your permit, and cook on a stove. Campfires are not allowed above the meadows, and the hut is not for overnight stays.', {
           3: 'No camping above 7,500 ft.',
           4: 'No camping anywhere in the park.',
         }],
