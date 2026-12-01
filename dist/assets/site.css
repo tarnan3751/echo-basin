@@ -708,6 +708,24 @@ main + .foot{--ink2:rgba(245,241,227,.7);--line:rgba(245,241,227,.22);--ink:#F5F
 .lodging-more .info__h+.info__list{margin-top:6px}
 .lodging-more .tbl--info tbody th{white-space:nowrap}
 
+/* the Plan page's plainer sections (src/pages/plan.mjs, the `plan` task): the "see also" line under a section, and
+   its three tables kept to the width of a phone instead of scrolling sideways, since a cell that changes by stage is
+   often the last one in its row */
+.plan-see{margin-top:18px}
+#seasons .tbl--info thead th,#seasons .tbl--info td:nth-child(2),#seasons .tbl--info td:nth-child(3){white-space:nowrap}
+@media (max-width:700px){
+  #fee-table .tbl--info,#drive .tbl--info{min-width:0}
+  #fee-table .tbl--info td,#drive .tbl--info td{white-space:normal}
+  #drive .tbl--info td:nth-child(3){white-space:nowrap}
+  #seasons .tbl--info,#seasons .tbl--info thead,#seasons .tbl--info tbody{display:block;min-width:0}
+  #seasons .tbl--info tr{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);column-gap:8px;border-bottom:1px solid var(--line)}
+  #seasons .tbl--info thead tr{border-bottom:1.5px solid var(--ink)}
+  #seasons .tbl--info th,#seasons .tbl--info td{border-bottom:0;padding:12px 0 4px}
+  #seasons .tbl--info thead th{padding-bottom:8px}
+  #seasons .tbl--info thead th:last-child{display:none}
+  #seasons .tbl--info tbody td:last-child{grid-column:1/-1;white-space:normal;padding:2px 0 12px}
+}
+
 /* Programs page: the plain sections under June's sheet and after the dark band (src/pages/programs.mjs) */
 .programs-more{padding-top:clamp(36px,4vw,60px)}
 .programs .more .info__body>.lede+.info__list,.programs-more .info__body>.lede+.info__list{margin-top:16px}

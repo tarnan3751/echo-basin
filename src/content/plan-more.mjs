@@ -50,7 +50,7 @@ export const planMore = {
     intro: 'One way, by road, in summer.',
     head: ['From', 'To', 'Distance', 'Time'],
     rows: [
-      ['West Entrance', 'Cathedral Stand trailhead', '6.5 mi', '15 min'],
+      ['West Entrance', 'Cathedral Stand trailhead', '6.9 mi', '15 min'],
       ['West Entrance', 'Basin Lodge', '10.5 mi', ['25 min', { 4: 'Closed past the boat launch' }]],
       ['South Entrance', 'Ranger station', '3.5 mi', '10 min'],
       ['South Entrance', 'Cedar Flats', '5 mi', '12 min'],
@@ -86,22 +86,22 @@ export const planMore = {
       ['Ranger station', "8 am to 5 pm daily. November to April, weekdays only. Permits, first aid, lost and found, and the Authority's office."],
       ['Lodge front desk', ['Staffed 24 hours.', { 4: 'Not answering the phone.' }]],
       ['Lodge store', ['7 am to 9 pm. Groceries, ice, firewood and fuel canisters.', {
-        3: '7 am to 9 pm. No firewood.',
+        3: '7 am to 7:30 pm. No firewood.',
         4: 'Closed.',
       }]],
       ['Dining room', ['Breakfast 7 to 10, dinner 5:30 to 8:30. If you aren\'t staying at the lodge, call the front desk by 4 for dinner.', {
-        3: 'Breakfast 7 to 10, dinner 5:30 to 8:30. The lake-side curtains stay closed.',
-        5: 'Closed.',
-      }]],
-      ['Showers and laundry', ['Cedar Flats, behind the Loop B restrooms. Coin operated, 6 am to 10 pm. The camp host has quarters.', {
-        2: 'Cedar Flats, behind the Loop B restrooms. Closes at dusk.',
+        3: 'Breakfast 7 to 10. Last seating for dinner is 7 pm. The lake-side curtains stay closed.',
         4: 'Closed.',
       }]],
-      ['Phones and wifi', ["A pay phone in the lodge lobby. Free wifi in the lobby only, and it's slow when the lodge is full. No cell coverage past the lodge.", {
-        4: "Pay phone in the lodge lobby. Don't call the ranger line after dark.",
+      ['Showers and laundry', ['At the Cedar Flats entrance. Coin operated, 6 am to 10 pm. The camp host has quarters.', {
+        2: 'At the Cedar Flats entrance. Closes at dusk.',
+        4: 'Closed.',
       }]],
-      ['Drinking water', 'Taps at the lodge, the ranger station, both entrance stations and Cedar Flats.'],
-      ['Trash', 'Bear-resistant bins at the lodge, the trailheads and Cedar Flats. None on the trails. Pack it out.'],
+      ['Phones and wifi', ["Pay phones at the lodge, the ranger station and the Cedar Flats shower building. Free wifi in the lodge lobby only, and it's slow when the lodge is full. No cell coverage past the lodge.", {
+        4: "Use the pay phone in the lodge lobby. Don't call the ranger line after dark.",
+      }]],
+      ['Drinking water', 'Taps at the lodge, the lodge trailhead, the ranger station and Cedar Flats.'],
+      ['Trash', 'Bear-proof bins behind the lodge and at each Cedar Flats loop. None on the trails. Pack it out.'],
     ],
     link: ['lodging/#services', 'More about the lodge and campground'],
   },
@@ -113,9 +113,9 @@ export const planMore = {
     }],
     head: ['', 'Echo Lake', 'Echo Pass', 'What to expect'],
     rows: [
-      ['Dec to Feb', '36° / 20°', '16° / 0°', 'Lodge open, road plowed. Cedar Flats closed. Skis or snowshoes above Halloran Meadows.'],
+      ['Dec to Feb', '36° / 25°', '16° / 5°', 'Lodge open, road plowed. Cedar Flats closed. Skis or snowshoes above Halloran Meadows.'],
       ['Mar to May', '52° / 32°', '32° / 12°', 'Snow off the Lakeshore Loop and Cathedral Stand by mid April, Echo Point by early May. Cedar Flats opens in May.'],
-      ['June to Aug', '75° / 47°', '55° / 27°', 'Halloran Meadows trail clear by mid June. Pass Hut staffed daily. Smoke some years in August.'],
+      ['June to Aug', '75° / 47°', '55° / 27°', 'Halloran Meadows trail clear by early July. Pass Hut staffed daily. Smoke some years in August.'],
       ['September', '66° / 41°', '46° / 21°', ['Pass Hut staffed through Sept. 30. First snow at the pass by the end of the month, most years.', {
         4: 'Lakeshore Loop is the only trail open.',
       }]],
@@ -165,7 +165,7 @@ export const planMore = {
         3: 'Accessible parking at the lodge and the ranger station. The Cathedral Stand trailhead lot is cleared at 5 pm.',
         4: 'Accessible parking at the lodge and the ranger station.',
       }],
-      ['Sites A12 and B31 at Cedar Flats are accessible, with a paved pad and a raised fire ring.', {
+      ['Sites 4, 6 and 31 at Cedar Flats are accessible, with a paved pad and a raised fire ring.', {
         4: 'Cedar Flats is closed.',
       }],
       { text: 'We have one adaptive canoe seat, with a back support. Ask for it at the dock.', until: 3 },

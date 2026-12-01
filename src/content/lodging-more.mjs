@@ -166,7 +166,7 @@ export const lodgingMore = {
         4: 'Not on site.',
       }]],
       ['Drinking water', 'Treated water at the lodge, the ranger station and the Cedar Flats taps. Filter or boil water from the lake and creeks.'],
-      ['Phones', ['No cell coverage past the lodge. Pay phones are outside the lodge lobby, at the ranger station and at the Cedar Flats shower building. Calls to the ranger line are free.', {
+      ['Phones', ['No cell coverage past the lodge. Pay phones are in the lodge lobby and on the front porch, at the ranger station and at the Cedar Flats shower building. Calls to the ranger line are free.', {
         4: 'Use the phone in the lodge lobby. The Cedar Flats phone is out of service.',
       }]],
       ['Gas', 'None in the park. The nearest is in Tolliver, sixty miles south on the highway. Fill up before you come in.'],

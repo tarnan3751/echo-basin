@@ -58,7 +58,7 @@ export const trailsMore = {
     stand: {
       h3: ['Cathedral Stand trailhead (trail 2)', { 4: 'Cathedral Stand trailhead (closed)' }],
       rows: [
-        ['Where', ['Lakeshore Rd, 6.5 miles from the West Entrance. The turn comes right after a bend, so slow down at the sign.', {
+        ['Where', ['Lakeshore Rd, 6.9 miles from the West Entrance, 3.6 west of the lodge. The turn comes right after a bend, so slow down at the sign.', {
           4: 'Closed since the 14th. The ranger hats found on the boards here on the 16th have been handed in to lost and found.',
           5: 'Closed.',
         }]],
