@@ -5,9 +5,14 @@
 // The alerts are the six ticker items, the same pieces of text, so the list and the ticker always say the same thing
 // (bible 12: the ticker is the top of the alerts list). Log entries come newest first, and one that has a `from` is
 // not on the page before that stage. The stage 6 entry is dated with the moment the words are put on the page ({now}).
+// Between the alerts and the log are the plain tables a park's conditions page carries (src/content/conditions-more.mjs):
+// trail reports, roads and what's open, the last with a marker. After the log, how the page is posted. None of them
+// is scored (src/blocks.mjs).
 import { C } from '../content.mjs';
 import { conditions } from '../content/conditions.mjs';
+import { conditionsMore as M } from '../content/conditions-more.mjs';
 import { el, t, w, plate, during } from '../html.mjs';
+import { info, lede, para, table, dated } from '../blocks.mjs';
 
 const field = () => `<section class="sec field" id="field">
 <div class="wrap">
@@ -52,9 +57,31 @@ const logSec = () => `<section class="sec log" id="log" data-read="log">
 </div>
 </section>`;
 
+// Trail reports: one row per trail, its dated reports newest first (each on the page from its own stage), then its
+// General line. Laid out as the site's other info tables; on a phone each trail's reports go under its name.
+const R = M.reports;
+const reportsTable = () => `<div class="tbl-wrap"><table class="tbl tbl--info conditions-reports">
+  <thead><tr>${R.head.map(h => `<th scope="col">${w(h)}</th>`).join('')}</tr></thead>
+  <tbody>${R.rows.map(r => `<tr><th scope="row"><b>${w(r.n)}</b>${w(r.trail)}</th><td class="conditions-elev">${w(r.elev)}</td><td>${r.reports.map(e => `<p class="conditions-rep"${during({ from: e.from, until: e.until })}>${w(e.date)}: ${w(e.text)}</p>`).join('')}<p class="conditions-gen"><b>${w(R.general)}</b> ${w(r.general)}</p></td></tr>`).join('\n  ')}</tbody>
+</table></div>`;
+
+const more = () => `<section class="sec conditions-more">
+<div class="wrap">
+${info('trail-reports', R.h2, [lede(R.intro), para(R.caveat), reportsTable(), para(R.tell)].join('\n'))}
+${info('roads', M.roads.h2, [lede(M.roads.intro), dated(M.roads.entries)].join('\n'))}
+${info('facilities', M.open.h2, [lede(M.open.intro), `<div class="conditions-open">${table({ head: M.open.head, rows: M.open.rows })}</div>`].join('\n'), { mark: true })}
+</div>
+</section>`;
+
+const posting = () => `<section class="sec conditions-post">
+<div class="wrap">
+${info('posting', M.posting.h2, M.posting.paras.map(para).join('\n'))}
+</div>
+</section>`;
+
 export default {
   path: 'conditions/index.html',
   titles: conditions.titles,
   description: "Today's conditions and alerts for Echo Basin National Park. A work of fiction.",
-  main: () => [field(), alertsSec(), logSec()].join('\n'),
+  main: () => [field(), alertsSec(), more(), logSec(), posting()].join('\n'),
 };

@@ -1,0 +1,25 @@
+/* the Conditions page's plain sections (src/pages/conditions.mjs): trail reports, roads, what's open, how we post */
+.sec.conditions-more{padding-top:0}
+.conditions-reports{min-width:600px}
+.conditions-reports tbody th{width:27%;white-space:nowrap}
+.conditions-reports .conditions-elev{width:19%;white-space:nowrap;color:var(--ink2)}
+.conditions-rep{margin:0 0 6px}
+.conditions-gen{margin:0;color:var(--ink2)}
+.conditions-gen b{font-weight:650;color:var(--ink)}
+.conditions-open tbody th{width:30%}
+.conditions-open td:nth-child(2){width:24%}
+.conditions-open td:last-child{color:var(--ink2)}
+@media (max-width:700px){
+  /* each trail and each facility in its own block: a trail's name and elevation on one line and its reports under them,
+     a facility's name, then today's status, then its hours */
+  .conditions-reports,.conditions-reports tbody,.conditions-open .tbl,.conditions-open tbody{display:block;min-width:0}
+  .conditions-reports thead,.conditions-open thead{display:none}
+  .conditions-reports tr,.conditions-open tr{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:12px;border-bottom:1px solid var(--line)}
+  .conditions-reports tr:first-child,.conditions-open tr:first-child{border-top:1.5px solid var(--ink)}
+  .tbl.conditions-reports th,.tbl.conditions-reports td,.conditions-open .tbl th,.conditions-open .tbl td{border-bottom:0;white-space:normal;width:auto;padding:12px 0 4px}
+  .tbl.conditions-reports td:last-child,.conditions-open .tbl td:last-child{grid-column:1/-1;padding:2px 0 14px}
+  .tbl.conditions-reports .conditions-elev{white-space:nowrap;font-size:14px}
+  .tbl.conditions-reports tbody th b{display:inline-grid;margin:0 10px 0 0;vertical-align:1px}
+  .conditions-open tr{grid-template-columns:minmax(0,1fr)}
+  .conditions-open .tbl td:nth-child(2){font-weight:600;padding:0}
+}
