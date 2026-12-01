@@ -731,6 +731,19 @@ main + .foot{--ink2:rgba(245,241,227,.7);--line:rgba(245,241,227,.22);--ink:#F5F
 .programs .more .info__body>.lede+.info__list,.programs-more .info__body>.lede+.info__list{margin-top:16px}
 .programs .more .info__body>.lede+.log__list{margin-top:18px}
 
+/* the Park rules page (src/pages/rules.mjs): the orders in force, and the general rules as numbered sections */
+.rules__copy{margin:16px 0 0;font-size:17px;line-height:1.5;max-width:36em;color:var(--ink2)}
+.rules__no{display:block;font-weight:600;color:var(--ink);margin-top:2px}
+.rules__orders .rules__title{margin:0 0 6px;font:650 15px/1.35 var(--sans);letter-spacing:.02em}
+.rules__orders p+p{margin-top:6px}
+.rules__orders .rules__by{font-size:14.5px;color:var(--ink2)}
+.rules__sec .info__h{margin-top:28px}
+.rules__prov{list-style:none;margin:8px 0 0;padding:0;counter-reset:prov}
+.rules__prov li{counter-increment:prov;position:relative;padding:5px 0 5px 2.1em;font-size:17px;line-height:1.48}
+.rules__prov li::before{content:"(" counter(prov,lower-alpha) ")";position:absolute;left:0;color:var(--ink2);font-variant-numeric:tabular-nums}
+.rules__sec .note{margin:8px 0 0}
+#general .tbl-wrap{margin-top:14px}
+
 /* the Rangers page's table of staffed places (src/pages/rangers.mjs): room for the place and the hours, so the long
    names don't stack one word to a line and the notes take what is left */
 #stations .tbl--info tbody th{width:21%;min-width:8em}

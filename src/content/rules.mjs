@@ -87,7 +87,7 @@ export const rulesPage = {
       { no: 27, date: 'Sept. 16', from: 5, kind: 'AREA CLOSURE', subject: 'The park', text: 'Closed.',
         by: 'Issued by I. Okafor, Acting Director. Witnessed by I. Okafor, Chief Ranger.' },
       { no: 26, date: 'Sept. 16', from: 4, kind: 'CONDITIONS ADVISORY', subject: 'Whole basin', by: DIR,
-        text: 'A conditions advisory is in effect for the whole basin from dusk on September 16. All persons are to remain indoors. Conditions were last reported 0.4 mi northeast of the lodge. For the purposes of this order, “indoors” does not include a tent.' },
+        text: 'A conditions advisory is in effect for the whole basin from dusk on September 16. All persons are to remain indoors. Conditions were last reported 0.4 mi northeast of the lodge. For the purposes of this order, "indoors" does not include a tent.' },
       { no: 25, date: 'Sept. 16', from: 4, kind: 'ROAD CLOSURE', subject: 'Lakeshore Rd past the boat launch', by: DIR,
         text: 'Lakeshore Rd is closed to all vehicles past the boat launch. Authority vehicles are exempt. This order replaces Order 13.' },
       { no: 24, date: 'Sept. 16', from: 4, kind: 'CAMPGROUND CLOSURE', subject: 'Cedar Flats', by: DIR,
@@ -97,7 +97,7 @@ export const rulesPage = {
       { no: 22, date: 'Sept. 14', from: 4, kind: 'AREA CLOSURE', subject: 'Echo Point', by: ORD,
         text: 'Echo Point, the rail and the Echo Point trail are closed to all persons, staff included.' },
       { no: 21, date: 'Sept. 13', from: 3, kind: 'RESTRICTED ACTIVITY', subject: 'Paper maps with a straight line', by: ORD,
-        text: 'Any paper map of the park with a straight line on it that is not on the Authority’s map must be handed in at an entrance station, the ranger station or the lodge front desk. Staff will give you another map.' },
+        text: 'Any paper map of the park with a straight line on it that is not on the Authority\'s map must be handed in at an entrance station, the ranger station or the lodge front desk. Staff will give you another map.' },
       { no: 20, date: 'Sept. 13', from: 3, until: 4, kind: 'RESTRICTED ACTIVITY', subject: 'Backcountry permits not issued after 12 noon', by: ORD,
         text: ['Backcountry permits are issued at the ranger station between 8 am and 12 noon only. A party must reach its first camp before dusk.', {
           4: 'Rescinded Sept. 16. Backcountry permits are not being issued.',
@@ -105,11 +105,11 @@ export const rulesPage = {
       { no: 19, date: 'Sept. 13', from: 3, kind: 'AREA CLOSURE', subject: 'All ground above 7,500 ft', by: ORD,
         text: 'All ground in the park above 7,500 ft is closed to the public until further notice.' },
       { no: 18, date: 'Sept. 13', from: 3, kind: 'FIRE AND LIGHT RESTRICTION', subject: 'No campfires. No lights outside after dusk.', by: ORD,
-        text: 'Campfires are prohibited everywhere in the park, including in fire rings. Lanterns, headlamps, flashlights and other lights may not be used outside after dusk. For the purposes of this order, “light” includes the screen of a telephone. This order replaces Order 12.' },
+        text: 'Campfires are prohibited everywhere in the park, including in fire rings. Lanterns, headlamps, flashlights and other lights may not be used outside after dusk. For the purposes of this order, "light" includes the screen of a telephone. This order replaces Order 12.' },
       { no: 17, date: 'Sept. 13', from: 3, kind: 'RESTRICTED ACTIVITY', subject: 'No shouting, singing or whistling', by: ORD,
         text: 'Shouting, singing, whistling and calling out are prohibited everywhere in the park at all hours, including at Echo Point. Answering a call from off the trail or from outside a tent is prohibited, whoever the caller sounds like.' },
       { no: 16, date: 'Sept. 13', from: 3, kind: 'RESTRICTED ACTIVITY', subject: 'All persons indoors by 7:42 pm', by: ORD,
-        text: 'All persons in the park must be indoors from 7:42 pm until 7 am. All trails close at dusk, and rangers sweep the trails from 6 pm. For the purposes of this order, “indoors” means inside a building, a closed vehicle or a closed tent.' },
+        text: 'All persons in the park must be indoors from 7:42 pm until 7 am. All trails close at dusk, and rangers sweep the trails from 6 pm. For the purposes of this order, "indoors" means inside a building, a closed vehicle or a closed tent.' },
       { no: 15, date: 'Sept. 12', from: 2, until: 4, kind: 'AREA CLOSURE', subject: 'Cathedral Stand, boardwalk only', by: ORD,
         text: ['All ground in Cathedral Stand off the boardwalk loop is closed, including the dirt trail to the upper loop. The boardwalk remains open.', {
           3: 'All ground in Cathedral Stand off the boardwalk loop is closed. The boardwalk closes at 5 pm daily. Amended Sept. 13.',
@@ -283,11 +283,11 @@ export const rulesPage = {
   enforce: {
     h2: 'Enforcement and appeals',
     items: [
-      ['These rules and the orders in force are enforced by the Authority’s rangers. A ranger may issue a citation, take property used in a violation, or order any person to leave the park.', {
+      ['These rules and the orders in force are enforced by the Authority\'s rangers. A ranger may issue a citation, take property used in a violation, or order any person to leave the park.', {
         5: 'These rules and the orders in force are enforced by the Chief Ranger.',
       }],
       'Fines are due within 30 days of the citation, at the ranger station or by check to Echo Basin Park Authority, P.O. Box 40, Tolliver.',
-      'To contest a citation, write to the board within 30 days, giving the citation number and your reasons. You don’t have to pay until the board has decided. It hears contested citations at its next regular meeting, and you may attend and speak.',
+      'To contest a citation, write to the board within 30 days, giving the citation number and your reasons. You don\'t have to pay until the board has decided. It hears contested citations at its next regular meeting, and you may attend and speak.',
     ],
     see: ['about/#board', 'The board and its meetings'],
   },
