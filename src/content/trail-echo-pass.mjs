@@ -172,13 +172,13 @@ export const trailEchoPass = {
       ] },
       { id: 'hut', h2: 'The Pass Hut', mark: true, body: [
         'The hut is about a mile below the pass. A Civilian Conservation Corps crew built it in 1935. It has one room with a wood stove, benches, a first-aid kit and a radio to the ranger station.',
-        ["It's staffed daily through Sept. 30, from about 8 am to 6 pm.", {
+        ["It's staffed daily through Sept. 30, and a ranger stays overnight.", {
           4: '',
         }],
         ['Anyone can use the radio in an emergency. It goes straight to the ranger station.', {
           4: "The hut radio isn't answering.",
         }],
-        ["It's a warming hut, not a place to stay. There are no beds, and you can't sleep there except in an emergency. There's an outhouse behind it and no water.", {
+        ["It's a warming hut, not a place to stay. Visitors can't sleep there except in an emergency. There's an outhouse behind it and no water.", {
           4: '',
         }],
       ] },
@@ -194,7 +194,7 @@ export const trailEchoPass = {
         { see: ['safety/#emergencies', 'Safety'], pre: 'There is more on what to do on the', post: ' page.' },
       ] },
       { id: 'overnight', h2: 'Overnight trips', body: [
-        ['Camping above Halloran Meadows needs a backcountry permit, $12 per group, picked up in person at the ranger station. Camp out of sight of the trail and well back from the creek, and cook on a stove. Campfires are not allowed above the meadows, and nobody sleeps in the hut.', {
+        ['Camping above Halloran Meadows needs a backcountry permit, $12 per group, picked up in person at the ranger station. Camp only at the camps written on your permit, and cook on a stove. Campfires are not allowed above the meadows, and visitors don't sleep in the hut.', {
           3: 'No camping above 7,500 ft.',
           4: 'No camping anywhere in the park.',
         }],

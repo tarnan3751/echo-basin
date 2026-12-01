@@ -120,7 +120,7 @@ export const trailHalloran = {
         { see: ['wildlife/#distance', 'Wildlife'], pre: 'Distances for other animals are on the', post: ' page.' },
       ] },
       { id: 'snow', h2: 'Snow', body: [
-        'Snow hangs on in the switchbacks below the meadows into June, longest in the shaded turns. Before the middle of June expect drifts across the trail, wet feet and slow going. The meadows usually melt out in the second or third week of June, and the flowers come up right behind the snow. The first snow is usually back by late October.',
+        'Snow hangs on in the switchbacks below the meadows into June, longest in the shaded turns. Before the end of June expect drifts across the trail, wet feet and slow going. The meadows usually melt out around the end of June, and the flowers come up right behind the snow. The first snow is usually back by late October.',
       ] },
     ],
   },

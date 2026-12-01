@@ -141,9 +141,9 @@ export const trailLakeshore = {
           4: 'Lakeshore Rd is closed past the boat launch, staff vehicles only. The loop is open to lodge guests.',
           5: 'The park is closed to the public.',
         }],
-        ["Day hikers park in the lower lot, below the lodge. On summer weekends it's usually full by 10 am, so come early or come midweek.", {
-          2: "Day hikers park in the lower lot, below the lodge. If you aren't staying at the lodge, be back at your car in time to drive out before the Lakeshore Rd gate locks at 7:42.",
-          4: 'The lower lot is closed.',
+        ["Day hikers park in the trailhead lot, at the east end of the lodge parking area. On summer weekends it's usually full by 10 am, so come early or come midweek.", {
+          2: "Day hikers park in the trailhead lot, at the east end of the lodge parking area. If you aren't staying at the lodge, be back at your car in time to drive out before the Lakeshore Rd gate locks at 7:42.",
+          4: 'The trailhead lot is closed.',
         }],
       ] },
       { id: 'water', h2: 'Water, restrooms and swimming', body: [
