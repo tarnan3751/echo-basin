@@ -26,6 +26,7 @@ const stay = () => `<section class="sec stay dusk" id="stay">
 export default {
   path: 'lodging/index.html',
   titles: pageTitles.lodging,
+  updated: 'Sept. 11',
   description: 'Lodging and camping in Echo Basin National Park. A work of fiction.',
   main: () => stay(),
 };

@@ -13,6 +13,8 @@
 //   score        optional: false for a page that adds nothing to the score and is not recorded as a page opened (the
 //                "not found" and credits pages). The stage still applies to it and its pictures behave as anywhere,
 //                markers included: those two pages carry none (bible 12), so their pictures take mark: false.
+//   updated      optional: the date in the footer's "Last updated" line at stage 0, such as 'June 3' (the line's later
+//                wording is in src/content/site.mjs). A page that carries a dated note of its own leaves it out.
 //   absolute     optional: true for a page whose addresses are written from the site's base path ('/echo-basin/', the
 //                build's --base) instead of relative to itself. Only the "not found" page, which the server sends for
 //                a bad address at any depth. ctx.url() gives such addresses, so the page is written as any other.
@@ -71,5 +73,8 @@ export { default as programs } from './pages/programs.mjs';
 export { default as rangers } from './pages/rangers.mjs';
 export { default as plan } from './pages/plan.mjs';
 export { default as lostFound } from './pages/lost-found.mjs';
+export { default as history } from './pages/history.mjs';
+export { default as rules } from './pages/rules.mjs';
+export { default as about } from './pages/about.mjs';
 export { default as credits } from './pages/credits.mjs';
 export { default as notFound } from './pages/not-found.mjs';

@@ -34,6 +34,7 @@ const zones = ctx => `<section class="sec zones" id="zones">
 export default {
   path: 'explore/index.html',
   titles: pageTitles.explore,
+  updated: 'May 2',
   description: 'The four landscapes of Echo Basin National Park, from the pass to the lake. A work of fiction.',
   main: ctx => zones(ctx),
 };

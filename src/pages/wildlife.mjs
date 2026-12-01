@@ -51,6 +51,7 @@ ${plate('meadow', { cls: 'plate--bleed', ar: '1200/520', arm: '720/530', cap: C.
 export default {
   path: 'wildlife/index.html',
   titles: pageTitles.wildlife,
+  updated: 'Sept. 5',
   description: 'Wildlife in Echo Basin National Park. A work of fiction.',
   main: () => wildlife(),
 };

@@ -18,6 +18,7 @@ const rangers = () => `<section class="sec rangers" id="rangers">
 export default {
   path: 'rangers/index.html',
   titles: pageTitles.rangers,
+  updated: 'June 3',
   description: 'The rangers of Echo Basin National Park. A work of fiction.',
   main: () => rangers(),
 };

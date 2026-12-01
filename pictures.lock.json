@@ -148,5 +148,23 @@
     "bytes": 566280,
     "ids": 104,
     "grains": 8
+  },
+  "history": {
+    "hash": "cf21042474a293c1f88718e3548877ccd7e89574dee9501de7c157ceb2f192f8",
+    "bytes": 382,
+    "ids": 0,
+    "grains": 0
+  },
+  "rules": {
+    "hash": "e6cf0e5fc1034f3f103a85a527b62f948d686b9fe414bb5dce923869b3c7b099",
+    "bytes": 380,
+    "ids": 0,
+    "grains": 0
+  },
+  "authority": {
+    "hash": "a8011d0eeb7073f21b9754b0716d03189403fb0fd6936a233328ef2d435c3c31",
+    "bytes": 384,
+    "ids": 0,
+    "grains": 0
   }
 }

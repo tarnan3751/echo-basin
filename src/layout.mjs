@@ -4,6 +4,7 @@
 import { C } from './content.mjs';
 import { credits } from './content/credits.mjs';
 import { rewordings } from './content/split.mjs';
+import { site } from './content/site.mjs';
 import { t, esc, checked } from './html.mjs';
 
 // How a link to a page stands to the page it is on: aria-current="page" for the page itself, "true" for a page under
@@ -17,7 +18,7 @@ const VISIT = ['plan/#hours', 'plan/#fees', 'plan/#access', 'lost-and-found/'];
 // The quiet second row of the footer: the pages that have no menu entry. The first three labels are the only words the
 // layout adds of its own, approved with the split; the credits link's words come with that page's copy. They are plain
 // links and do not change by stage.
-const MORE = [['conditions/', 'Conditions'], ['programs/', 'Ranger programs'], ['rangers/', 'Meet the rangers'], ['credits/', credits.footerLink]];
+const MORE = [['conditions/', 'Conditions'], ['programs/', 'Ranger programs'], ['rangers/', 'Meet the rangers'], ...site.more, ['credits/', credits.footerLink]];
 // an address on the site with a place on its page, as an href relative to this page
 const link = (ctx, to) => { const [page, hash] = to.split('#'); return esc(ctx.url(page) + (hash ? '#' + hash : '')); };
 
@@ -56,7 +57,8 @@ ${ticker(ctx)}
 // The footer is drawn to lie along the bottom of a closing screen, over its picture, the way it does on the Plan page.
 // A page that ends in one puts the footer in that screen itself; on any other page the build puts it straight after
 // the content, where the stylesheet makes it a band in the night tone the closing screens use. Under the usual three
-// columns, a quiet row of links to the pages the menu does not carry.
+// columns, a quiet row of links to the pages the menu does not carry, and a last row with where to write, the links to
+// the small print (sections of the About page) and, on a page that gives one, the date it was last changed.
 export const footer = ctx => `<footer class="foot">
 <div class="wrap foot__grid">
   <p><b class="foot__brand">${t(C.brand)} ${t(C.brandSub)}</b> ${t(C.foot.by)}</p>
@@ -64,4 +66,5 @@ export const footer = ctx => `<footer class="foot">
   <p>${C.foot.contact.map(x => `<span>${t(x)}</span>`).join(' ')}</p>
 </div>
 <div class="wrap foot__more">${MORE.map(([to, words]) => `<a href="${link(ctx, to)}"${current(ctx, to)}>${esc(words)}</a>`).join(' ')}</div>
+<div class="wrap foot__legal"><span>${esc(site.address)}</span> ${site.legal.map(([to, words]) => `<a href="${link(ctx, to)}">${esc(words)}</a>`).join(' ')}${ctx.updated ? ` <span class="foot__upd">${t(site.updated(ctx.updated))}</span>` : ''}</div>
 </footer>`;

@@ -29,7 +29,7 @@ export function page(p, { base = '/' } = {}) {
   const depth = p.path.split('/').length - 1, root = p.absolute ? base : '../'.repeat(depth);
   // A path ending in / is a page. Opened from disk a folder does not open its index.html, so the file is named.
   const url = to => root + (to === '' || to.endsWith('/') ? to + 'index.html' : to);
-  const ctx = { url, go: p.go, path: p.path };
+  const ctx = { url, go: p.go, path: p.path, updated: p.updated };
   ctx.last = lastGo(ctx);
   const foot = footer(ctx), main = p.main({ ...ctx, foot });
   // What the script needs to know about the page goes inside <main>, so that it travels with the content when one page

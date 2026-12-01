@@ -20,6 +20,7 @@ const echoSec = () => `<section class="echo" id="echo" data-read="echo">
 export default {
   path: 'trails/echo-point/index.html',
   titles: T.titles,
+  updated: 'July 8',
   description: 'The Echo Point trail and how the echo works, Echo Basin National Park. A work of fiction.',
   main: ctx => trailMain(ctx, { n: 3, copy: T, map: 'mapEchoPoint', mapAr: '640/441', after: echoSec() }),
 };

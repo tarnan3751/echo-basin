@@ -8,6 +8,7 @@ import { trailMain } from '../trail.mjs';
 export default {
   path: 'trails/echo-pass/index.html',
   titles: T.titles,
+  updated: 'Sept. 2',
   description: 'Echo Pass trail, Echo Basin National Park. A work of fiction.',
   main: ctx => trailMain(ctx, { n: 5, copy: T, map: 'mapEchoPass', mapAr: '640/540',
     after: { name: 'profile', ar: '1100/516', arm: '360/658', narrow: 1100, width: 1100, cap: T.diagram.cap, label: T.diagram.alt } }),

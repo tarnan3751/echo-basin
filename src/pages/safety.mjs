@@ -45,6 +45,7 @@ const safety = () => `<section class="sec safety" id="safety">
 export default {
   path: 'safety/index.html',
   titles: pageTitles.safety,
+  updated: 'May 20',
   description: 'Safety rules and the trail register for Echo Basin National Park. A work of fiction.',
   main: () => safety(),
 };

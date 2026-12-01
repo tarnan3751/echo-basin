@@ -15,13 +15,16 @@ import { profile } from './scene-profile.mjs';
 import { survey } from './scene-survey.mjs';
 import { sign } from './scene-sign.mjs';
 import { vista } from './scene-vista.mjs';
+import { history } from './scene-history.mjs';
+import { rules } from './scene-rules.mjs';
+import { authority } from './scene-about.mjs';
 import { mapLakeshore, mapCathedral, mapEchoPoint, mapHalloran, mapEchoPass } from './scene-mapwin.mjs';
 
 const draw = {
   hero: () => lake({ pal: 'gold', layered: true, id: 'hero' }),
   lodge: () => { const s = lake({ pal: 'dusk', layered: false, id: 'stay' }); return { ...s, vb: [800, 318, 640, 400] }; },
   oldgrowth, rangers, meadow, map, portrait, finale, conditions, daylight, tracks, echo,
-  depth, sitePlan, profile, survey, sign, vista, mapLakeshore, mapCathedral, mapEchoPoint, mapHalloran, mapEchoPass,
+  depth, sitePlan, profile, survey, sign, vista, history, rules, authority, mapLakeshore, mapCathedral, mapEchoPoint, mapHalloran, mapEchoPass,
   high: () => highcountry({ pal: 'gold', id: 'high' }),
   night: () => highcountry({ pal: 'night', id: 'night' }),
 };
@@ -58,6 +61,10 @@ export const START = {
   mapEchoPass: [2600, 124],
   sign: [2700, 126],
   vista: [3000, 140],
+  // The pictures on the History, Park rules and About the Authority pages.
+  history: [3200, 150],
+  rules: [3500, 160],
+  authority: [3800, 170],
 };
 
 export const scenes = Object.fromEntries(Object.keys(START).map(name => [name, () => { startAt(START[name]); return draw[name](); }]));

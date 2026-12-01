@@ -72,6 +72,7 @@ const voice = () => `<section class="sec voice dark" id="voice" data-read="voice
 export default {
   path: 'index.html',
   titles: C.titles,
+  updated: 'Sept. 11',
   description: 'Echo Basin National Park: a glacier lake, old-growth forest, alpine meadows and a snowbound pass. A work of fiction.',
   main: ctx => [hero(ctx), landscapes(ctx), voice(), panels(ctx)].join('\n'),
 };

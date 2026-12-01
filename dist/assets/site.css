@@ -359,6 +359,26 @@ figcaption{font-size:15px;line-height:1.4;color:var(--ink2);margin-top:14px;max-
 .info__list li{font-size:17px;line-height:1.48}
 .info__list li:first-child,.faq__item:first-child{border-top:0;padding-top:4px}
 .faq__item p{margin:6px 0 0;font-size:17px;line-height:1.48}
+/* the plain reading under a page's main content (src/blocks.mjs): a run of .info sections */
+.more{margin-top:clamp(56px,6vw,96px)}
+.info__p{margin:0;font-size:17px;line-height:1.55;max-width:38em}
+.info__body>*+.info__p{margin-top:.9em}
+.info__h{margin:30px 0 0}
+.info__body>.info__h:first-child{margin-top:0}
+.info__h+*{margin-top:8px}
+.info__body>.hours:first-child,.info__body>.opts:first-child{margin-top:0}
+.info__body>.info__p+.hours,.info__body>.info__p+.info__list,.info__body>.info__p+.info__steps{margin-top:16px}
+.info .tbl-wrap{margin-top:20px}
+.info__body>.tbl-wrap:first-child{margin-top:0}
+.tbl--info{font-size:16px;line-height:1.42;min-width:520px}
+.tbl--info th,.tbl--info td{padding:11px 16px 11px 0}
+.tbl--info tbody th{font:600 16px/1.42 var(--sans);font-variation-settings:normal}
+.tbl--info td:last-child,.tbl--info th:last-child{padding-right:0}
+.info__steps{margin:18px 0 0;padding-left:1.5em}
+.info__steps li{font-size:17px;line-height:1.48;padding:7px 0 7px 4px}
+.info__steps li::marker{font-weight:650;font-variant-numeric:tabular-nums}
+.info .log__list{margin-top:18px}
+.info__body a{text-underline-offset:.2em;text-decoration-thickness:1.5px}
 
 /* the Lodging page: the Cedar Flats site plan under the list, at the width it was drawn for */
 .stay__plan{margin-top:clamp(40px,5vw,72px)}
@@ -490,6 +510,11 @@ body:has(> main .lost404,> main .credits)>main{flex:1 0 auto}
 .foot__more::before{content:"";position:absolute;top:0;left:var(--pad);right:var(--pad);border-top:1px solid rgba(245,241,227,.13)}
 .foot__more a{color:rgba(245,241,227,.66)}
 .foot__more a:hover,.foot__more a[aria-current]{color:var(--bone)}
+/* the last row: where to write, the small print's links, and when the page was last changed */
+.foot__legal{display:flex;flex-wrap:wrap;gap:2px 1.7em;margin-top:8px;font-size:13px;color:rgba(245,241,227,.66)}
+.foot__legal a{color:inherit}
+.foot__legal a:hover{color:var(--bone)}
+.foot__legal .foot__upd{margin-left:auto}
 /* On a page that does not end in a closing screen the footer follows the content on its own: a band in the night
    tone of the closing screens, with a hairline where it meets a page that is dark already. */
 main + .foot{--ink2:rgba(245,241,227,.7);--line:rgba(245,241,227,.22);--ink:#F5F1E3;color:var(--bone);background:var(--night);border-top:1px solid rgba(245,241,227,.1);padding:34px 0 24px}
@@ -555,6 +580,9 @@ main + .foot{--ink2:rgba(245,241,227,.7);--line:rgba(245,241,227,.22);--ink:#F5F
   .foot__visit a{display:block;margin:0;padding:6px 0;white-space:normal}
   .foot__more{gap:0 1.6em}
   .foot__more a{padding:8px 0}
+  .foot__legal{gap:0 1.6em}
+  .foot__legal a,.foot__legal span{padding:8px 0}
+  .foot__legal .foot__upd{margin-left:0;flex-basis:100%}
   .safety__grid,.safety__grid:has(> .doc--memo:not([style*="none"])){grid-template-areas:"rules" "reg" "memo";grid-template-rows:none}
   .safety__grid .doc--reg,.safety__grid:has(> .doc--memo:not([style*="none"])) .doc--reg{margin:44px 0 0}
   .safety__grid .doc--memo{margin-top:44px}

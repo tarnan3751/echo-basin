@@ -103,6 +103,7 @@ export default {
   path: 'plan/index.html',
   titles: P.titles,
   go: { last: 'trails/' },
+  updated: 'Aug. 28',
   description: 'Hours, fees and directions for Echo Basin National Park. A work of fiction.',
   main: ctx => [visit(), plan(ctx)].join('\n'),
 };

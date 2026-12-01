@@ -26,6 +26,7 @@ const trails = ctx => `<section class="sec trails" id="trails">
 export default {
   path: 'trails/index.html',
   titles: pageTitles.trails,
+  updated: 'Sept. 2',
   description: 'Day hikes and the park map for Echo Basin National Park. A work of fiction.',
   main: ctx => trails(ctx),
 };

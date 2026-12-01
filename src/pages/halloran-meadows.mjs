@@ -8,6 +8,7 @@ import { trailMain } from '../trail.mjs';
 export default {
   path: 'trails/halloran-meadows/index.html',
   titles: T.titles,
+  updated: 'July 19',
   description: 'Halloran Meadows trail, Echo Basin National Park. A work of fiction.',
   main: ctx => trailMain(ctx, { n: 4, copy: T, map: 'mapHalloran', mapAr: '640/491',
     after: { name: 'vista', bleed: true, ar: '1200/560', arm: '720/620', cap: T.picture.cap, label: T.picture.alt } }),
