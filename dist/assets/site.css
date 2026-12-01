@@ -708,6 +708,11 @@ main + .foot{--ink2:rgba(245,241,227,.7);--line:rgba(245,241,227,.22);--ink:#F5F
 .lodging-more .info__h+.info__list{margin-top:6px}
 .lodging-more .tbl--info tbody th{white-space:nowrap}
 
+/* Programs page: the plain sections under June's sheet and after the dark band (src/pages/programs.mjs) */
+.programs-more{padding-top:clamp(36px,4vw,60px)}
+.programs .more .info__body>.lede+.info__list,.programs-more .info__body>.lede+.info__list{margin-top:16px}
+.programs .more .info__body>.lede+.log__list{margin-top:18px}
+
 /* Trails page, the reading under the map (src/pages/trails.mjs): a line with nothing to say at a stage is not shown */
 .trails .more :is(p,li).t:empty{display:none}
 .trails .more .lede+.info__list{margin-top:16px}
