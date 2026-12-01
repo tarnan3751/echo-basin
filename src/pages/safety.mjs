@@ -11,7 +11,9 @@
 // (bible 9.3).
 import { C } from '../content.mjs';
 import { pageTitles, registerEarly } from '../content/split.mjs';
-import { esc, t, el, during, row } from '../html.mjs';
+import { safetyMore as M } from '../content/safety-more.mjs';
+import { esc, t, el, w, during, row } from '../html.mjs';
+import { info, lede, para, paras, note, sub, defs, list, steps, to } from '../blocks.mjs';
 
 const EARLY_UNTIL = [1, 2, 3, 3, 3, 3, 3];
 const REG_FROM = { 'R. Castellanos': 2, 'D. Kessler +1': 3 };
@@ -19,7 +21,17 @@ const regRows = [
   ...registerEarly.map((r, i) => [r, { until: EARLY_UNTIL[i] }]),
   ...C.reg.rows.map(r => [r, { from: REG_FROM[r[1]] ?? 4 }]),
 ];
-const safety = () => `<section class="sec safety" id="safety">
+// The long sections under the grid: water, weather, getting lost or hurt (the one whose words change most, so it
+// carries the marker), roads, and emergencies. None of them scores (src/blocks.mjs).
+const linked = (ctx, [before, words, after], address) => `<p class="note">${w(before)}${to(ctx, address, words)}${w(after)}</p>`;
+const more = ctx => `<div class="wrap more">
+${info('water', M.water.h2, [lede(M.water.lede), paras(M.water.paras), sub(M.water.crossH), para(M.water.cross), sub(M.water.drinkH), para(M.water.drink)].join('\n'))}
+${info('weather', M.weather.h2, [lede(M.weather.lede), sub(M.weather.coldH), para(M.weather.cold), sub(M.weather.lightningH), para(M.weather.lightning), sub(M.weather.snowH), paras(M.weather.snow), sub(M.weather.heatH), para(M.weather.heat)].join('\n'))}
+${info('lost', M.lost.h2, [lede(M.lost.lede), steps(M.lost.steps), sub(M.lost.reportH), para(M.lost.report), list(M.lost.ask), sub(M.lost.searchH), para(M.lost.register), para(M.lost.time)].join('\n'), { mark: true })}
+${info('roads', M.roads.h2, [lede(M.roads.lede), paras(M.roads.paras), linked(ctx, M.roads.note, 'rules/')].join('\n'))}
+${info('emergencies', M.emergencies.h2, [lede(M.emergencies.lede), para(M.emergencies.phonesIntro), defs(M.emergencies.phones), paras(M.emergencies.paras), linked(ctx, M.emergencies.note, 'wildlife/#encounters')].join('\n'))}
+</div>`;
+const safety = ctx => `<section class="sec safety" id="safety">
 <div class="wrap">
   ${el('h1', 'mis', C.safety.h2)}
   <div class="safety__grid">
@@ -40,6 +52,7 @@ const safety = () => `<section class="sec safety" id="safety">
     </article>
   </div>
 </div>
+${more(ctx)}
 </section>`;
 
 export default {
@@ -47,5 +60,5 @@ export default {
   titles: pageTitles.safety,
   updated: 'May 20',
   description: 'Safety rules and the trail register for Echo Basin National Park. A work of fiction.',
-  main: () => safety(),
+  main: ctx => safety(ctx),
 };
