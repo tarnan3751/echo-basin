@@ -83,4 +83,45 @@ export const trailHalloran = {
     }],
     alt: 'A painting of the view down from Halloran Meadows: wildflowers in front, Echo Point below, Basin Lodge on its point at the edge of Echo Lake, Cedar Flats on the far shore and a wooded ridge beyond.',
   },
+  // The practical sections under the walk (src/trail.mjs, details). Must agree with the trail row (daylight only
+  // at 3, closed at 4), with "Before you go" (rangers sweep at 6 pm at 3) and with the elk in src/content.mjs (none
+  // counted from the 14th). Water and snow never change: the tap and the creek are where they were. The suggested
+  // 1 pm turn-around, the 3 pm leaving time at 3 and the stepping stones are this page's own small facts.
+  details: {
+    sections: [
+      { id: 'water', h2: 'Water', body: [
+        "The last tap is at the Basin Lodge trailhead. Fill up there, because there's no water at Echo Point or anywhere on the switchbacks.",
+        "Carry at least two and a half liters each, and more in July. The switchbacks are shaded but the meadows aren't, and it gets hot up there in the afternoon.",
+        'Halloran Creek runs across the meadows all summer. Filter or boil it before you drink it, even where it looks clean. The elk drink from it too.',
+      ] },
+      { id: 'turn-around', h2: 'Turn-around time', body: [
+        ["Five hours is the usual round trip, and about two hours of that is the walk down from the meadows. Work back from sunset. In September the sun goes down at 7:42, and it's dark under the trees on the switchbacks a good half hour before that.", {
+          1: "Five hours is the usual round trip, and about two hours of that is the walk down from the meadows. Work back from dusk. In September the sun goes down at 7:42, and it's dark under the trees on the switchbacks a good half hour before that.",
+          3: 'Leave the meadows by 3 pm at the latest.',
+          4: 'This trail is closed.',
+        }],
+        ["Pick a turn-around time before you start and keep to it. We suggest 1 pm. If you haven't reached the meadows by then, turn around anyway.", {
+          4: '',
+        }],
+      ] },
+      { id: 'on-the-trail', h2: 'Staying on the trail', body: [
+        'The meadow soil is thin and stays wet into July. One person walking across it leaves a line in the grass that lasts all summer, and a few dozen people make a new path.',
+        "Where the trail is muddy, walk through the middle. Stepping around the edges is how a trail gets wider every year. There are stepping stones where it crosses the wet ground by the creek.",
+        ['If you want a closer picture of the flowers, step off only onto rock, and come back the same way.', {
+          4: "The straight track through the flowers isn't a trail. Don't walk on it.",
+        }],
+      ] },
+      { id: 'elk', h2: 'Elk', mark: true, body: [
+        'Stay at least 25 yards from elk. Give them more room in September, when the bulls are in rut and will charge people, and in June, when the cows have calves. If an elk walks toward you, back away. Never get between a bull and the herd.',
+        ['The herd is usually out at dawn and dusk. In the middle of the day you might not see any.', {
+          3: 'The herd comes out at dawn and dusk. The trail is open in daylight only, so you may not see them.',
+          4: '',
+        }],
+        { see: ['wildlife/#distance', 'Wildlife'], pre: 'Distances for other animals are on the', post: ' page.' },
+      ] },
+      { id: 'snow', h2: 'Snow', body: [
+        'Snow hangs on in the switchbacks below the meadows into June, longest in the shaded turns. Before the middle of June expect drifts across the trail, wet feet and slow going. The meadows usually melt out in the second or third week of June, and the flowers come up right behind the snow. The first snow is usually back by late October.',
+      ] },
+    ],
+  },
 };

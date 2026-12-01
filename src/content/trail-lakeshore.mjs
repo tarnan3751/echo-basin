@@ -129,4 +129,52 @@ export const trailLakeshore = {
     }],
     alt: 'Diagram: a cross-section of Echo Lake off the lodge dock, 260 feet deep, with the 259 ft Douglas fir from Cathedral Stand drawn standing on the bottom and its top a foot under the surface.',
   },
+  // The practical sections under the walk (src/trail.mjs, details). Must agree with the trail row and with
+  // src/content/plan.mjs at every stage: the Lakeshore Rd gate locks at dusk from 2, the road is closed past the
+  // boat launch at 4, swimming is daylight only and close to shore at 3 and stopped at 4 (plan FAQ), and this is
+  // the only trail open at 4 ("Open. Don't step off it."). Dogs: the shared pets rule (6 ft leash, this trail only).
+  // The lower day-use lot, the trailhead bags and the stone wall are this page's own small facts.
+  details: {
+    sections: [
+      { id: 'trailhead', h2: 'Getting to the trailhead', mark: true, body: [
+        ["The loop starts at the Basin Lodge trailhead, beside the lodge parking lot. It's 10.5 miles from the West Entrance and 9.5 miles from the South Entrance.", {
+          4: 'Lakeshore Rd is closed past the boat launch, staff vehicles only. The loop is open to lodge guests.',
+          5: 'The park is closed to the public.',
+        }],
+        ["Day hikers park in the lower lot, below the lodge. On summer weekends it's usually full by 10 am, so come early or come midweek.", {
+          2: "Day hikers park in the lower lot, below the lodge. If you aren't staying at the lodge, be back at your car in time to drive out before the Lakeshore Rd gate locks at 7:42.",
+          4: 'The lower lot is closed.',
+        }],
+      ] },
+      { id: 'water', h2: 'Water, restrooms and swimming', body: [
+        "There's drinking water and restrooms at the lodge and none on the loop. Plan on about a liter a person. Filter or boil lake water before you drink it.",
+        'Pack out your trash. There are bear-proof cans at the trailhead and nothing on the trail.',
+        ["The gravel beaches on the shore stretch are fine for wading. The bottom drops off fast a few steps out, and there's no lifeguard anywhere on the lake. Keep small children within arm's reach.", {
+          3: 'Swim in daylight only, and stay close to shore.',
+          4: 'Please stay out of the lake.',
+        }],
+      ] },
+      { id: 'footing', h2: 'Mud and footing', body: [
+        { defs: [
+          ['May and June', "The lake is high and the shore stretch floods in two or three low spots. If it's under water, walk out and back on the bench instead."],
+          ['July to September', ['Dry and easy. Most people do it in sneakers. The one place to watch your feet is the climb up to the bench, where there are roots.', {
+            4: 'Walk through puddles, not around them. Around them is off the trail.',
+          }]],
+          ['October', 'The mud comes back with the rain, and wet roots on the climb are slippery.'],
+          ['Winter', "The loop isn't plowed or groomed. Wear boots with good tread, and ask at the front desk whether the bench is icy."],
+        ] },
+      ] },
+      { id: 'dogs', h2: 'Dogs', body: [
+        'This is the only trail in the park where dogs are allowed, on a leash no longer than 6 ft. Service animals can go anywhere you can.',
+        'Pick up after your dog and carry it out. There are bags at the trailhead.',
+        ["Deer feed along the shore early in the morning. Keep your dog close and give them 25 yards.", {
+          3: "Please don't whistle for your dog. Keep it on the leash and you won't need to.",
+        }],
+      ] },
+      { id: 'history', h2: 'History', body: [
+        "The flat stretch along the shore is the old wagon road to the lodge. The lodge was built from 1925 to 1927 out of local cedar and stone, and most of it came in this way by wagon from the west end of the lake.",
+        "About half a mile out from the lodge you can still see the road's stone retaining wall below the trail. The climb and the bench trail back were added later to make it a loop.",
+      ] },
+    ],
+  },
 };

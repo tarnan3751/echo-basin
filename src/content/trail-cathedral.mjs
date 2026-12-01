@@ -131,4 +131,52 @@ export const trailCathedral = {
     }],
     alt: 'Diagram: a printed plan of the Cathedral Stand boardwalk loop and its trailhead parking off Lakeshore Rd, with five big trees numbered and the 259 ft Douglas fir labeled as the tallest tree in the park.',
   },
+  // The practical sections under the walk (src/trail.mjs, details). Must agree with the trail row (boardwalk only
+  // at 2, closes at 5 pm at 3, closed at 4), with the Old-growth walk in src/content/programs.mjs (3:30 at 3,
+  // cancelled at 4), with Accessibility in src/content/plan.mjs, and with the history outline in the brief (1912,
+  // Edith Marsh, 1968). M. Arroyo signed in on the 14th and never signed out, so his car is still in the lot at 4.
+  // Sam is "no longer listed" from 5, so his name drops out of the history then. The lot size, the curb, the
+  // boardwalk's length and width, and Edith's photographs in the lobby are this page's own small facts.
+  details: {
+    sections: [
+      { id: 'trailhead', h2: 'The trailhead', mark: true, body: [
+        "The trailhead is on the north side of Lakeshore Rd, 6.5 miles from the West Entrance. The paved lot holds about 30 cars, with two accessible spaces right at the start of the boardwalk.",
+        ["There's a vault toilet in the lot, wheelchair accessible, and a bear-proof trash can. Pack out anything you take onto the trail.", {
+          3: 'The vault toilet is locked at 5 pm.',
+          4: 'The vault toilet is locked.',
+        }],
+        "There's no drinking water at this trailhead. The nearest tap is at Basin Lodge.",
+        ["Sam's old-growth walk leaves from the lot at 4:30 on Sundays. It's free and takes about an hour.", {
+          3: "Sam's old-growth walk now leaves at 3:30 on Sundays, so it's done by 5.",
+          4: 'The old-growth walk is cancelled.',
+        }],
+        { text: "One car has been in the lot since the morning of the 14th. Please don't leave notes on it.", from: 4, until: 4 },
+      ] },
+      { id: 'access', h2: 'Accessibility', body: [
+        "The boardwalk loop is 0.7 mile around and level the whole way. It's 6 ft wide with a low curb on both edges, and there are no steps. Most of the numbered posts have a bench with room beside it for a wheelchair.",
+        ['Allow 30 to 45 minutes for the boardwalk at an easy pace.', {
+          3: 'Allow 45 minutes for the boardwalk, and start by 4 pm.',
+          4: '',
+        }],
+        "The dirt trail that carries on from the boardwalk climbs 300 ft on roots and rock steps. It isn't suitable for wheelchairs or strollers.",
+        'Pets are not allowed on the boardwalk or the trail. Service animals are welcome.',
+        { see: ['plan/#access', 'Accessibility'], pre: 'For the rest of the park, see', post: ' on the Plan page.' },
+      ] },
+      { id: 'boardwalk', h2: 'Staying on the boardwalk', body: [
+        'The big trees here have wide, shallow roots, most of them in the top two feet of soil. Every step off the boards packs the ground down over them. Before the first boardwalk was built, the ground around the biggest trees was trampled bare.',
+        "Please keep off the nurse log and stay out of the hollow cedar. Kids always want to. Both are older than the lodge by a few hundred years.",
+        ['If you drop something off the boardwalk, step down carefully, pick it up and get straight back on.', {
+          3: 'If you drop something off the boardwalk, leave it there and tell the front desk at the lodge where it is.',
+        }],
+        'We close the stand in high wind, because the old trees drop branches.',
+      ] },
+      { id: 'history', h2: 'History', body: [
+        'The loggers reached the west end of the lake in 1908, and Cathedral Stand was marked for cutting in 1912. Edith Marsh, a schoolteacher from Tolliver, photographed the stand and led the campaign that saved it. A few of her photographs hang in the lodge lobby.',
+        ['The first boardwalk was built in 1968. Sam Whitlow and the trail crew rebuilt it over three summers, on the same line.', {
+          5: 'The first boardwalk was built in 1968. The trail crew rebuilt it over three summers, on the same line.',
+        }],
+        { see: ['history/', 'History'], pre: 'There is more about the stand and Edith Marsh on the', post: ' page.' },
+      ] },
+    ],
+  },
 };

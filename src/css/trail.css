@@ -1,0 +1,4 @@
+/* The trail pages' practical sections (src/trail.mjs, details): ordinary .info sections, with their two columns on
+   the same line as the trail grid's above them, so the reading carries straight on down the right-hand column.
+   At 900 pixels and under both are one column, as site.css has them. */
+@media (min-width:901px){.trail__more .info{grid-template-columns:minmax(0,5fr) minmax(0,6fr)}}
