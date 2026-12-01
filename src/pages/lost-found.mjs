@@ -11,7 +11,15 @@
 // every stage, so a tag does not move when others are taken down. The marker is its own small mark halfway down the
 // board, which moves with the board's height.
 import { lostFound as L } from '../content/lost-found.mjs';
+import { lostFoundMore as M } from '../content/lost-found-more.mjs';
 import { el, w, during } from '../html.mjs';
+import { info, defs } from '../blocks.mjs';
+
+// Under the board, one plain section on how lost and found works (src/content/lost-found-more.mjs). It scores nothing
+// and has no marker. It thins out with the board and is gone at stage 6, with the run it sits in.
+const how = () => `<div class="wrap more"${during({ until: 5 })}>
+${info('how', M.h2, defs(M.rows))}
+</div>`;
 
 // a steady scatter for the tags, by their place in the copy: an angle, a drop below the row's line, a pin colour
 const hang = i => { const a = [-4.5, 3, -1.5, 5, -3, 1.5, -5.5, 2.5, -2, 4][i % 10], d = [4, 0, 10, 2, 7, 12, 1, 6, 9, 3][(i * 3) % 10]; return `--r:${a}deg;--d:${d}px;--pin:var(--pin${i % 4})`; };
@@ -42,6 +50,7 @@ const lost = () => `<section class="sec lost" id="lost">
     ${el('p', 'note board__note', L.note)}
   </div>
 </div>
+${how()}
 </section>`;
 
 export default {

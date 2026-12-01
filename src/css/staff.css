@@ -1,0 +1,4 @@
+/* the Rangers page's table of staffed places (src/pages/rangers.mjs): room for the place and the hours, so the long
+   names don't stack one word to a line and the notes take what is left */
+#stations .tbl--info tbody th{width:21%;min-width:8em}
+#stations .tbl--info td:nth-child(2){width:27%}
