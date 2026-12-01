@@ -12,6 +12,8 @@
 import { C } from '../content.mjs';
 import { pageTitles, fallCount as F, rewordings } from '../content/split.mjs';
 import { esc, el, t, w, plate, during, checked } from '../html.mjs';
+import { wildlifeMore as M } from '../content/wildlife-more.mjs';
+import { info, lede, para, note, sub, defs, list, steps, table, to } from '../blocks.mjs';
 
 // The last entry's stage 5 line says the reader has been looking for it in every picture, so it is shown only if every
 // picture they have reached has been on screen long enough (bible 10.6, the test "every"), with the copy's plain line
@@ -39,13 +41,33 @@ const count = () => `<figure class="docfig countfig" data-read="count" data-mark
   ${el('figcaption', '', F.cap)}
 </figure>`;
 
-const wildlife = () => `<section class="sec wildlife" id="wildlife">
+// The plain reading under the grid (src/content/wildlife-more.mjs): distances, food storage, what to do if you meet
+// an animal, and the checklists. None of it is scored. The encounters section carries a marker, as the one whose words
+// change most.
+const more = ctx => { const { distance: D, food: F, encounters: E, species: S } = M; return `<div class="wrap more">
+${info('distance', D.h2, [lede(D.lede), sub(D.judge.h), para(D.judge.body), sub(D.feed.h), para(D.feed.body), list(D.feed.reasons),
+  ...[D.photos, D.dogs, D.drones, D.rut].flatMap(x => [sub(x.h), para(x.body)])].join('\n'))}
+${info('food-storage', F.h2, [lede(F.lede), sub(F.what.h), para(F.what.body), list(F.what.items),
+  ...F.places.flatMap(x => [sub(x.h), para(x.body)]),
+  `<p class="note">${w(F.fines.pre)}${to(ctx, 'rules/#general', F.fines.link)}${w(F.fines.post)}</p>`].join('\n'))}
+${info('encounters', E.h2, [lede(E.lede), sub(E.trail.h), steps(E.trail.steps),
+  ...[E.camp, E.elk, E.cougar].flatMap(x => [sub(x.h), para(x.body)]),
+  sub(E.report.h), para(E.report.body), list(E.report.items), para(E.report.where)].join('\n'), { mark: true })}
+${info('species', S.h2, [lede(S.lede), sub(S.birds.h), table({ head: S.birds.head, rows: S.birds.rows, min: 340 }), note(S.birds.note),
+  sub(S.mammals.h), para(S.mammals.body),
+  sub(S.flowers.h), table({ head: S.flowers.head, rows: S.flowers.rows, min: 340 }), note(S.flowers.note),
+  sub(S.trees.h), defs(S.trees.rows),
+  sub(S.fish.h), para(S.fish.body), sub(S.herps.h), para(S.herps.body)].join('\n'))}
+</div>`; };
+
+const wildlife = ctx => `<section class="sec wildlife" id="wildlife">
 ${plate('meadow', { cls: 'plate--bleed', ar: '1200/520', arm: '720/530', cap: C.wildlife.cap, mark: [0.4, 'head'] })}
 <div class="wrap wildlife__grid">
   <div data-read="wildlife">${el('h1', 'mis', C.wildlife.h2)}${el('p', 'lede', C.wildlife.intro)}</div>
   <dl class="species" data-read="species">${C.wildlife.items.map((s, i, all) => `<div${i === all.length - 1 ? ' data-mark' : ''}><dt>${t(s[0])}</dt>${el('dd', '', about(s, i))}</div>`).join('')}</dl>
   ${count()}
 </div>
+${more(ctx)}
 </section>`;
 
 export default {
@@ -53,5 +75,5 @@ export default {
   titles: pageTitles.wildlife,
   updated: 'Sept. 5',
   description: 'Wildlife in Echo Basin National Park. A work of fiction.',
-  main: () => wildlife(),
+  main: ctx => wildlife(ctx),
 };

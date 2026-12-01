@@ -1,0 +1,2 @@
+/* Wildlife page, the checklists under the grid (src/pages/wildlife.mjs): on a phone the cells wrap, so the three columns fit without scrolling */
+@media (max-width:700px){.wildlife .more .tbl--info td{white-space:normal}}
