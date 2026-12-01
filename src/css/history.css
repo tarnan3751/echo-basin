@@ -1,0 +1,8 @@
+/* History page. Halloran's notebook is lettered to be read at the 900 pixels it was drawn at: it is shown at that
+   width under the intro, and below 1020 pixels in its phone layout, page 42 alone with the label under it, at about a
+   phone's width, as Sam's survey sheet is. */
+.history__pic .plate{max-width:900px;margin-inline:auto}
+@media (max-width:1020px){
+  .history__pic .plate--history{max-width:420px}
+  .plate--history .plate__img{aspect-ratio:var(--arm)}
+}
